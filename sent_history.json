@@ -1,9 +1,5 @@
 {
   "used_urls": [
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LdWRZNTJya1dpTmFSUnJ4MmNYb0Q4Xy1CVlRBZHFfZVJDQ2tfa2Z3T1JJZTcxdHhvZi1CejFfQ2VXWEdOT2ZraGVWclZHOGxHR1J5dG1MT1ZxWHNtTFVWVHRaOEY0d2Y4V25vNGJR?oc=5",
-    "https://www.bbc.com/thai/articles/cklyljeevm56o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.com/thai/articles/c6792n9v84nxo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uLTM1aTF2dDlnYTg4MWhNQ3paWWF5M2dXWEhVVUpnZ3BJeDI4aEdWWU4wYWNEVTk5QUkwaFQ2S3R6b2Q1a3oyUEpxWlNXVmY2cTlKM3ZWZFk4MXFoV0xxb25Ldlp5S3dmYWtr?oc=5",
     "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQSTZLdU9BZHhmMjVhUHZTZllqTWZNcUxrTkJEUURiSGlOM08yeC1TTWwwT2l2eGl3NWhUNWZlVy1zeXFSQUU2NVNwbnRjUHR4NXNwWmR0SXppdUFWalNXaVpPeTJyRkxoM3F4ZzFId0xNOE9HVDAzTmU5ZjlsNXoxOEtDdURvdDc2cXNEYTNsbVNTVDZ3ZE1NeVNWNzVvR0p4czRPTWFGT3RaTjlkLVZHVUJXREIzaXVHZFZWTnV1MU41RWV2ZnEzSU1wZ29KQmJCNEdLQlNPcVM5TGpCOUIxcTZtZ3ExYmZqSkRCNHZHVVlWWVJTSXNYdFd4ckZFSDQ4LXpBS3hBR3dqSUVXRTFUOEF4R29ORUk5WFpaWmJnVXlkOHZvLTh2anJ3V2xPUE5XUmVyMHRUcVRkNlU?oc=5",
     "https://www.bbc.com/thai/articles/cm5y12qzy9qzo?at_medium=RSS&at_campaign=rss",
     "https://prachatai.com/journal/2026/11/119513",
@@ -79,13 +75,13 @@
     "https://news.google.com/rss/articles/CBMi5wVBVV95cUxOcFlEVlYzYVJSWExhTEJXeTlPVW04RkY1c05VQktTTWdxZDl5alZ2aWR0OGhWaWczNllqR0QwX0pzVENONWJWYXRURzNwRHdUZ3VESlNfUzZZRmJxeWtBVjJlRUpkV0hVZ1BlT3BIeWQyRURmcUtDaml6a2x0ZkFUeDlwOHNaZUMwTWVBU3hGamhPYndpM0puc21KNjNRWVRzNnRld2hPY3pMcXYwVVdfbjl0WlpEQjBLY2x5cUxsM2IxTTBoci03VFpmRU9jRE5pbVJ5TDdSLUpaU0xuVjhoRVZOalhNSjhfNjVBYkQ4ZzlKMXF5bWs5YjA0anRIeXZZRU5icDYxcEk4RjVrdld4bmJTcUJnSXY3QXlUUFBCdExEZXU0Vnc1M0RHX01URnlnT3dZaFdCaGg3T3dTUlNnUkFDVWJEWG5UNzQ1SllybGFNWUJhM2R",
     "https://www.bbc.com/thai/articles/ck8681855e6yo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.com/thai/articles/cw0k61g1jnmxo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mOV9QRzNtY1N6bGNpYWVobkNrTkNLbUxJbmdOOGJCMUUxX1M5eWFDT2s5eHVKSFN6bXQ0aENBRENQWklaQU5QVGd0YzNXcW9NalZUeG0ySDNjTGFlZkRzeHZXbmdqdm1F?oc=5"
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mOV9QRzNtY1N6bGNpYWVobkNrTkNLbUxJbmdOOGJCMUUxX1M5eWFDT2s5eHVKSFN6bXQ0aENBRENQWklaQU5QVGd0YzNXcW9NalZUeG0ySDNjTGFlZkRzeHZXbmdqdm1F?oc=5",
+    "https://prachatai.com/journal/2026/11/119639",
+    "https://prachatai.com/journal/2026/12/119645",
+    "https://www.bbc.com/thai/articles/cmy93w3qld91o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.com/thai/articles/c60qj329p1lyo?at_medium=RSS&at_campaign=rss"
   ],
   "used_titles": [
-    "มธ. ปรับหลักสูตรบริหารธุรกิจรับยุค AI มุ่งสร้างระบบนิเวศการเรียนรู้ใหม่",
-    "เตือนภัยกู้เงินผ่านแอปฯ แนะวิธีเช็ก 'พิโกไฟแนนซ์' ป้องกันหนี้นอกระบบ",
-    "ชาวปราจีนบุรีจี้รัฐแก้ขยะอุตสาหกรรม หลังน้ำท่วมซ้ำเติมความเสี่ยงสารพิษ",
-    "ศาลโลกตัดสินประวัติศาสตร์ เมียนมาผิดฐาน ‘ฆ่าล้างเผ่าพันธุ์’ ชาวโรฮิงญา",
     "ศธภ.5 เร่งขับเคลื่อนนโยบายศึกษาปี 70 เปลี่ยนแผนกระดาษสู่ห้องเรียนจริง",
     "ส่องผลลัพธ์ 3 เดือนกม.นิรโทษกรรม 69 ศาลยันทำหน้าที่เป็นกลางท่ามกลางความขัดแย้ง",
     "พี่วินมอเตอร์ไซค์จี้รัฐหนุนงบเปลี่ยนรถ EV ชี้แบตเตอรี่แพง-สถานีชาร์จไม่พอ",
@@ -161,16 +157,19 @@
     "10 มหาลัยไทยผนึก Oxford Brookes ปั้นวิศวกร Formula EV รับอุตสาหกรรมยานยนต์โลก",
     "ตำรวจหญิงดัน 'โรงพักเซฟโซน' ยกระดับสอบสวนคดีทางเพศด้วยความเข้าใจมิติเพศสภาพ",
     "ญี่ปุ่นชู 'โอฮิโทริซามะ' ศิลปะการกินคนเดียว สู่การสร้างพื้นที่อิสระในสังคม",
-    "บิล เกตส์ เตือนภัยไซเบอร์จาก AI จี้สหรัฐฯ-จีนวางมาตรฐานความปลอดภัยร่วมกัน"
+    "บิล เกตส์ เตือนภัยไซเบอร์จาก AI จี้สหรัฐฯ-จีนวางมาตรฐานความปลอดภัยร่วมกัน",
+    "5 องค์กรเช็กข่าวปลอม 11 ปี พบรัฐคุมประตูข้อมูลหลักกว่า 90% ของข่าวที่ถูกตรวจ",
+    "กกต. ประกันสังคมมติเอกฉันท์ตัดสิทธิ์ 'ธนพงษ์' พ้นบอร์ดอ้างขาดคุณสมบัติทับซ้อน",
+    "'พลาโตนิก โค-แพเรนติง' ทางเลือกใหม่สร้างครอบครัวกับเพื่อนโดยไร้ความใคร่",
+    "กลุ่มติดอาวุธบุกถล่มเหมืองทองแดงปากีสถาน สังหาร 8 ศพ จับตัวประกันต่างชาติ 46 ราย"
   ],
   "last_theory_ids": [
-    "concrete_to_abstract",
-    "novice_to_expert",
-    "externalization_reflection",
-    "connectivism_ecological"
+    "direct_instruction",
+    "interest_4_phases",
+    "piaget_constructivism",
+    "vygotsky_scaffolding"
   ],
   "sent_slots": [
-    "2026-11-11_evening",
     "2026-11-12_morning",
     "2026-11-13_morning",
     "2026-11-13_evening",
@@ -199,8 +198,9 @@
     "2026-12-04_morning",
     "2026-12-04_evening",
     "2026-12-05_morning",
-    "2026-12-06_morning"
+    "2026-12-06_morning",
+    "2026-12-07_morning"
   ],
-  "run_count": 48,
-  "updated_at": "2026-12-06T00:33:34.786Z"
+  "run_count": 49,
+  "updated_at": "2026-12-07T00:38:51.448Z"
 }
