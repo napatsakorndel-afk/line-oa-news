@@ -1,9 +1,5 @@
 {
   "used_urls": [
-    "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQSTZLdU9BZHhmMjVhUHZTZllqTWZNcUxrTkJEUURiSGlOM08yeC1TTWwwT2l2eGl3NWhUNWZlVy1zeXFSQUU2NVNwbnRjUHR4NXNwWmR0SXppdUFWalNXaVpPeTJyRkxoM3F4ZzFId0xNOE9HVDAzTmU5ZjlsNXoxOEtDdURvdDc2cXNEYTNsbVNTVDZ3ZE1NeVNWNzVvR0p4czRPTWFGT3RaTjlkLVZHVUJXREIzaXVHZFZWTnV1MU41RWV2ZnEzSU1wZ29KQmJCNEdLQlNPcVM5TGpCOUIxcTZtZ3ExYmZqSkRCNHZHVVlWWVJTSXNYdFd4ckZFSDQ4LXpBS3hBR3dqSUVXRTFUOEF4R29ORUk5WFpaWmJnVXlkOHZvLTh2anJ3V2xPUE5XUmVyMHRUcVRkNlU?oc=5",
-    "https://www.bbc.com/thai/articles/cm5y12qzy9qzo?at_medium=RSS&at_campaign=rss",
-    "https://prachatai.com/journal/2026/11/119513",
-    "https://www.bbc.com/thai/articles/ck1ewz1w2g3jo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMixgJBVV95cUxQbURYeUNsdzNvZGpYdG92a0RYVDlMdFR3QkJoQnpZVE9VM0hGclQ4SFJCV0VfNUZwcm5Xak9uTFp3TUF4N0VmVlJlZnFqR25qM3ZmSGl0eFRNUUN5WmxYY3BPbjdIaGhxUDVBR3AyWVdmbDZ1UERkSF9XWDFZZ0JjV3Q1UEJsaUFlVzRTWW9SWmQ5OEZ2Z0xyLTE4WWR6RWlOTVVnYkM4UGpMVWdMQ2pyWlRVZEdTR0FkSnFIcThzU0ZrM2Z6aXZoamJKanIwZU0zYTQxUUVFazQ5N3FQc21LbXpBU3d2YUJ1alNudXFZUGhjTWZfcGZVckF4MVpGSWNWN0RxWWhsS2RJTGoxazAyX0Z1aUF4eGhvZ3pyZ0JXZnRUZWxqdDU3Vk9kdkNvaE1QTmRwOGlDWFctRUpKUkoxRnNxSkEyUQ?oc=5",
     "https://www.bbc.com/thai/articles/cqm2lnj8pky8o?at_medium=RSS&at_campaign=rss",
     "https://prachatai.com/journal/2026/11/119514",
@@ -79,13 +75,13 @@
     "https://prachatai.com/journal/2026/11/119639",
     "https://prachatai.com/journal/2026/12/119645",
     "https://www.bbc.com/thai/articles/cmy93w3qld91o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.com/thai/articles/c60qj329p1lyo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.com/thai/articles/c60qj329p1lyo?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE00SVBsVldIYzdSTlE1V0JVQl8ydW9kTGJhRWdpSzQ1eWp2RHExeC05Zjl1RE1rX2V4cS10Z2hRelItaFZ2SDBpTFYzQWdWX2NlQjNzWUZTUDVkOU4zRi1Hdkd5M01WX0dhbHc?oc=5",
+    "https://www.bbc.com/thai/articles/crn4k37wk08ko?at_medium=RSS&at_campaign=rss",
+    "https://prachatai.com/journal/2026/12/119709",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wbHFHLU55Q3hlRWJmMlpEVHNBUUtLNWJFRlRFM3RtbUVSOXFtVmxNaWJXSjI1eWdvMDBDWEcwdXc3NWZ2NmptTmt0QUJ2YjMzNDhzaDZVS1J5Q0hNTVE?oc=5"
   ],
   "used_titles": [
-    "ศธภ.5 เร่งขับเคลื่อนนโยบายศึกษาปี 70 เปลี่ยนแผนกระดาษสู่ห้องเรียนจริง",
-    "ส่องผลลัพธ์ 3 เดือนกม.นิรโทษกรรม 69 ศาลยันทำหน้าที่เป็นกลางท่ามกลางความขัดแย้ง",
-    "พี่วินมอเตอร์ไซค์จี้รัฐหนุนงบเปลี่ยนรถ EV ชี้แบตเตอรี่แพง-สถานีชาร์จไม่พอ",
-    "ศาลโลกตัดสินเมียนมาผิดฐานฆ่าล้างเผ่าพันธุ์โรฮิงญา สร้างบรรทัดฐานใหม่คดีระหว่างประเทศ",
     "รมว.ศธ. รุกพื้นที่เพชรบุรี ดันนโยบาย Thailand Zero Dropout แก้ปัญหาเด็กหลุดระบบ",
     "ม็อบ Gen Z รวมตัวโต้กระแสเมินการเมือง ชูสิทธิเสรีภาพและอนาคตประชาธิปไตย",
     "กมธ.วุฒิสภา รุมซักหน่วยงานรัฐ ปมนิรโทษกรรมคดี 112 คืบหน้าช้า-ไร้ความชัดเจน",
@@ -161,16 +157,19 @@
     "5 องค์กรเช็กข่าวปลอม 11 ปี พบรัฐคุมประตูข้อมูลหลักกว่า 90% ของข่าวที่ถูกตรวจ",
     "กกต. ประกันสังคมมติเอกฉันท์ตัดสิทธิ์ 'ธนพงษ์' พ้นบอร์ดอ้างขาดคุณสมบัติทับซ้อน",
     "'พลาโตนิก โค-แพเรนติง' ทางเลือกใหม่สร้างครอบครัวกับเพื่อนโดยไร้ความใคร่",
-    "กลุ่มติดอาวุธบุกถล่มเหมืองทองแดงปากีสถาน สังหาร 8 ศพ จับตัวประกันต่างชาติ 46 ราย"
+    "กลุ่มติดอาวุธบุกถล่มเหมืองทองแดงปากีสถาน สังหาร 8 ศพ จับตัวประกันต่างชาติ 46 ราย",
+    "Dime! จับมือ 140 โรงเรียนติวเข้มทักษะการเงินเยาวชนก่อนเข้าสู่วัยทำงาน",
+    "บีบีซีไทยเจาะปมข้อมูลหน่วยงานรัฐรั่วไหลซ้ำซาก กระทบความเชื่อมั่นดิจิทัลไทย",
+    "วิเคราะห์การรื้อฟื้นอัตลักษณ์เจ้านายฝ่ายเหนือผ่านพิธีกรรมเพื่อต่อรองสถานะสังคม",
+    "ทรัมป์ขู่ถอนทหารพ้นเอเชีย-ยุโรป กดดันคองเกรสเลี่ยงชัตดาวน์งบประมาณ"
   ],
   "last_theory_ids": [
-    "direct_instruction",
-    "interest_4_phases",
-    "piaget_constructivism",
-    "vygotsky_scaffolding"
+    "concrete_to_abstract",
+    "novice_to_expert",
+    "externalization_reflection",
+    "connectivism_ecological"
   ],
   "sent_slots": [
-    "2026-11-12_morning",
     "2026-11-13_morning",
     "2026-11-13_evening",
     "2026-11-14_morning",
@@ -199,8 +198,9 @@
     "2026-12-04_evening",
     "2026-12-05_morning",
     "2026-12-06_morning",
-    "2026-12-07_morning"
+    "2026-12-07_morning",
+    "2026-12-08_morning"
   ],
-  "run_count": 49,
-  "updated_at": "2026-12-07T00:38:51.448Z"
+  "run_count": 50,
+  "updated_at": "2026-12-08T00:36:19.329Z"
 }
