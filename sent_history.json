@@ -1,9 +1,5 @@
 {
   "used_urls": [
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90cHhOM0d2c3Y0LUs1VXFiaUVjTHZiSG1RRHk2VGRSQ3JRQTJZblE4QnpzazlEQ3VCWG4zeFlySENLQkJVZ1VRWDFKSEdGQVhHcC1JTGl0VWtqUm8?oc=5",
-    "https://www.bbc.com/thai/articles/c820qx60zw7do?at_medium=RSS&at_campaign=rss",
-    "https://prachatai.com/journal/2026/11/119533",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVEhjc0kwajRfZmFsLXFjdTRscng3TGg3eGFQaW8tV2xFQ1V6QmUtTGZnRkQxcG5ESDdXZTdhcGhia29GR2RJWlB1T0wyN2NleXY0enpTQlhYbkN2STRGRjNvbk5IMV9TRE9rNUp5MTFXZUw3ZTJsR1Z2UEUydm9MRFhhVlBFd0FPSURsdHppeG16NUxWcXFTbU9VcFNwVmMtYTh5M3JpRkRJRkdtWktpMFBGRTQwUG1lUllQdnRvNzVyTGt1dXc?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV21tNkdwamZqdVNlNld1dEF1V2tpRmRUOW5EVFF4UXc1MjlmLU9sZWxSM2VkQ2U2Wkd4NFdVbDJwNDE0N0FvbHNKY0R2ZnNkNlJEWnFIYkZaRjMxeEFkQXBPeUg0QmUxWDlDdXRmMTdBT3dJYk1wd1FzYlNpOXhfQk9n?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YSmtCMHM0U2NkSWFHa0pzcFRycS1DRS1CbW1makRqVmpaMWNKdTFzVnBuZGdUUWJRVE5YNUZEYWdzY29PbFdqOVdkelpkWnVqWDdmemtmU21qZw?oc=5",
     "https://news.google.com/rss/articles/CBMihghBVV95cUxQNkphaGlGSS15bzJKbEJNUXlDa1VidmVGT1lSN1VTVTRidlByWWpLaVZUSzEtZHhoeC1PeVRJN3EyYXhvckg4OElBZzBnQWtGeDVJTjYwajd6OWJGeWNiVmRDbFZROUt1MEZKdzYzMUhkTVdxUkhaTEdpbE1PR2tmaHplcHN2NVdHUm12ZDNvaEJyYldDVng0ZThrcXJRanJXbTM1TlB4UkFLQVdtUkxTVnVHYnZLZGhSU2lrak5idk9pY0VFcnpabkNzQzBsaEVrTDAtTFZNazlQdks1WGtSSHZCek9hcUliSHgzOTMwTDM5OXFLVkh4UC1iOXEySG11VnZjNDA5d25pQ1pUejgtWGN3OUp3V2VJSFhkSXM0WUdzWU1tMzhtX18wb2pBbmJLeGZhb3lUblZOQ21KOGNybXBsTG56aEdfa0xlZjk2Nm9icVc2NTY",
@@ -79,13 +75,13 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oR0ROd1pHSFNxVlpSYTdzWWNoMzN5V3ZjUWYtSVZfcWVBRnBPS0lGV0lncDRZdURGZDhHb1p5WHBOUEFQUTMzeEZ2YVdRZ2hPNkJLb2ctMm1uLWUwZmxXSGRxa3ZwUnFnYXh6V2Mtc2M?oc=5",
     "https://www.bbc.com/thai/articles/cmx20805gl9wo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.com/thai/articles/c623j9707m53o?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uSm1jTDhHX3RIdUtteDY5b0UwSU51YjBfLTE3Mnk0aXVpQzRRWl9sYm92Tk9WXzl1OVgwR1ZDWlRRMjE1TkJUWC14N1pvdmlmdGdreVREbFJTaWlpbExobldrNmdIV1ZiaERYTE9xb1VBWVlCeVE?oc=5"
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uSm1jTDhHX3RIdUtteDY5b0UwSU51YjBfLTE3Mnk0aXVpQzRRWl9sYm92Tk9WXzl1OVgwR1ZDWlRRMjE1TkJUWC14N1pvdmlmdGdreVREbFJTaWlpbExobldrNmdIV1ZiaERYTE9xb1VBWVlCeVE?oc=5",
+    "https://prachatai.com/journal/2026/12/119709",
+    "https://www.bbc.com/thai/articles/crgj3p6v9q9no?at_medium=RSS&at_campaign=rss",
+    "https://prachatai.com/journal/2026/12/119732",
+    "https://news.google.com/rss/articles/CBMinAdBVV95cUxOOTVvZjd2V1hoTXRINW95bTdBVFlIOWRUdnhsX2xHSEdvdG1VYjFSeXNScDFvcjdLWkU4OTc5dWJUWTMzdkl4cHhzRTBOaHhqdDBnYURGNU5sR3BNRjIyM05tSFpYN0xViWpIYWFlYkN5c1VycHRaWjFFcmpESnRrTlgzd2pPTDAwNS1FOUd4ZTA5ZGIyOVZzQk5xdllKeWx4SUZ2TkR1N2c1S1dsRVpiNzVxdHBzQVRwdklZZzBEb2pDSVpUMlJwU2dnbUpzQmF4YzhxYnpyanRHbTZTeTNrZ1hlQ2JFZnVCSHo5RUtnQ3dIQmVUZV90bmJDck5XLWFYb1BrX3NOLXFTTVNBMkRXUDdBTE9vSnFGVkdaSVVvaHdPRk5WWm1fUVF1bTlPcnRzbzJRcUhLZlFRZDFJVUdib0FoelRvckFoSm9GTE1SWmZuTmtTVFV"
   ],
   "used_titles": [
-    "รมต.ศึกษาเกาหลีใต้ลาออกรับผิดชอบปม AI โกงสอบเข้ามหาลัยทำระบบป่วน",
-    "ออสเตรเลียชำระประวัติศาสตร์ปมบังคับพรากลูก 42 ปีสะท้อนอำนาจรัฐล้นเกิน",
-    "หนัง ‘9 วัดสู่สวรรค์’ สำรวจศรัทธาและความตายผ่านโรดทริปครอบครัวไทยจีน",
-    "ทรัมป์รุกเจรจาอิหร่านสกัดนิวเคลียร์หวังจัดระเบียบความมั่นคงโลกใหม่",
     "มหาวิทยาลัยสหรัฐฯ ยกระดับเกณฑ์คัดเลือก สกัดใบสมัครใช้ AI เขียนเพื่อความเท่าเทียม",
     "อย. ผนึกกำลัง สสจ. ทั่วประเทศ ตรวจเข้มโลหะหนักในอาหาร สร้างความเชื่อมั่นประชาชน",
     "ศ.ดร.ยศชนัน ลงพื้นที่แม่สาย ดึงภาคประชาสังคมร่วมเจรจาข้ามพรมแดนแก้ปัญหาน้ำท่วม",
@@ -161,16 +157,19 @@
     "กสศ. เผยเด็กไทยหลุดระบบการศึกษาพุ่ง 6 แสนคน เร่งแก้ปัญหาความยากจนแฝง",
     "อนุทินโต้กลับฝ่ายค้านปมโกงเลือก สว. ซัดกลับเป็นแค่ 'มโนธิปไตย' ไร้หลักฐาน",
     "ผู้เชี่ยวชาญเตือนโลกเสี่ยงสงครามอวกาศ หลังมหาอำนาจเร่งทดสอบอาวุธทำลายดาวเทียม",
-    "อิหร่านปลดล็อก! อนุญาตผู้หญิงทำใบขับขี่มอเตอร์ไซค์ครั้งแรกภายใต้เงื่อนไขฮิญาบ"
+    "อิหร่านปลดล็อก! อนุญาตผู้หญิงทำใบขับขี่มอเตอร์ไซค์ครั้งแรกภายใต้เงื่อนไขฮิญาบ",
+    "นักวิชาการถอดรหัสการรื้อฟื้น \"ภาพลักษณ์เจ้านายฝ่ายเหนือ\" ผ่านวัฒนธรรมลูกผสม",
+    "รังสิมันต์ โรม เปิดแผลสินบน 40 ล้าน จี้อนุทินแจงปมปกป้อง สส. เอี่ยวเว็บพนัน",
+    "กองกำลังกะเหรี่ยงรวมตัวไว้อาลัย พล.อ.ซอ จอห์นนี สะท้อนเอกภาพเหนือความขัดแย้ง",
+    "สหรัฐฯ ฟ้องผู้บริหารจีนลอบส่งชิป AI โยงเครือข่ายสัมพันธ์ลับอดีตคนรักซีอีโอ Nvidia"
   ],
   "last_theory_ids": [
-    "direct_instruction",
-    "interest_4_phases",
-    "piaget_constructivism",
-    "vygotsky_scaffolding"
+    "concrete_to_abstract",
+    "novice_to_expert",
+    "externalization_reflection",
+    "connectivism_ecological"
   ],
   "sent_slots": [
-    "2026-11-13_evening",
     "2026-11-14_morning",
     "2026-11-14_evening",
     "2026-11-15_evening",
@@ -199,8 +198,9 @@
     "2026-12-06_morning",
     "2026-12-07_morning",
     "2026-12-08_morning",
-    "2026-12-08_evening"
+    "2026-12-08_evening",
+    "2026-12-09_evening"
   ],
-  "run_count": 51,
-  "updated_at": "2026-12-08T11:00:48.942Z"
+  "run_count": 52,
+  "updated_at": "2026-12-09T11:41:27.048Z"
 }
