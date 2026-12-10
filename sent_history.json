@@ -1,9 +1,5 @@
 {
   "used_urls": [
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV21tNkdwamZqdVNlNld1dEF1V2tpRmRUOW5EVFF4UXc1MjlmLU9sZWxSM2VkQ2U2Wkd4NFdVbDJwNDE0N0FvbHNKY0R2ZnNkNlJEWnFIYkZaRjMxeEFkQXBPeUg0QmUxWDlDdXRmMTdBT3dJYk1wd1FzYlNpOXhfQk9n?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YSmtCMHM0U2NkSWFHa0pzcFRycS1DRS1CbW1makRqVmpaMWNKdTFzVnBuZGdUUWJRVE5YNUZEYWdzY29PbFdqOVdkelpkWnVqWDdmemtmU21qZw?oc=5",
-    "https://news.google.com/rss/articles/CBMihghBVV95cUxQNkphaGlGSS15bzJKbEJNUXlDa1VidmVGT1lSN1VTVTRidlByWWpLaVZUSzEtZHhoeC1PeVRJN3EyYXhvckg4OElBZzBnQWtGeDVJTjYwajd6OWJGeWNiVmRDbFZROUt1MEZKdzYzMUhkTVdxUkhaTEdpbE1PR2tmaHplcHN2NVdHUm12ZDNvaEJyYldDVng0ZThrcXJRanJXbTM1TlB4UkFLQVdtUkxTVnVHYnZLZGhSU2lrak5idk9pY0VFcnpabkNzQzBsaEVrTDAtTFZNazlQdks1WGtSSHZCek9hcUliSHgzOTMwTDM5OXFLVkh4UC1iOXEySG11VnZjNDA5d25pQ1pUejgtWGN3OUp3V2VJSFhkSXM0WUdzWU1tMzhtX18wb2pBbmJLeGZhb3lUblZOQ21KOGNybXBsTG56aEdfa0xlZjk2Nm9icVc2NTY",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhMVdBMTM0amdtazJXMzJUZHlHNkEwM19BZm95TW4xU1laNnhYSGJ6V3pvUllDOVNFaVVKc1RqbGl4dV9oRTM1TTJsWmlmeW9sQWFv?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaXpKUnNZUi1nQmUwOFJ0SnQ4UFZQYmxURHJ4eEZUNm9SN3dEZ2pzeFdYeXhSal9yU1NRaFctaThqcEJtU1ppYm1QbVpCOHBScGpaLWpBTkhySUwxX0s5UFZYbHl1N3ZDaHpWVnYzWTh3X1p1YWJwdnF1T0xfSmNldDZ6V0JFZE45?oc=5",
     "https://www.bbc.com/thai/articles/c6y80nkdp0dgo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.com/thai/articles/c6vg2qle0p3no?at_medium=RSS&at_campaign=rss",
@@ -79,13 +75,13 @@
     "https://prachatai.com/journal/2026/12/119709",
     "https://www.bbc.com/thai/articles/crgj3p6v9q9no?at_medium=RSS&at_campaign=rss",
     "https://prachatai.com/journal/2026/12/119732",
-    "https://news.google.com/rss/articles/CBMinAdBVV95cUxOOTVvZjd2V1hoTXRINW95bTdBVFlIOWRUdnhsX2xHSEdvdG1VYjFSeXNScDFvcjdLWkU4OTc5dWJUWTMzdkl4cHhzRTBOaHhqdDBnYURGNU5sR3BNRjIyM05tSFpYN0xViWpIYWFlYkN5c1VycHRaWjFFcmpESnRrTlgzd2pPTDAwNS1FOUd4ZTA5ZGIyOVZzQk5xdllKeWx4SUZ2TkR1N2c1S1dsRVpiNzVxdHBzQVRwdklZZzBEb2pDSVpUMlJwU2dnbUpzQmF4YzhxYnpyanRHbTZTeTNrZ1hlQ2JFZnVCSHo5RUtnQ3dIQmVUZV90bmJDck5XLWFYb1BrX3NOLXFTTVNBMkRXUDdBTE9vSnFGVkdaSVVvaHdPRk5WWm1fUVF1bTlPcnRzbzJRcUhLZlFRZDFJVUdib0FoelRvckFoSm9GTE1SWmZuTmtTVFV"
+    "https://news.google.com/rss/articles/CBMinAdBVV95cUxOOTVvZjd2V1hoTXRINW95bTdBVFlIOWRUdnhsX2xHSEdvdG1VYjFSeXNScDFvcjdLWkU4OTc5dWJUWTMzdkl4cHhzRTBOaHhqdDBnYURGNU5sR3BNRjIyM05tSFpYN0xViWpIYWFlYkN5c1VycHRaWjFFcmpESnRrTlgzd2pPTDAwNS1FOUd4ZTA5ZGIyOVZzQk5xdllKeWx4SUZ2TkR1N2c1S1dsRVpiNzVxdHBzQVRwdklZZzBEb2pDSVpUMlJwU2dnbUpzQmF4YzhxYnpyanRHbTZTeTNrZ1hlQ2JFZnVCSHo5RUtnQ3dIQmVUZV90bmJDck5XLWFYb1BrX3NOLXFTTVNBMkRXUDdBTE9vSnFGVkdaSVVvaHdPRk5WWm1fUVF1bTlPcnRzbzJRcUhLZlFRZDFJVUdib0FoelRvckFoSm9GTE1SWmZuTmtTVFV",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOVkcwTjFWeS1YbU82UXhqR2dmYzFxRUFLY19qV1h5eWY4YkttSkR4eHFrbHNEdGFOOTVndXBOXzdXSU1Oa2loZGp2VlZGRWU2cDUyWGd2TV9pSjh5VmhIYzVFN29VWlVyVUQwMGJDalBRa3hBYm5z?oc=5",
+    "https://news.google.com/rss/articles/CBMi1wZBVV95cUxOQlJYREEzQUN5TXdOWDJLWEFnQTYzRkVZTFNGd0xwcnpLM2R3WE9ydnFwRHRVc21RZF9hSnhXUDFJWnh5dDlMS0lnTjhCSWF2RUVjb0t6MGRDbnNjeHdTUnI4ZW1qb2tGOFBEcll3dVlWS05Mcmk1Qy03X09mcTJEZkFRRnBtdWJ0T2xwLTdlQjlabWVwYXJSTjBNYXpxLXpiWlRpTDRySnJOaHAxTm5YVXQzM3BRUXVJcmRFT0FNY29rYVU0aUluUVlvelJqWld2dnprUWdJS1IxNEVqeDhMZEpycUZmaVR2cWg5YkhWTFBsUzVqMFA1WU9DTWtVdDYzYXE3TVU1QXFaWk91M0NuZnc3a185eW9vSkFPdHozWDZMMzhRNGdjaHdMcFU4N2NsOHpfYUtJby1BZmprV0lmd1ltYTF2MGJkdV8yT3VnNW5qTWtqbW5",
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VZWhoT3NtUkF5T2c1MFc1ek5nSExNenZMOVphcUs0VVBCVjRrVVZwUVlGN3J6Z3pDdGlrWEs0cEhYcVRCeXg4N1F2UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TU2FORzd4c0ZqWWpRbUw4eVpkRDVGUGxEN2RObld2N29pTmpqUDNiRkZDZHBLWTFfbkl5NVM4M2FoNUljOG9ONXRDS3VsU0NCaEM0a2NUOW1Tdjg?oc=5"
   ],
   "used_titles": [
-    "มหาวิทยาลัยสหรัฐฯ ยกระดับเกณฑ์คัดเลือก สกัดใบสมัครใช้ AI เขียนเพื่อความเท่าเทียม",
-    "อย. ผนึกกำลัง สสจ. ทั่วประเทศ ตรวจเข้มโลหะหนักในอาหาร สร้างความเชื่อมั่นประชาชน",
-    "ศ.ดร.ยศชนัน ลงพื้นที่แม่สาย ดึงภาคประชาสังคมร่วมเจรจาข้ามพรมแดนแก้ปัญหาน้ำท่วม",
-    "ข่าวกรองสหรัฐฯ เตือนภัยความมั่นคงไซเบอร์ สั่งเตรียมแผนสำรองรับมือระบบล่มทั่วประเทศ",
     "KKP แนะพ่อแม่จัดพอร์ตลงทุนสู้เงินเฟ้อการศึกษา ป้องกันงบบานปลาย 15 ล้านบาท",
     "ศาลฎีกาฯ เริ่มไต่สวนคดี สว. สมัครผิดกลุ่ม สั่งห้ามสื่อเผยแพร่คำเบิกความละเอียด",
     "ผลสำรวจชี้พนักงานภาวะดิสเล็กเซียในอังกฤษไม่กล้าบอกนายจ้าง หวั่นกระทบความเชื่อมั่น",
@@ -161,16 +157,19 @@
     "นักวิชาการถอดรหัสการรื้อฟื้น \"ภาพลักษณ์เจ้านายฝ่ายเหนือ\" ผ่านวัฒนธรรมลูกผสม",
     "รังสิมันต์ โรม เปิดแผลสินบน 40 ล้าน จี้อนุทินแจงปมปกป้อง สส. เอี่ยวเว็บพนัน",
     "กองกำลังกะเหรี่ยงรวมตัวไว้อาลัย พล.อ.ซอ จอห์นนี สะท้อนเอกภาพเหนือความขัดแย้ง",
-    "สหรัฐฯ ฟ้องผู้บริหารจีนลอบส่งชิป AI โยงเครือข่ายสัมพันธ์ลับอดีตคนรักซีอีโอ Nvidia"
+    "สหรัฐฯ ฟ้องผู้บริหารจีนลอบส่งชิป AI โยงเครือข่ายสัมพันธ์ลับอดีตคนรักซีอีโอ Nvidia",
+    "Easy Money เปิดศูนย์วิเชียรวิชญ์ ปั้นผู้เชี่ยวชาญประเมินทรัพย์สินเน้นสร้างคนก่อนขยายสาขา",
+    "สภาฯ เปิดฉากอภิปรายไม่ไว้วางใจ รัฐบาลเผชิญบททดสอบความโปร่งใสในการบริหารประเทศ",
+    "สภาทนายความมอบรางวัลองค์กรสิทธิมนุษยชนดีเด่นให้ศูนย์ทนายฯ เชิดชูการปกป้องสิทธิพลเมือง",
+    "กลุ่มฮูตีโจมตีคิงดอมทาวเวอร์กลางริยาด บาดเจ็บ 13 ราย เขย่าความมั่นคงซาอุดีอาระเบีย"
   ],
   "last_theory_ids": [
-    "concrete_to_abstract",
-    "novice_to_expert",
-    "externalization_reflection",
-    "connectivism_ecological"
+    "direct_instruction",
+    "interest_4_phases",
+    "piaget_constructivism",
+    "vygotsky_scaffolding"
   ],
   "sent_slots": [
-    "2026-11-14_morning",
     "2026-11-14_evening",
     "2026-11-15_evening",
     "2026-11-17_morning",
@@ -199,8 +198,9 @@
     "2026-12-07_morning",
     "2026-12-08_morning",
     "2026-12-08_evening",
-    "2026-12-09_evening"
+    "2026-12-09_evening",
+    "2026-12-10_morning"
   ],
-  "run_count": 52,
-  "updated_at": "2026-12-09T11:41:27.048Z"
+  "run_count": 53,
+  "updated_at": "2026-12-10T01:39:42.422Z"
 }
