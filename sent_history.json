@@ -1,9 +1,5 @@
 {
   "used_urls": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaXpKUnNZUi1nQmUwOFJ0SnQ4UFZQYmxURHJ4eEZUNm9SN3dEZ2pzeFdYeXhSal9yU1NRaFctaThqcEJtU1ppYm1QbVpCOHBScGpaLWpBTkhySUwxX0s5UFZYbHl1N3ZDaHpWVnYzWTh3X1p1YWJwdnF1T0xfSmNldDZ6V0JFZE45?oc=5",
-    "https://www.bbc.com/thai/articles/c6y80nkdp0dgo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.com/thai/articles/c6vg2qle0p3no?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SWlFVaUloZHF6ZzVWODhHcEMyTG5weXVYRkoydXZiaG9zaTU4UXE4WDJmQ2w4UGhYRmhvc0JiMXNnZHBrbDhjeWVYa2VrMk5laHVEVlFuNElQLTdnZnZldWNn?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5QjhUbHh0M05pc2NzWHkwM1ZtZ0l6UWlKSEsydFRXUngyYVdMbUswSktjbzUtUF9BRHNZQ3Ntb2tmSU9QY0RNN040cXZYQ3g5MkMwNmN3WThaNEhhV3hfZUp4Q3RJU0NPbHQ0QWdmMWU4dlNyNGVRNURORjM?oc=5",
     "https://www.bbc.com/thai/articles/cqj9m3p0rw48o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.com/thai/articles/cm792ql9wpw2o?at_medium=RSS&at_campaign=rss",
@@ -79,13 +75,13 @@
     "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOVkcwTjFWeS1YbU82UXhqR2dmYzFxRUFLY19qV1h5eWY4YkttSkR4eHFrbHNEdGFOOTVndXBOXzdXSU1Oa2loZGp2VlZGRWU2cDUyWGd2TV9pSjh5VmhIYzVFN29VWlVyVUQwMGJDalBRa3hBYm5z?oc=5",
     "https://news.google.com/rss/articles/CBMi1wZBVV95cUxOQlJYREEzQUN5TXdOWDJLWEFnQTYzRkVZTFNGd0xwcnpLM2R3WE9ydnFwRHRVc21RZF9hSnhXUDFJWnh5dDlMS0lnTjhCSWF2RUVjb0t6MGRDbnNjeHdTUnI4ZW1qb2tGOFBEcll3dVlWS05Mcmk1Qy03X09mcTJEZkFRRnBtdWJ0T2xwLTdlQjlabWVwYXJSTjBNYXpxLXpiWlRpTDRySnJOaHAxTm5YVXQzM3BRUXVJcmRFT0FNY29rYVU0aUluUVlvelJqWld2dnprUWdJS1IxNEVqeDhMZEpycUZmaVR2cWg5YkhWTFBsUzVqMFA1WU9DTWtVdDYzYXE3TVU1QXFaWk91M0NuZnc3a185eW9vSkFPdHozWDZMMzhRNGdjaHdMcFU4N2NsOHpfYUtJby1BZmprV0lmd1ltYTF2MGJkdV8yT3VnNW5qTWtqbW5",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VZWhoT3NtUkF5T2c1MFc1ek5nSExNenZMOVphcUs0VVBCVjRrVVZwUVlGN3J6Z3pDdGlrWEs0cEhYcVRCeXg4N1F2UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TU2FORzd4c0ZqWWpRbUw4eVpkRDVGUGxEN2RObld2N29pTmpqUDNiRkZDZHBLWTFfbkl5NVM4M2FoNUljOG9ONXRDS3VsU0NCaEM0a2NUOW1Tdjg?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TU2FORzd4c0ZqWWpRbUw4eVpkRDVGUGxEN2RObld2N29pTmpqUDNiRkZDZHBLWTFfbkl5NVM4M2FoNUljOG9ONXRDS3VsU0NCaEM0a2NUOW1Tdjg?oc=5",
+    "https://news.google.com/rss/articles/CBMihghBVV95cUxNLW5VUnNRaGZoS3V0OFNHZkRuRjBsTmhYWXFEb2locTdUcnVTMjUxVXFxenJzVjY4Tm5SMVo3Ym5uSmlEUHVoNFU2X3M2am1TUEo0WVpIdTFmVWItNU9VTlJHMDhZSWRJZEZfT3J0T3FPbTdia3V0c2RLU0JGSmRvMEtZTnkxNnA0U3FQa2NGZVZrZnNpcDNfNk1fX2huOXVqMDBVQU1hd0tqRE1ZX1hQZWJNY1RLV0FDMHZfeURtWUpQRjJoYkhQWVdEUmhOcmNDSHA3TXNaSU1GaEpBQlFpRWFzN1pCeVQ0czZWMnFBdG5QVm9yRTkyWjI4TlVtRTZvbnpORGREbHk1YldzMi1GZDVySnBuaDJKSDhocXRDWm93UVAwVkRSOWVDd1p0U3hSMzBlYlpSRTR5MGZfODhISlBJT0tMd1dzakYxSDJaZE9MY2dzWDR",
+    "https://www.bbc.com/thai/articles/cqr7gxx2mle3o?at_medium=RSS&at_campaign=rss",
+    "https://prachatai.com/journal/2026/12/119778",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OQVQ0Ukt6S2JzMHFOb0lnVHNYWlZkVDVOY1BLb3duSW1kdVhKS3lfdWhrcG5KaUtIc2swVDdDeGYtNTdYN2pydmkzUmRyS2MxczRDeHlKVjBnSUXSAWBBVV95cUxOZGxjblgtSzEzeEl5SXRDTkNMX3NONW1NRm9kY0szMnRFV3ZzTlc2bHAzOUpNUkF6eEpmamJOaWdLWDFEWjVvVEQwUEFzWWVLUWRZVFg0N2tuYVFXeGNHemQ?oc=5"
   ],
   "used_titles": [
-    "KKP แนะพ่อแม่จัดพอร์ตลงทุนสู้เงินเฟ้อการศึกษา ป้องกันงบบานปลาย 15 ล้านบาท",
-    "ศาลฎีกาฯ เริ่มไต่สวนคดี สว. สมัครผิดกลุ่ม สั่งห้ามสื่อเผยแพร่คำเบิกความละเอียด",
-    "ผลสำรวจชี้พนักงานภาวะดิสเล็กเซียในอังกฤษไม่กล้าบอกนายจ้าง หวั่นกระทบความเชื่อมั่น",
-    "สหราชอาณาจักรคว่ำบาตร มินอ่องหล่าย-นายทหารระดับสูง เซ่นปมฆ่าล้างเผ่าพันธุ์โรฮีนจา",
     "Stanford ทุ่ม 340 ล้านบาท ปรับหลักสูตรป.ตรี สร้างทักษะ AI รับมือโลกยุคใหม่",
     "ทรัมป์กดดัน Nvidia ตั้ง 'เจนเซน หวง' คืนเก้าอี้ซีอีโอ ดันมูลค่าหุ้นพุ่งล้านล้าน",
     "ผู้แปรพักตร์แฉเกาหลีเหนือปราบปรามผู้นับถือคริสต์ สั่งสอดแนม-จำคุกเข้มงวด",
@@ -161,16 +157,19 @@
     "Easy Money เปิดศูนย์วิเชียรวิชญ์ ปั้นผู้เชี่ยวชาญประเมินทรัพย์สินเน้นสร้างคนก่อนขยายสาขา",
     "สภาฯ เปิดฉากอภิปรายไม่ไว้วางใจ รัฐบาลเผชิญบททดสอบความโปร่งใสในการบริหารประเทศ",
     "สภาทนายความมอบรางวัลองค์กรสิทธิมนุษยชนดีเด่นให้ศูนย์ทนายฯ เชิดชูการปกป้องสิทธิพลเมือง",
-    "กลุ่มฮูตีโจมตีคิงดอมทาวเวอร์กลางริยาด บาดเจ็บ 13 ราย เขย่าความมั่นคงซาอุดีอาระเบีย"
+    "กลุ่มฮูตีโจมตีคิงดอมทาวเวอร์กลางริยาด บาดเจ็บ 13 ราย เขย่าความมั่นคงซาอุดีอาระเบีย",
+    "พม.-ศธ. รุกแม่สอดเชื่อมฐานข้อมูลเด็กเปราะบาง เร่งแก้เหลื่อมล้ำทางการศึกษา",
+    "เมญ่า ซันซัน โชว์หน้าสดบนเวทีนางงาม ท้าทายการเมืองเรื่องบรรทัดฐานความงามไทย",
+    "หนัง Filipiñana ตีแผ่ความเหลื่อมล้ำชนชั้นผ่านสายตาเด็กสาวในสนามกอล์ฟหรู",
+    "ระเบิดโรงงานวัตถุระเบิดเซอร์เบียดับ 11 ศพ แรงสั่นสะเทือนเทียบเท่าแผ่นดินไหว"
   ],
   "last_theory_ids": [
-    "direct_instruction",
-    "interest_4_phases",
-    "piaget_constructivism",
-    "vygotsky_scaffolding"
+    "concrete_to_abstract",
+    "novice_to_expert",
+    "externalization_reflection",
+    "connectivism_ecological"
   ],
   "sent_slots": [
-    "2026-11-14_evening",
     "2026-11-15_evening",
     "2026-11-17_morning",
     "2026-11-18_morning",
@@ -199,8 +198,9 @@
     "2026-12-08_morning",
     "2026-12-08_evening",
     "2026-12-09_evening",
-    "2026-12-10_morning"
+    "2026-12-10_morning",
+    "2026-12-13_evening"
   ],
-  "run_count": 53,
-  "updated_at": "2026-12-10T01:39:42.422Z"
+  "run_count": 54,
+  "updated_at": "2026-12-13T13:36:22.877Z"
 }
