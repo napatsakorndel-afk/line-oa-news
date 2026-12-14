@@ -1,9 +1,5 @@
 {
   "used_urls": [
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5QjhUbHh0M05pc2NzWHkwM1ZtZ0l6UWlKSEsydFRXUngyYVdMbUswSktjbzUtUF9BRHNZQ3Ntb2tmSU9QY0RNN040cXZYQ3g5MkMwNmN3WThaNEhhV3hfZUp4Q3RJU0NPbHQ0QWdmMWU4dlNyNGVRNURORjM?oc=5",
-    "https://www.bbc.com/thai/articles/cqj9m3p0rw48o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.com/thai/articles/cm792ql9wpw2o?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PT00tWmhWY0xQN2lFcWZmYW5iYl9Hb2NlYnFzTzZHUDQybWY0YVI4alVXVlhRYUdNcHRfbGxvX195RXhpRnAwcEpFSG5ydEtMbTVWODd3U2NMRjQ?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ua1ZPMG5kQjBTbDdZaWFjN3MxdmkxWFpiNUVTdVJGZDY2eGpWU29OUnhwc1FydzVqZ3ZvRVR2Uk01aS13WWVPWFFOQnk4VHBmcTlhZ1Bn?oc=5",
     "https://www.bbc.com/thai/articles/ck5y171r842zo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.com/thai/articles/cr868g57j5wqo?at_medium=RSS&at_campaign=rss",
@@ -79,13 +75,13 @@
     "https://news.google.com/rss/articles/CBMihghBVV95cUxNLW5VUnNRaGZoS3V0OFNHZkRuRjBsTmhYWXFEb2locTdUcnVTMjUxVXFxenJzVjY4Tm5SMVo3Ym5uSmlEUHVoNFU2X3M2am1TUEo0WVpIdTFmVWItNU9VTlJHMDhZSWRJZEZfT3J0T3FPbTdia3V0c2RLU0JGSmRvMEtZTnkxNnA0U3FQa2NGZVZrZnNpcDNfNk1fX2huOXVqMDBVQU1hd0tqRE1ZX1hQZWJNY1RLV0FDMHZfeURtWUpQRjJoYkhQWVdEUmhOcmNDSHA3TXNaSU1GaEpBQlFpRWFzN1pCeVQ0czZWMnFBdG5QVm9yRTkyWjI4TlVtRTZvbnpORGREbHk1YldzMi1GZDVySnBuaDJKSDhocXRDWm93UVAwVkRSOWVDd1p0U3hSMzBlYlpSRTR5MGZfODhISlBJT0tMd1dzakYxSDJaZE9MY2dzWDR",
     "https://www.bbc.com/thai/articles/cqr7gxx2mle3o?at_medium=RSS&at_campaign=rss",
     "https://prachatai.com/journal/2026/12/119778",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OQVQ0Ukt6S2JzMHFOb0lnVHNYWlZkVDVOY1BLb3duSW1kdVhKS3lfdWhrcG5KaUtIc2swVDdDeGYtNTdYN2pydmkzUmRyS2MxczRDeHlKVjBnSUXSAWBBVV95cUxOZGxjblgtSzEzeEl5SXRDTkNMX3NONW1NRm9kY0szMnRFV3ZzTlc2bHAzOUpNUkF6eEpmamJOaWdLWDFEWjVvVEQwUEFzWWVLUWRZVFg0N2tuYVFXeGNHemQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OQVQ0Ukt6S2JzMHFOb0lnVHNYWlZkVDVOY1BLb3duSW1kdVhKS3lfdWhrcG5KaUtIc2swVDdDeGYtNTdYN2pydmkzUmRyS2MxczRDeHlKVjBnSUXSAWBBVV95cUxOZGxjblgtSzEzeEl5SXRDTkNMX3NONW1NRm9kY0szMnRFV3ZzTlc2bHAzOUpNUkF6eEpmamJOaWdLWDFEWjVvVEQwUEFzWWVLUWRZVFg0N2tuYVFXeGNHemQ?oc=5",
+    "https://prachatai.com/journal/2026/12/119709",
+    "https://www.bbc.com/thai/articles/c6ly5lypzgedo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.com/thai/articles/cw7v2gg92q0zo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.com/thai/articles/cwnv4n0drl57o?at_medium=RSS&at_campaign=rss"
   ],
   "used_titles": [
-    "Stanford ทุ่ม 340 ล้านบาท ปรับหลักสูตรป.ตรี สร้างทักษะ AI รับมือโลกยุคใหม่",
-    "ทรัมป์กดดัน Nvidia ตั้ง 'เจนเซน หวง' คืนเก้าอี้ซีอีโอ ดันมูลค่าหุ้นพุ่งล้านล้าน",
-    "ผู้แปรพักตร์แฉเกาหลีเหนือปราบปรามผู้นับถือคริสต์ สั่งสอดแนม-จำคุกเข้มงวด",
-    "ข้อมูลหลุดชี้รัสเซียสูญเสียทหารเกือบ 5 แสนนาย เซ่นสังเวยสงครามรุกรานยูเครน",
     "สภาผู้บริโภคแนะโรงเรียนสร้าง 'พื้นที่ปลอดภัยทางใจ' ยุติความรุนแรงแทนการตรวจกระเป๋า",
     "ศาลนัด 21 ธ.ค. พิจารณาคดีอาญา กกต. ปมเลือก สว. พร้อมกันพยาน 'ผู้เห็นช้างทั้งตัว'",
     "ไทย-จีน-เมียนมา ถกสารพิษข้ามแดนแต่ไร้อำนาจสั่งปิดเหมือง ทำได้เพียงเฝ้าระวังน้ำ",
@@ -161,16 +157,19 @@
     "พม.-ศธ. รุกแม่สอดเชื่อมฐานข้อมูลเด็กเปราะบาง เร่งแก้เหลื่อมล้ำทางการศึกษา",
     "เมญ่า ซันซัน โชว์หน้าสดบนเวทีนางงาม ท้าทายการเมืองเรื่องบรรทัดฐานความงามไทย",
     "หนัง Filipiñana ตีแผ่ความเหลื่อมล้ำชนชั้นผ่านสายตาเด็กสาวในสนามกอล์ฟหรู",
-    "ระเบิดโรงงานวัตถุระเบิดเซอร์เบียดับ 11 ศพ แรงสั่นสะเทือนเทียบเท่าแผ่นดินไหว"
+    "ระเบิดโรงงานวัตถุระเบิดเซอร์เบียดับ 11 ศพ แรงสั่นสะเทือนเทียบเท่าแผ่นดินไหว",
+    "มช. เผยงานวิจัยการรื้อฟื้นอัตลักษณ์เจ้านายฝ่ายเหนือผ่านพิธีกรรมประดิษฐ์",
+    "อนุทินเตรียมถอนฟ้อง 'ยิ่งชีพ iLaw' คดีหมิ่นประมาทปมเลือก สว. อ้างลดความขัดแย้ง",
+    "บัณฑิต Gen Z ในจีนเผชิญวิกฤตว่างงาน ส่งใบสมัคร 500 แห่งยังไร้การตอบรับ",
+    "มาเลเซียเตรียมรื้อฟื้นค้นหา MH370 อีกครั้ง หลังหายสาบสูญนานกว่า 10 ปี"
   ],
   "last_theory_ids": [
-    "concrete_to_abstract",
-    "novice_to_expert",
-    "externalization_reflection",
-    "connectivism_ecological"
+    "direct_instruction",
+    "interest_4_phases",
+    "piaget_constructivism",
+    "vygotsky_scaffolding"
   ],
   "sent_slots": [
-    "2026-11-15_evening",
     "2026-11-17_morning",
     "2026-11-18_morning",
     "2026-11-19_morning",
@@ -199,8 +198,9 @@
     "2026-12-08_evening",
     "2026-12-09_evening",
     "2026-12-10_morning",
-    "2026-12-13_evening"
+    "2026-12-13_evening",
+    "2026-12-14_morning"
   ],
-  "run_count": 54,
-  "updated_at": "2026-12-13T13:36:22.877Z"
+  "run_count": 55,
+  "updated_at": "2026-12-14T02:34:39.323Z"
 }
