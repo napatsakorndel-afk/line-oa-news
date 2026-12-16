@@ -1,9 +1,5 @@
 {
   "used_urls": [
-    "https://news.google.com/rss/articles/CBMimghBVV95cUxNdV9ycWc1NDlhV2ZYVlhPdlMwMGg2M1Z3NlVGa2FwaHVrcW81bWdLT21NR2gyMTNtRmNZV1BFNWtTV1FxLUdXcU1nX3RrcjRraF9neEo5eVZ0MWstckk5bzdadnhBanlJcGdtVzNPWGQ2N1A4Ry1URVM0bDJEbEkxSnBWbVYtaXNXQ24ycTVyU0VzYUVXTFJSWC1kR3lUVWJJc19ZWkExZTR3OUlpcGRVZmtRRnNDVlBfZG9NVDNLbmZfM3lfVlFrak51a1ZUblhQdmc1RUhJcFZDRjFEVzBhaDhZSmFZalNoU3ROejZ3N3VUSHp3MjNVcUtOZzdGZWZQMlRuOUU2VGpiTGRaOUJCMWlUM0xNMXJVcmRzSWZYdjdET01udExrWXdqQnNKdHVIdjFtSEVUZFpyNjFVVDh2Um42cXpzNW9zRzR6N29ZZG9qZkdRTzU",
-    "https://prachatai.com/journal/2026/11/119570",
-    "https://prachatai.com/journal/2026/11/119582",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBbUlUazB4a1hiaWg0bThXYzdMWDQzT0NRWjh6QnU4TVVZcmFwRmFaeHU3cHZwMldiWl92N2htZjd4emRiU3VlU1d3akpETzlvVnJfS1hZbXJXaGVWRUE",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVVBSajcwcUVrU2Q4OV8ycmNwcm5VcUtVWmhQQndDd19pSTVKSlhOZmJJWTk4UU9fRW1ZUmtER2JOOHpJLXdFSU1oZEcwU1RpcDVteDBNT1ZpOENLUEt3WkFKcklkUXFyWk51NnBYR0NrMEd3ajdrdDZHbkNTRmthNVd6MnpiVXF0Umc?oc=5",
     "https://www.bbc.com/thai/articles/cmgj3yz23qqgo?at_medium=RSS&at_campaign=rss",
     "https://prachatai.com/journal/2026/11/119604",
@@ -79,13 +75,13 @@
     "https://news.google.com/rss/articles/CBMi4gVBVV95cUxNeWxTekpENFRwNTNveDhhc1pIQ01fRmhpNXJfSGoxdVUyc09GV0tuZUMzX2J4enZmWmJJRW0ySS1EV1B6R3B2MWtTQWVqcHJXZ0ZtSTNCOGRjRVRSaWZwZThLZWxSWDNubTNvSmdsSjgxRXNpNzFMWWZKeGJDV3BPZUhEV2Q0YWd1eXRhMjE5Q05KaERZYmVHb3RCazRSUkczeUNxSFAwdHZDTUl6R0lsaGYyTC1BZ2IyOFhSU1pDYmVCUFd6QzdDTlJUTVJPNVpXVC1GSURGX2JCdVpjQ1l0UWdmbmxOODNCMHVoeWtRZlhQQTlIaTRraWIxTGpZTmduanR1NFY5QVVPM0Zoa3cxRlR0U21mWEQxd3B2R3VET3BoVGNfU0Mya0RtaExOLVR0cGtxYkxydGR0d1BJLVZCTUhLWkVMRF9IUkgzSkE5Yzc3TWo4NlV",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04SUc4YmZyZURQdklGSHFIbGp0MkFMUDJ4LUh4eThGZUJ6ZGhaSEFDRXI5RUpEU1NxZmNuVmZVeFF2d3Y4YS1JLXZ4bkFGaVJDRTJqUGZ5TFEtUQ?oc=5",
     "https://www.bbc.com/thai/articles/cj3vg4ew5kqvo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04SUc4YmZyZURQdklGSHFIbGp0MkFMUDJ4LUh4eThGZUJ6ZGhaSEFDRXI5RUpEU1NxZmNuVmZVeFF2d3Y4YS1JLXZ4bkFGaVJDRTJqUGZ5TFEtUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04SUc4YmZyZURQdklGSHFIbGp0MkFMUDJ4LUh4eThGZUJ6ZGhaSEFDRXI5RUpEU1NxZmNuVmZVeFF2d3Y4YS1JLXZ4bkFGaVJDRTJqUGZ5TFEtUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5EZDFzNUM0a2FxNlppdVdqZENsSnlZRU1ldHVyTzJVNkgzY0l5RFVncG9NNzVXaGpfOGtyZWVRQzNKcmxxdXlFTw?oc=5",
+    "https://www.bbc.com/thai/articles/cm792pwprg91o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.com/thai/articles/cqkg7l2y3rj0o?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mN0V5OTR2UGZOaldadFlKNTRQTlNrS0hNSWdTTWJraDhaTmI0aGJLRndYSU5ONGZTSkVpRm9lV05qUVBhZkNoXzQ0WnFhWnUxdlRGOGljN0trcTEy?oc=5"
   ],
   "used_titles": [
-    "กงสุลใหญ่จีนมอบทุนเยาวชนภูเก็ต ต่อยอดทักษะภาษาเปิดประตูสู่สากล",
-    "ศาลยกฟ้องประชาไทคดีแอนิเมชัน 2475 ชี้รายงานตามข้อเท็จจริงและวิชาชีพ",
-    "โซลาร์เซลล์ทลายพรมแดนการศึกษา แก้ปมขาดไฟฟ้าให้เด็กชายแดนไทย-พม่า",
-    "มินอ่องหล่ายเมินคำตัดสินศาลโลก ปฏิเสธข้อกล่าวหาชี้เป็นคำสั่งไม่เหมาะสม",
     "มหาวิทยาลัยไทยเร่งดึงนักศึกษาเมียนมาแก้โจทย์วิกฤตประชากรและรายได้ลด",
     "เจาะที่มา 'ผู้ทรงคุณวุฒิบอร์ดประกันสังคม' กลไกคุมงบแสนล้านที่แรงงานต้องรู้",
     "ดันสิทธิ 'Right to Repair' แก้ปมรถ EV ขยะล้นโลกจากการซ่อมแพง-อะไหล่หายาก",
@@ -161,16 +157,19 @@
     "นศ.ไทยกว่า 2.8 หมื่นคนพ้นสภาพเทอมแรก สะท้อนวิกฤตความพร้อมและระบบสนับสนุน",
     "สหรัฐฯ เสี่ยงชัตดาวน์หลังสภาคว่ำงบชั่วคราว กระทบความเชื่อมั่นเศรษฐกิจโลก",
     "ญาติร้องช่วย 16 คนไทยถูกหลอกไปรบรัสเซีย ดับแล้ว 1 ราย จี้รัฐปราบค้ามนุษย์",
-    "ทรัมป์พลิกเกมพลังงาน! เตรียมส่งออกน้ำมันให้จีน หวังลดขาดดุลและคุมอิทธิพลโลก"
+    "ทรัมป์พลิกเกมพลังงาน! เตรียมส่งออกน้ำมันให้จีน หวังลดขาดดุลและคุมอิทธิพลโลก",
+    "AIS ผนึก อว. ปั้นหลักสูตร AI Literacy สู่มหาวิทยาลัยทั่วไทย เสริมแกร่งทักษะดิจิทัล",
+    "เผยลวดลายประดับพระเมรุมาศ 'สมเด็จพระพันปีหลวง' สื่อความหมายลึกซึ้งก่อนเปิดชมจริง",
+    "แม่เหยื่อมาเลเซียฟ้องรัฐ-โรงเรียน หลังคดีลูกสาวถูกแทงเสียชีวิตใน รร. ถูกยกฟ้อง",
+    "สีจิ้นผิง หนุนความร่วมมือ จีน-สหราชอาณาจักร ชูการเงินและ AI ขับเคลื่อนเศรษฐกิจ"
   ],
   "last_theory_ids": [
-    "concrete_to_abstract",
-    "novice_to_expert",
-    "externalization_reflection",
-    "connectivism_ecological"
+    "direct_instruction",
+    "interest_4_phases",
+    "piaget_constructivism",
+    "vygotsky_scaffolding"
   ],
   "sent_slots": [
-    "2026-11-18_morning",
     "2026-11-19_morning",
     "2026-11-20_morning",
     "2026-11-21_morning",
@@ -199,8 +198,9 @@
     "2026-12-10_morning",
     "2026-12-13_evening",
     "2026-12-14_morning",
-    "2026-12-15_morning"
+    "2026-12-15_morning",
+    "2026-12-16_morning"
   ],
-  "run_count": 56,
-  "updated_at": "2026-12-14T23:30:55.790Z"
+  "run_count": 57,
+  "updated_at": "2026-12-16T01:35:38.148Z"
 }
