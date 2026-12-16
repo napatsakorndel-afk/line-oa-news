@@ -1,9 +1,5 @@
 {
   "used_urls": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVVBSajcwcUVrU2Q4OV8ycmNwcm5VcUtVWmhQQndDd19pSTVKSlhOZmJJWTk4UU9fRW1ZUmtER2JOOHpJLXdFSU1oZEcwU1RpcDVteDBNT1ZpOENLUEt3WkFKcklkUXFyWk51NnBYR0NrMEd3ajdrdDZHbkNTRmthNVd6MnpiVXF0Umc?oc=5",
-    "https://www.bbc.com/thai/articles/cmgj3yz23qqgo?at_medium=RSS&at_campaign=rss",
-    "https://prachatai.com/journal/2026/11/119604",
-    "https://www.bbc.com/thai/articles/cw23jpeey710o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMi3wdBVV95cUxNUWNHc0V1cGF6YXJDSjhJRF9BcURET2hITk9UWDRtWlVBQ3lFN19QUTNzbTR5eGJJc1pXaDlBbXk5V2FZNmVuN3oySzZJRFhOeXNfVDc4dkxHdXlFS2Z2RUM1YnhKelNKa3BydVNYUV9OUjl6YzhfOVgzT3JjN1JKRXNSWHJKbzJON2Rka1hpcjUtXzNFekVwdFFRQlh6VDJxMGZ6aENVMll0TkR4dU1TX283NmFTTUc2aGNRMFBjcmtWbF9HejNtR2pQVG5LT1pmWVRFY1dzSGU0VkVvbk82TTVoUVc2bjNaZF96VGk0eW5oUkpIaVJWYUpFdWhIbmNKWktMdk9VTk9mMGg0R3FBWFc3YUdsR01ySnhzaHVjNk5tc3NNdkdxWHN4QmRRTFhSTHFXLXpjVnV2TkZaWjl5YW1yOFFNSVR6ZnZtNXlqVVJLMF9HUDF",
     "https://www.bbc.com/thai/articles/cqwy43e3pgleo?at_medium=RSS&at_campaign=rss",
     "https://prachatai.com/journal/2026/11/119609",
@@ -79,13 +75,13 @@
     "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5EZDFzNUM0a2FxNlppdVdqZENsSnlZRU1ldHVyTzJVNkgzY0l5RFVncG9NNzVXaGpfOGtyZWVRQzNKcmxxdXlFTw?oc=5",
     "https://www.bbc.com/thai/articles/cm792pwprg91o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.com/thai/articles/cqkg7l2y3rj0o?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mN0V5OTR2UGZOaldadFlKNTRQTlNrS0hNSWdTTWJraDhaTmI0aGJLRndYSU5ONGZTSkVpRm9lV05qUVBhZkNoXzQ0WnFhWnUxdlRGOGljN0trcTEy?oc=5"
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mN0V5OTR2UGZOaldadFlKNTRQTlNrS0hNSWdTTWJraDhaTmI0aGJLRndYSU5ONGZTSkVpRm9lV05qUVBhZkNoXzQ0WnFhWnUxdlRGOGljN0trcTEy?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVMzlQTkVwS1BSTnV5M3NkemFRQmxrX3pLckpxTjUtanNoMi1IZVlBVjBMOFdTczBEa09DQWt3UUhzQkVIdmx6bndVUVdEZ3B0cGdubUZwSm5Vdld4ZS05bWJ6emFvQQ?oc=5",
+    "https://prachatai.com/journal/2026/12/119809",
+    "https://www.bbc.com/thai/articles/c62e89d9pzjzo?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YQ1F4RFFEdFZlNFJmMlh3enRjUjZ1YVRyMGF6TEVaNWk5WWhWREw1bUx0cUlyLWxEeHkxeXJZenNuYldXUzlxOVZtbHlxcGEzVEUxaEt2R3lxZmM?oc=5"
   ],
   "used_titles": [
-    "มหาวิทยาลัยไทยเร่งดึงนักศึกษาเมียนมาแก้โจทย์วิกฤตประชากรและรายได้ลด",
-    "เจาะที่มา 'ผู้ทรงคุณวุฒิบอร์ดประกันสังคม' กลไกคุมงบแสนล้านที่แรงงานต้องรู้",
-    "ดันสิทธิ 'Right to Repair' แก้ปมรถ EV ขยะล้นโลกจากการซ่อมแพง-อะไหล่หายาก",
-    "วิเคราะห์กำแพงภาษีทรัมป์ระลอกใหม่ กระทบห่วงโซ่โลกแต่ไทยยังมีช่องว่างปรับตัว",
     "วิกฤตเด็กหาย 4.5 แสนคนใน 4 ปี สพฐ. เร่งรับมือมหาวิทยาลัยขาดแคลนนิสิต",
     "ไทยเสี่ยงถูกระงับชิป Nvidia ขั้นสูง ปมกังวลนอมินีดาต้าเซ็นเตอร์เลี่ยงคว่ำบาตร",
     "เปิดผลวิจัย 10 ปีข่าวปลอมคนข้ามชาติ พบวาทกรรมแย่งสิทธิถูกวนซ้ำสร้างอคติ",
@@ -161,16 +157,19 @@
     "AIS ผนึก อว. ปั้นหลักสูตร AI Literacy สู่มหาวิทยาลัยทั่วไทย เสริมแกร่งทักษะดิจิทัล",
     "เผยลวดลายประดับพระเมรุมาศ 'สมเด็จพระพันปีหลวง' สื่อความหมายลึกซึ้งก่อนเปิดชมจริง",
     "แม่เหยื่อมาเลเซียฟ้องรัฐ-โรงเรียน หลังคดีลูกสาวถูกแทงเสียชีวิตใน รร. ถูกยกฟ้อง",
-    "สีจิ้นผิง หนุนความร่วมมือ จีน-สหราชอาณาจักร ชูการเงินและ AI ขับเคลื่อนเศรษฐกิจ"
+    "สีจิ้นผิง หนุนความร่วมมือ จีน-สหราชอาณาจักร ชูการเงินและ AI ขับเคลื่อนเศรษฐกิจ",
+    "โรงเรียนอุดมศิลป์ประกาศปิดกิจการถาวรเซ่นวิกฤตเด็กเกิดต่ำและภาระหนี้สิน",
+    "ไทยกลายเป็นทางผ่านขนส่งดีบุกพม่าไปจีนทำชุมชนชายแดนแบกรับผลกระทบสิ่งแวดล้อม",
+    "คนเบื้องหลังโขนพระราชทานชูพลังผู้ชมช่วยสืบสานศิลปะวัฒนธรรมไม่ให้สูญหาย",
+    "เกาหลีใต้เปิดโปรเจกต์ AI for All ให้ประชาชนใช้แชตบอตฟรีลดช่องว่างดิจิทัล"
   ],
   "last_theory_ids": [
-    "direct_instruction",
-    "interest_4_phases",
-    "piaget_constructivism",
-    "vygotsky_scaffolding"
+    "concrete_to_abstract",
+    "novice_to_expert",
+    "externalization_reflection",
+    "connectivism_ecological"
   ],
   "sent_slots": [
-    "2026-11-19_morning",
     "2026-11-20_morning",
     "2026-11-21_morning",
     "2026-11-22_morning",
@@ -199,8 +198,9 @@
     "2026-12-13_evening",
     "2026-12-14_morning",
     "2026-12-15_morning",
-    "2026-12-16_morning"
+    "2026-12-16_morning",
+    "2026-12-16_evening"
   ],
-  "run_count": 57,
-  "updated_at": "2026-12-16T01:35:38.148Z"
+  "run_count": 58,
+  "updated_at": "2026-12-16T11:48:32.846Z"
 }
