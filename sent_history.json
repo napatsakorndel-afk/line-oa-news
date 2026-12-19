@@ -1,9 +1,5 @@
 {
   "used_urls": [
-    "https://prachatai.com/journal/2026/11/119639",
-    "https://www.bbc.com/thai/articles/c81dv0q0xdyeo?at_medium=RSS&at_campaign=rss",
-    "https://prachatai.com/journal/2026/11/119596",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PdHBBZWhlWU90Wld5SFUwejhFYXZveGZ0NTc3SERCTnJpdjN3OGFIUmJFeGVzcDVKU0l5amRkV3NMLUo2a043aDNqSFdnSElDMXNfVEVKeDc?oc=5",
     "https://news.google.com/rss/articles/CBMiR0FVX3lxTE84THZha3FRZ1FLRUNNek13LVZEQm9LNmlWWEk4eS1mRWRxTTZUT0MzZWRPVU9DYzdKZ0JPRDZVUWYzVGJuZGhZ?oc=5",
     "https://www.bbc.com/thai/articles/cqvg2r33wgl7o?at_medium=RSS&at_campaign=rss",
     "https://prachatai.com/journal/2026/12/119645",
@@ -79,13 +75,13 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNTXRscFBmOWJ6eHNfcWRGdFhIclNfZjFobU5hV3F0dG5FUDdTYVkyQmNLTVY0TnB0ejA1aUtUcklwVy1HZ0I4SzVnM0NwWmctWVh5aXVQTk9jN0k?oc=5",
     "https://www.bbc.com/thai/articles/crd9115x5plpo?at_medium=RSS&at_campaign=rss",
     "https://prachatai.com/journal/2026/12/119817",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fUjMxUUNGcDc1T2RiZENZWDhTWkFFWjBjUEs1U0xiQ05zSDQ3LXFlUEV1T2s2dVNxMlZHelU3MDNaZEIybFVMVmV2dmU0czlTdWdr?oc=5"
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fUjMxUUNGcDc1T2RiZENZWDhTWkFFWjBjUEs1U0xiQ05zSDQ3LXFlUEV1T2s2dVNxMlZHelU3MDNaZEIybFVMVmV2dmU0czlTdWdr?oc=5",
+    "https://prachatai.com/journal/2026/12/119818",
+    "https://www.bbc.com/thai/articles/cqm25230kz4mo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.com/thai/articles/c67020ne5j5lo?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01LXY3X2loSmxuSjJEUmNUUnNhT0xHTnM2SENaTXJIOFp5N2pPT0dmNmxnTDc5QlFUVTAwUDA1cGwxeGNxSkNpT2E1RERqLXNIU0M4?oc=5"
   ],
   "used_titles": [
-    "5 องค์กรไทยแฉสถิติข่าวปลอม 1.4 หมื่นชิ้น พบรัฐกุมอำนาจตรวจสอบกว่า 91%",
-    "ชาวร่อนพิบูลย์ยังเผชิญพิษสารหนูจากเหมืองแร่ 30 ปีก่อน สะท้อนความล้มเหลวรัฐ",
-    "วิกฤตขยะแบตเตอรี่ EV จ่อทะลุหลักล้านตัน ไทยไร้ระบบรีไซเคิลรองรับ Net Zero",
-    "ฝ่ายขวาสเปนคว้าชัยเลือกตั้งครั้งใหญ่ ชูธงเปลี่ยนทิศทางประเทศสู่ขั้วอนุรักษนิยม",
     "มข. จัดอบรม Anti-Bully เสริมทักษะรับมือการกลั่นแกล้งสร้างสังคมเท่าเทียม",
     "จับตาผลศาลอุทธรณ์คดี ม.112 'ทักษิณ' หลังอัยการสูงสุดสั่งสู้ต่อแม้ชั้นต้นยกฟ้อง",
     "กกต. ประกันสังคมตัดสิทธิ์ 'ธนพงษ์' อันดับ 1 ทีมก้าวหน้า พ้นบอร์ดอ้างขาดคุณสมบัติ",
@@ -161,16 +157,19 @@
     "HITAP ดัน 'โรงเรียนฉลาดเล่น' เพิ่มกิจกรรมทางกายเด็กไทย หวังลดภาระโรค NCDs ระยะยาว",
     "วุฒิสภาฟิลิปปินส์ถอดถอน 'ซารา ดูแตร์เต' พ้นรอง ปธน. พร้อมตัดสิทธิการเมืองตลอดชีวิต",
     "ศาลสั่งยุติ 'คดีพ่นกำแพงวัง' หลังยืดเยื้อเกือบ 3 ปี ปลดล็อกนักข่าวและนักกิจกรรม",
-    "สหรัฐฯ คว่ำบาตร 6 บริษัทในลาว-กัมพูชา ฐานเป็นท่อน้ำเลี้ยงแก๊งสแกมเมอร์อาเซียน"
+    "สหรัฐฯ คว่ำบาตร 6 บริษัทในลาว-กัมพูชา ฐานเป็นท่อน้ำเลี้ยงแก๊งสแกมเมอร์อาเซียน",
+    "มธ. แฉกลไก \"บริษัทม้า\" ใช้คนขายไก่ย่างบังหน้าฟอกเงินทุนสีเทา",
+    "โจชัว หว่อง ส่งจดหมายจากเรือนจำ วอนสังคมอย่าลืมการต่อสู้เพื่อประชาธิปไตย",
+    "ดีไซเนอร์อดีตแรงงานเด็ก ใช้รันเวย์ปารีสแฉความโหดร้ายฟาสต์แฟชั่น",
+    "ญี่ปุ่นทุ่มงบกลาโหมสูงสุด 54% รับมือภัยคุกคามรัสเซียและเกาหลีเหนือ"
   ],
   "last_theory_ids": [
-    "direct_instruction",
-    "interest_4_phases",
-    "piaget_constructivism",
-    "vygotsky_scaffolding"
+    "concrete_to_abstract",
+    "novice_to_expert",
+    "externalization_reflection",
+    "connectivism_ecological"
   ],
   "sent_slots": [
-    "2026-11-22_evening",
     "2026-11-23_morning",
     "2026-11-24_evening",
     "2026-11-26_morning",
@@ -199,8 +198,9 @@
     "2026-12-16_evening",
     "2026-12-17_morning",
     "2026-12-17_evening",
-    "2026-12-18_evening"
+    "2026-12-18_evening",
+    "2026-12-19_evening"
   ],
-  "run_count": 61,
-  "updated_at": "2026-12-18T11:38:24.064Z"
+  "run_count": 62,
+  "updated_at": "2026-12-19T11:01:28.877Z"
 }
