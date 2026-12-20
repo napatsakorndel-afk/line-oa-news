@@ -1,9 +1,5 @@
 {
   "used_urls": [
-    "https://news.google.com/rss/articles/CBMiR0FVX3lxTE84THZha3FRZ1FLRUNNek13LVZEQm9LNmlWWEk4eS1mRWRxTTZUT0MzZWRPVU9DYzdKZ0JPRDZVUWYzVGJuZGhZ?oc=5",
-    "https://www.bbc.com/thai/articles/cqvg2r33wgl7o?at_medium=RSS&at_campaign=rss",
-    "https://prachatai.com/journal/2026/12/119645",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJbUhHdXlKMVJEZHIwbmJPUHZzSlNJb19KckdSU0wycnJoM0J5eFlhaE4tODNhTThoOU40RG1tdEFvMm9XQ3EyWjVVQzZBUHFjdjliSm9IWQ?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzTk56R19zUV9mNW96U1NuZlVpd1I0dVBYWXJPTTNVSU1GQkh0SWdmY2JlS1RZSlVvT2k1d0hOMHFmMUtvYzVSWFNPbEUtVnFuU1hhdjJWbXpUaEU?oc=5",
     "https://www.bbc.com/thai/articles/ck792xw151nyo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.com/thai/articles/cqvg2m2vm0l0o?at_medium=RSS&at_campaign=rss",
@@ -79,13 +75,13 @@
     "https://prachatai.com/journal/2026/12/119818",
     "https://www.bbc.com/thai/articles/cqm25230kz4mo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.com/thai/articles/c67020ne5j5lo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01LXY3X2loSmxuSjJEUmNUUnNhT0xHTnM2SENaTXJIOFp5N2pPT0dmNmxnTDc5QlFUVTAwUDA1cGwxeGNxSkNpT2E1RERqLXNIU0M4?oc=5"
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01LXY3X2loSmxuSjJEUmNUUnNhT0xHTnM2SENaTXJIOFp5N2pPT0dmNmxnTDc5QlFUVTAwUDA1cGwxeGNxSkNpT2E1RERqLXNIU0M4?oc=5",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KM2dKaXNEbmF3MnlLN2tsaHhxVVk2ZXAyUmVxMzJwcDdYcUFvUWFaRzEwUTFsTEtEUU1xUF9nQi1mNW1hb0VLRGE2bUNKRUczb1c1RnZRcw?oc=5",
+    "https://prachatai.com/journal/2026/12/119848",
+    "https://www.bbc.com/thai/articles/crz9d9d5vxg2o?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EVWVBOG9PaTlTSUN4VHpSYUxkaHQzWEVUZ2lrMlJfQ2RTbUFLT2VzaWVsM3N1REt3WTBVSDRITUxYS0s3a0hJUDhMNHBZcnl3dGhvMDJqalFXSEU?oc=5"
   ],
   "used_titles": [
-    "มข. จัดอบรม Anti-Bully เสริมทักษะรับมือการกลั่นแกล้งสร้างสังคมเท่าเทียม",
-    "จับตาผลศาลอุทธรณ์คดี ม.112 'ทักษิณ' หลังอัยการสูงสุดสั่งสู้ต่อแม้ชั้นต้นยกฟ้อง",
-    "กกต. ประกันสังคมตัดสิทธิ์ 'ธนพงษ์' อันดับ 1 ทีมก้าวหน้า พ้นบอร์ดอ้างขาดคุณสมบัติ",
-    "Oxford เลือก 'Slopaganda' เป็นคำแห่งปี 2026 สะท้อนวิกฤต AI ปั่นข่าวลวงโถมโลก",
     "ผู้ปกครองสหรัฐฯ ฟ้อง Google ปมใช้ Gemini AI ในโรงเรียนหวั่นทำลายการคิดวิเคราะห์",
     "ศาลอุทธรณ์นัดชี้ชะตาคดี ม.112 'ทักษิณ ชินวัตร' วันที่ 2 ธันวาคมนี้",
     "ชาวร่อนพิบูลย์ถอดบทเรียน 30 ปี 'เมืองไข้ดำ' จี้รัฐยุติมลพิษสารหนูข้ามรุ่น",
@@ -161,16 +157,19 @@
     "มธ. แฉกลไก \"บริษัทม้า\" ใช้คนขายไก่ย่างบังหน้าฟอกเงินทุนสีเทา",
     "โจชัว หว่อง ส่งจดหมายจากเรือนจำ วอนสังคมอย่าลืมการต่อสู้เพื่อประชาธิปไตย",
     "ดีไซเนอร์อดีตแรงงานเด็ก ใช้รันเวย์ปารีสแฉความโหดร้ายฟาสต์แฟชั่น",
-    "ญี่ปุ่นทุ่มงบกลาโหมสูงสุด 54% รับมือภัยคุกคามรัสเซียและเกาหลีเหนือ"
+    "ญี่ปุ่นทุ่มงบกลาโหมสูงสุด 54% รับมือภัยคุกคามรัสเซียและเกาหลีเหนือ",
+    "โรงเรียนแจงปม ม.3 ดับหลังถูกเพื่อนทำร้าย พร้อมฟ้องคนบิดเบือนข้อมูล",
+    "นิทรรศการ Toxic Town จำลองปัญหากากอุตสาหกรรมตะวันออกจี้คนกรุงตระหนัก",
+    "สังคมเกาหลีใต้ช็อก! ติวเตอร์อัจฉริยะเสียชีวิตหลังถูกกังขาใช้ AI ช่วยสอบ",
+    "ม็อบขวาจัดอิสราเอลปะทะตำรวจเทลอาวีฟ หลังเนทันยาฮูปลุกระดมไล่รัฐบาลใหม่"
   ],
   "last_theory_ids": [
-    "concrete_to_abstract",
-    "novice_to_expert",
-    "externalization_reflection",
-    "connectivism_ecological"
+    "direct_instruction",
+    "interest_4_phases",
+    "piaget_constructivism",
+    "vygotsky_scaffolding"
   ],
   "sent_slots": [
-    "2026-11-23_morning",
     "2026-11-24_evening",
     "2026-11-26_morning",
     "2026-11-26_evening",
@@ -199,8 +198,9 @@
     "2026-12-17_morning",
     "2026-12-17_evening",
     "2026-12-18_evening",
-    "2026-12-19_evening"
+    "2026-12-19_evening",
+    "2026-12-20_evening"
   ],
-  "run_count": 62,
-  "updated_at": "2026-12-19T11:01:28.877Z"
+  "run_count": 63,
+  "updated_at": "2026-12-20T11:12:07.222Z"
 }
