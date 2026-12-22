@@ -1,9 +1,5 @@
 {
   "used_urls": [
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxTmgyTEY2UFVZYl9wWERLWlJCUEQzZjIxM19YYzBYanBpNllYQS1Jb3h2QmcwM3hMV1RFN3ZIaFNZaEF6UDhpdE9NOG10U1hZTEJ5S3lB?oc=5",
-    "https://www.bbc.com/thai/articles/c6zxv0jvjnneo?at_medium=RSS&at_campaign=rss",
-    "https://prachatai.com/journal/2026/12/119676",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vc295WWlZdU1MUXFtZVNNYUk2R2NrZmFJWUprWl9sVGJ4ZVFueHMxY3JlSHBibVhMM09pTFg2UmloUzEwSE9uYmxSNjc0UXJJSGZtc1hpaw?oc=5",
     "https://prachatai.com/journal/2026/11/119639",
     "https://prachatai.com/journal/2026/12/119645",
     "https://prachatai.com/journal/2026/11/119634",
@@ -79,13 +75,13 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BVkktTlJSbVRwbXNtRzgwMVljTEVuemhxeXlTdEk5cTJyUng4aV9EZV9YVEgwU0MxYzZmTEdEVm1JNHBYamtteERyOXk5QzFwekltanhyaHM2WjNBSlBxRFB1TmFRUldNN1Y1Qm16eU9aS3lVQVE?oc=5",
     "https://www.bbc.com/thai/articles/c6x22e1jp0gwo?at_medium=RSS&at_campaign=rss",
     "https://prachatai.com/journal/2026/12/119838",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TQ2w1SEVRb3R3cDhDcUFsVzhjYW5yQmY4QzFnWGVyQjNRYlhLRjhDUElvSUhYVjNHaGJCa1B3TTRpdGJiMDFQUFEtc29teUhHRjNNblEzMmtqajQ0?oc=5"
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TQ2w1SEVRb3R3cDhDcUFsVzhjYW5yQmY4QzFnWGVyQjNRYlhLRjhDUElvSUhYVjNHaGJCa1B3TTRpdGJiMDFQUFEtc29teUhHRjNNblEzMmtqajQ0?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5cGdSRzRtVGJnamtOdVZuXzNqQkViRHBQbGx3V1dFX0p5UllCVG02Vm54M1hmWUtZdkxxR25XV2hXdTBvY2xWSHN1dlVaWEIyVUtBSWVyLTR0b3N3U0lyVEZHSGI3Z19yVU1lMVZUaWRIeVJJNkE?oc=5",
+    "https://www.bbc.com/thai/articles/cq622r5w0n83o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.com/thai/articles/cm899w1j3zqdo?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EUXRfb3dxOWEtN0R3RnVsSXB2UUYwdUhhZTlLUzdiLVdSWk9JZHlJangycmFIbE5wMlJ4TWhlUnFfaXlMWmFjMnNUZ2FMcGxuWkZZSDBBLVloN2pXUHR3emNTYWFibFdERmhGQzNhUzU?oc=5"
   ],
   "used_titles": [
-    "Google ผนึก ม.บูรพา ปั้นทักษะดิจิทัลชลบุรี เสริมแกร่งแรงงานไทย",
-    "คนรุ่นใหม่ตระหนักโรคทางเพศสัมพันธ์แต่ไม่ป้องกัน เสี่ยงวิกฤตสาธารณสุข",
-    "ครบรอบ 1 ปีความตายพลทหารเพรชรัตน์ ทวงถามความยุติธรรมในกองทัพ",
-    "รัสเซียส่งโดรนถล่มโรงละครโอเปราเคียฟ อาคารพังยับ นักดนตรีเสียชีวิต",
     "5 องค์กรเช็กข่าวปลอมไทย 11 ปี พบรัฐคุมเบ็ดเสร็จ 91% เน้นคัดกรองตามใจผู้ตรวจ",
     "กกต.ประกันสังคมฟัน 'ธนพงษ์' พ้นบอร์ด ตัดสิทธิ์เบอร์ 1 ทีมก้าวหน้าอ้างขาดคุณสมบัติ",
     "วิกฤต 'ตี้ วรรณวลี' อดอาหารประท้วงใน ICU ทวงสิทธิประกันตัวคดี ม.112",
@@ -161,16 +157,19 @@
     "กทม. เปิดโครงการ “ปลอดภัย 360 องศา” ยกระดับสวัสดิภาพนักเรียน 437 แห่งทั่วกรุง",
     "ตรวจพบชาวต่างชาติ 240 คนบนเกาะกระบี่ สัญญาณอันตรายเครือข่ายค้ามนุษย์คืนชีพ",
     "วรเจตน์ ภาคีรัตน์ ถอดบทเรียนกฎหมาย 2 ทศวรรษ ชี้จุดบิดเบี้ยวขององค์กรอิสระไทย",
-    "สี จิ้นผิง สั่งจีนยึด \"เศรษฐกิจจริง\" เตือนเลี่ยงกับดักเก็งกำไรเพื่อความยั่งยืน"
+    "สี จิ้นผิง สั่งจีนยึด \"เศรษฐกิจจริง\" เตือนเลี่ยงกับดักเก็งกำไรเพื่อความยั่งยืน",
+    "สคบ. สั่งโรงเรียนเอกชนคืนค่าเทอมล่วงหน้ากว่า 6 แสนบาท คุ้มครองสิทธิผู้ปกครอง",
+    "ทนายพรรคประชาชนส่ง 'โรม-ณัฐชา-ธงชัย' เบิกความสู้คดีจริยธรรม 44 สส. มกราคมนี้",
+    "จีนสั่งยกเลิกฉาย 'ดูน ภาคสาม' รอบปฐมทัศน์กะทันหัน สะท้อนการควบคุมสื่อเข้มงวด",
+    "รัฐบาลอันวาร์สั่นคลอนหลังพันธมิตร BN ขู่ถอนตัว เสี่ยงมาเลเซียยุบสภาก่อนกำหนด"
   ],
   "last_theory_ids": [
-    "direct_instruction",
-    "interest_4_phases",
-    "piaget_constructivism",
-    "vygotsky_scaffolding"
+    "concrete_to_abstract",
+    "novice_to_expert",
+    "externalization_reflection",
+    "connectivism_ecological"
   ],
   "sent_slots": [
-    "2026-11-26_evening",
     "2026-11-27_morning",
     "2026-11-28_morning",
     "2026-11-29_morning",
@@ -199,8 +198,9 @@
     "2026-12-19_evening",
     "2026-12-20_evening",
     "2026-12-21_evening",
-    "2026-12-22_morning"
+    "2026-12-22_morning",
+    "2026-12-22_evening"
   ],
-  "run_count": 65,
-  "updated_at": "2026-12-22T01:00:10.602Z"
+  "run_count": 66,
+  "updated_at": "2026-12-22T12:59:47.058Z"
 }
