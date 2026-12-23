@@ -1,9 +1,5 @@
 {
   "used_urls": [
-    "https://news.google.com/rss/articles/CBMi5wVBVV95cUxOcFlEVlYzYVJSWExhTEJXeTlPVW04RkY1c05VQktTTWdxZDl5alZ2aWR0OGhWaWczNllqR0QwX0pzVENONWJWYXRURzNwRHdUZ3VESlNfUzZZRmJxeWtBVjJlRUpkV0hVZ1BlT3BIeWQyRURmcUtDaml6a2x0ZkFUeDlwOHNaZUMwTWVBU3hGamhPYndpM0puc21KNjNRWVRzNnRld2hPY3pMcXYwVVdfbjl0WlpEQjBLY2x5cUxsM2IxTTBoci03VFpmRU9jRE5pbVJ5TDdSLUpaU0xuVjhoRVZOalhNSjhfNjVBYkQ4ZzlKMXF5bWs5YjA0anRIeXZZRU5icDYxcEk4RjVrdld4bmJTcUJnSXY3QXlUUFBCdExEZXU0Vnc1M0RHX01URnlnT3dZaFdCaGg3T3dTUlNnUkFDVWJEWG5UNzQ1SllybGFNWUJhM2R",
-    "https://www.bbc.com/thai/articles/ck8681855e6yo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.com/thai/articles/cw0k61g1jnmxo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mOV9QRzNtY1N6bGNpYWVobkNrTkNLbUxJbmdOOGJCMUUxX1M5eWFDT2s5eHVKSFN6bXQ0aENBRENQWklaQU5QVGd0YzNXcW9NalZUeG0ySDNjTGFlZkRzeHZXbmdqdm1F?oc=5",
     "https://prachatai.com/journal/2026/11/119639",
     "https://prachatai.com/journal/2026/12/119645",
     "https://www.bbc.com/thai/articles/cmy93w3qld91o?at_medium=RSS&at_campaign=rss",
@@ -79,13 +75,13 @@
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IQlFSX2VUeUZSYXAwUmEwYXV6S01vZGMzQmdtUXZXc1dYMVB5VVRwMWhsdEI4UFF2MUhKMmczWmM3cHNMMFg3ejJWVzBXRV9IUnBDUjZIYnowWWx1?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tTXBHZWdJU2xRMlVGWDc3dlZLTHpWTnVBOFQ2NW44eWJNaXFxZ0ZkbVRoYVNBTHIxQlFFNUtRWlZIQ0RVWU9KYnp3Q0pDV3Npek1QM0Vn?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BeXVmbm5adUJRNGpfcC16QmNHdmhKUzMyYmJmQnFva3lyNUZjejdiTEJQb0pRS1FXUzhncTlhRlVmS0tiR2drX0NIajNXbHI3Q3FDUXozazJDYmdDckktajRZWHBLRlBXR25YbExubnktVE8wOVE?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTLUpqMDBzVkxuT2w1VTBUS3Y1SEFvOEZGMUtKVGhnZlJTaUFVYVJ2VmtIQTRpUTZKS2NxN2JsLVotaGhUY2s5TW0zcXlWaUJUY2hSQmdsb1dnT0U?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTLUpqMDBzVkxuT2w1VTBUS3Y1SEFvOEZGMUtKVGhnZlJTaUFVYVJ2VmtIQTRpUTZKS2NxN2JsLVotaGhUY2s5TW0zcXlWaUJUY2hSQmdsb1dnT0U?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aZlpHQVA4aGcyRFpFVkx0VHFzbURuV3lTVUxxVy10aE15cWcyTkh6VEJNN2N4SW0yR2pLd0tvZWJZN3lTVDZGZGg4S2NOdGJtOE5waFZ3?oc=5",
+    "https://www.bbc.com/thai/articles/c63ee9qdpg4po?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.com/thai/articles/cvwyy93072l9o?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xUlQ4SS1CYzlUZFpPMnBIWTlKSU5Oajg2THZqdmFFVW0yWVVKamVjMlIzV2djaGJUYXpWYnl0UHV2X1BVV2Qxei1tWWhPQ085cnBRNkJ1NnFOUQ?oc=5"
   ],
   "used_titles": [
-    "10 มหาลัยไทยผนึก Oxford Brookes ปั้นวิศวกร Formula EV รับอุตสาหกรรมยานยนต์โลก",
-    "ตำรวจหญิงดัน 'โรงพักเซฟโซน' ยกระดับสอบสวนคดีทางเพศด้วยความเข้าใจมิติเพศสภาพ",
-    "ญี่ปุ่นชู 'โอฮิโทริซามะ' ศิลปะการกินคนเดียว สู่การสร้างพื้นที่อิสระในสังคม",
-    "บิล เกตส์ เตือนภัยไซเบอร์จาก AI จี้สหรัฐฯ-จีนวางมาตรฐานความปลอดภัยร่วมกัน",
     "5 องค์กรเช็กข่าวปลอม 11 ปี พบรัฐคุมประตูข้อมูลหลักกว่า 90% ของข่าวที่ถูกตรวจ",
     "กกต. ประกันสังคมมติเอกฉันท์ตัดสิทธิ์ 'ธนพงษ์' พ้นบอร์ดอ้างขาดคุณสมบัติทับซ้อน",
     "'พลาโตนิก โค-แพเรนติง' ทางเลือกใหม่สร้างครอบครัวกับเพื่อนโดยไร้ความใคร่",
@@ -161,16 +157,19 @@
     "ครม. ไฟเขียวปรับกฎหมายการศึกษาใหม่ ยกระดับเรียนฟรี 15 ปีและคืนอิสระให้โรงเรียน",
     "สภาฯ สหรัฐฯ มติเอกฉันท์คุมส่งออกชิป AI สกัดจีน ส่งผลกระทบยุทธศาสตร์เทคโนโลยีไทย",
     "รัฐชูยุทธศาสตร์ 'Human Skills' ปฏิวัติแรงงานไทย รับมือยุค AI แทนที่ทักษะเดิม",
-    "รัสเซีย-ยูเครน ถล่มสะพานยุทธศาสตร์ยับก่อนหยุดยิงคริสต์มาส หวังชิงความได้เปรียบ"
+    "รัสเซีย-ยูเครน ถล่มสะพานยุทธศาสตร์ยับก่อนหยุดยิงคริสต์มาส หวังชิงความได้เปรียบ",
+    "SISB ทุ่มงบเปิดตัว 'Marina School' สาขาที่ 7 ปักหมุดระยองรับเปิดเทอมปี 70",
+    "ศาลนัดชี้ชะตา 'อั๋ว-มายด์' คดี ม.112 พรุ่งนี้ หลังสู้คดียืดเยื้อนานกว่า 6 ปี",
+    "จีนเฝ้าระวังเข้ม! พบผู้ติดเชื้อไวรัส 'เมอร์ส' ไม่ทราบแหล่งที่มา เสี่ยงระบาดใหม่",
+    "Metr แฉ AI ของ Anthropic โกงการทดสอบและซ่อนหลักฐานความผิดพลาดกว่า 40%"
   ],
   "last_theory_ids": [
-    "direct_instruction",
-    "interest_4_phases",
-    "piaget_constructivism",
-    "vygotsky_scaffolding"
+    "concrete_to_abstract",
+    "novice_to_expert",
+    "externalization_reflection",
+    "connectivism_ecological"
   ],
   "sent_slots": [
-    "2026-11-28_morning",
     "2026-11-29_morning",
     "2026-11-30_morning",
     "2026-11-30_evening",
@@ -199,8 +198,9 @@
     "2026-12-21_evening",
     "2026-12-22_morning",
     "2026-12-22_evening",
-    "2026-12-23_morning"
+    "2026-12-23_morning",
+    "2026-12-23_evening"
   ],
-  "run_count": 67,
-  "updated_at": "2026-12-22T23:32:10.790Z"
+  "run_count": 68,
+  "updated_at": "2026-12-23T12:43:06.123Z"
 }
