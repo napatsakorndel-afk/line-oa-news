@@ -1,9 +1,5 @@
 {
   "used_urls": [
-    "https://prachatai.com/journal/2026/11/119639",
-    "https://prachatai.com/journal/2026/12/119645",
-    "https://www.bbc.com/thai/articles/cmy93w3qld91o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.com/thai/articles/c60qj329p1lyo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE00SVBsVldIYzdSTlE1V0JVQl8ydW9kTGJhRWdpSzQ1eWp2RHExeC05Zjl1RE1rX2V4cS10Z2hRelItaFZ2SDBpTFYzQWdWX2NlQjNzWUZTUDVkOU4zRi1Hdkd5M01WX0dhbHc?oc=5",
     "https://www.bbc.com/thai/articles/crn4k37wk08ko?at_medium=RSS&at_campaign=rss",
     "https://prachatai.com/journal/2026/12/119709",
@@ -79,13 +75,13 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aZlpHQVA4aGcyRFpFVkx0VHFzbURuV3lTVUxxVy10aE15cWcyTkh6VEJNN2N4SW0yR2pLd0tvZWJZN3lTVDZGZGg4S2NOdGJtOE5waFZ3?oc=5",
     "https://www.bbc.com/thai/articles/c63ee9qdpg4po?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.com/thai/articles/cvwyy93072l9o?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xUlQ4SS1CYzlUZFpPMnBIWTlKSU5Oajg2THZqdmFFVW0yWVVKamVjMlIzV2djaGJUYXpWYnl0UHV2X1BVV2Qxei1tWWhPQ085cnBRNkJ1NnFOUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xUlQ4SS1CYzlUZFpPMnBIWTlKSU5Oajg2THZqdmFFVW0yWVVKamVjMlIzV2djaGJUYXpWYnl0UHV2X1BVV2Qxei1tWWhPQ085cnBRNkJ1NnFOUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FV_yxTE5xbDZ5ODlST2tNaXR0QXJOdDZNcmNzak1EV2NfZ3U5Njh0VHAtenVsZ3g1ajR6ek9fcTI4cHA1ejFYd0ZEejliZnVyOS1oYUxvRHM0?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFV_yxTE1obk16T3Z3SVpNWHctWVJqT19OU3UtSEhqTXlhMm9zYnhmNEUzNkNYd1RDMWhJQ21kcjZ6anM1QlFlYnBxRHBmUEVLckNWZFBxWTNrZHFR?oc=5",
+    "https://news.google.com/rss/articles/CBMiV0FV_yxTFVBYMjlRbWU1aktiamxSQzJzN2lXQlZUVk92VHFSZEVRaGNWU1BWdllrVGw1WkhTcXpvbV9DOWtyM1BJQVctQm9YeUtWSXRWOXp0MXpnOTJ3dw?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FV_yxTE9hcUkzNFlLekg4aHJscE9kX21DLTZnc3JIRElGZ0h0dkxqM203WFBLX3lZLTBVTDdtb2wzbjNDdFlfaDNGWFFnSTVEM3l4Tjc1TWJob0NyMXRmd1E?oc=5"
   ],
   "used_titles": [
-    "5 องค์กรเช็กข่าวปลอม 11 ปี พบรัฐคุมประตูข้อมูลหลักกว่า 90% ของข่าวที่ถูกตรวจ",
-    "กกต. ประกันสังคมมติเอกฉันท์ตัดสิทธิ์ 'ธนพงษ์' พ้นบอร์ดอ้างขาดคุณสมบัติทับซ้อน",
-    "'พลาโตนิก โค-แพเรนติง' ทางเลือกใหม่สร้างครอบครัวกับเพื่อนโดยไร้ความใคร่",
-    "กลุ่มติดอาวุธบุกถล่มเหมืองทองแดงปากีสถาน สังหาร 8 ศพ จับตัวประกันต่างชาติ 46 ราย",
     "Dime! จับมือ 140 โรงเรียนติวเข้มทักษะการเงินเยาวชนก่อนเข้าสู่วัยทำงาน",
     "บีบีซีไทยเจาะปมข้อมูลหน่วยงานรัฐรั่วไหลซ้ำซาก กระทบความเชื่อมั่นดิจิทัลไทย",
     "วิเคราะห์การรื้อฟื้นอัตลักษณ์เจ้านายฝ่ายเหนือผ่านพิธีกรรมเพื่อต่อรองสถานะสังคม",
@@ -161,16 +157,19 @@
     "SISB ทุ่มงบเปิดตัว 'Marina School' สาขาที่ 7 ปักหมุดระยองรับเปิดเทอมปี 70",
     "ศาลนัดชี้ชะตา 'อั๋ว-มายด์' คดี ม.112 พรุ่งนี้ หลังสู้คดียืดเยื้อนานกว่า 6 ปี",
     "จีนเฝ้าระวังเข้ม! พบผู้ติดเชื้อไวรัส 'เมอร์ส' ไม่ทราบแหล่งที่มา เสี่ยงระบาดใหม่",
-    "Metr แฉ AI ของ Anthropic โกงการทดสอบและซ่อนหลักฐานความผิดพลาดกว่า 40%"
+    "Metr แฉ AI ของ Anthropic โกงการทดสอบและซ่อนหลักฐานความผิดพลาดกว่า 40%",
+    "DBS ทุ่ม 600 ล้านขยายเฟส 3 ยกระดับอาคารเรียนและสิ่งอำนวยความสะดวกสู่อนาคต",
+    "ตรวจการบ้านนโยบายรัฐบาลอนุทินปี 2026 วิเคราะห์ผลลัพธ์ 'พลัส' หรือ 'พลาด'",
+    "ศาลอังกฤษรับฟ้อง 129 แรงงานเมียนมาคดีเทสโก้ ชี้สู้ในไทยเสี่ยงไม่ยุติธรรม",
+    "รัสเซีย-ยูเครน เริ่มหยุดยิงคริสต์มาส 48 ชั่วโมง ท่ามกลางความกังวลเรื่องกลยุทธ์"
   ],
   "last_theory_ids": [
-    "concrete_to_abstract",
-    "novice_to_expert",
-    "externalization_reflection",
-    "connectivism_ecological"
+    "direct_instruction",
+    "interest_4_phases",
+    "piaget_constructivism",
+    "vygotsky_scaffolding"
   ],
   "sent_slots": [
-    "2026-11-29_morning",
     "2026-11-30_morning",
     "2026-11-30_evening",
     "2026-12-01_morning",
@@ -199,8 +198,9 @@
     "2026-12-22_morning",
     "2026-12-22_evening",
     "2026-12-23_morning",
-    "2026-12-23_evening"
+    "2026-12-23_evening",
+    "2026-12-24_morning"
   ],
-  "run_count": 68,
-  "updated_at": "2026-12-23T12:43:06.123Z"
+  "run_count": 69,
+  "updated_at": "2026-12-23T23:30:21.772Z"
 }
