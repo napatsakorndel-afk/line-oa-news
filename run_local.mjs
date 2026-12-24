@@ -18,6 +18,7 @@ const HISTORY_FILE = "sent_history.json";
 const ARCHIVE_DIR = "docs";
 const ARCHIVE_JSON_FILE = path.join(ARCHIVE_DIR, "archive_data.json");
 const ARCHIVE_HTML_FILE = path.join(ARCHIVE_DIR, "index.html");
+const MARKET_JSON_FILE = path.join(ARCHIVE_DIR, "market_data.json");
 
 function loadDotEnv() {
   const envPath = path.resolve(process.cwd(), ".env");
@@ -110,7 +111,7 @@ function saveHistory(history) {
   const trimmed = {
     used_urls: (history.used_urls || []).slice(-80),
     used_titles: (history.used_titles || []).slice(-80),
-    last_theory_ids: (history.last_theory_ids || []).slice(-4),
+    last_theory_ids: (history.last_theory_ids || []).slice(-5),
     sent_slots: (history.sent_slots || []).slice(-30),
     run_count: (history.run_count || 0) + 1,
     updated_at: new Date().toISOString(),
@@ -118,20 +119,115 @@ function saveHistory(history) {
   fs.writeFileSync(HISTORY_FILE, JSON.stringify(trimmed, null, 2), "utf-8");
 }
 
-function selectRotatedTheories(history) {
+function selectRotatedTheories(history, count = 5) {
   const lastIds = new Set(history.last_theory_ids || []);
   const fresh = LEARNING_THEORY_POOL.filter((t) => !lastIds.has(t.id));
-  const picked = fresh.slice(0, 4);
-  while (picked.length < 4) {
-    picked.push(LEARNING_THEORY_POOL[picked.length % LEARNING_THEORY_POOL.length]);
+  const picked = fresh.slice(0, count);
+  let i = 0;
+  while (picked.length < count) {
+    picked.push(LEARNING_THEORY_POOL[i % LEARNING_THEORY_POOL.length]);
+    i++;
   }
   return picked;
+}
+
+// ============================================================================
+// 1.5 ระบบดึงราคาตลาดการเงิน หุ้น ทองคำ น้ำมัน ค่าเงิน & คริปโต (Live Market Snapshot)
+// ============================================================================
+const MARKET_SYMBOLS = [
+  { symbol: "^SET.BK", name: "SET Index", label: "หุ้นไทย (SET)", group: "index", unit: "จุด" },
+  { symbol: "^GSPC", name: "S&P 500", label: "หุ้นสหรัฐ (S&P 500)", group: "index", unit: "จุด" },
+  { symbol: "^IXIC", name: "NASDAQ", label: "หุ้นเทค (NASDAQ)", group: "index", unit: "จุด" },
+  { symbol: "GC=F", name: "Gold", label: "ทองคำโลก (Gold)", group: "commodity", unit: "USD/oz" },
+  { symbol: "BZ=F", name: "Brent Oil", label: "น้ำมันดิบ Brent", group: "commodity", unit: "USD/bbl" },
+  { symbol: "THB=X", name: "USD/THB", label: "ดอลลาร์/บาท", group: "fx_crypto", unit: "บาท" },
+  { symbol: "BTC-USD", name: "Bitcoin", label: "บิตคอยน์ (BTC)", group: "fx_crypto", unit: "USD" },
+  { symbol: "NVDA", name: "NVDA", label: "NVIDIA (US)", group: "stock", unit: "USD" },
+  { symbol: "AAPL", name: "AAPL", label: "Apple (US)", group: "stock", unit: "USD" },
+  { symbol: "PTT.BK", name: "PTT", label: "ปตท. (SET)", group: "stock", unit: "บาท" },
+  { symbol: "DELTA.BK", name: "DELTA", label: "เดลต้าฯ (SET)", group: "stock", unit: "บาท" },
+  { symbol: "CPALL.BK", name: "CPALL", label: "ซีพีออลล์ (SET)", group: "stock", unit: "บาท" },
+];
+
+async function fetchOneMarketQuote(item) {
+  try {
+    const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(
+      item.symbol
+    )}?interval=1d&range=5d`;
+    const res = await fetch(url, {
+      headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" },
+      signal: AbortSignal.timeout(7000),
+    });
+    if (!res.ok) return { ...item, price: null, change: null, changePct: null, sparkline: [] };
+    const data = await res.json();
+    const result = data?.chart?.result?.[0];
+    const meta = result?.meta || {};
+    const closes = (result?.indicators?.quote?.[0]?.close || []).filter(
+      (v) => typeof v === "number" && Number.isFinite(v)
+    );
+    const price =
+      typeof meta.regularMarketPrice === "number"
+        ? meta.regularMarketPrice
+        : closes.length > 0
+          ? closes[closes.length - 1]
+          : null;
+    const prev =
+      closes.length >= 2
+        ? closes[closes.length - 2]
+        : typeof meta.chartPreviousClose === "number"
+          ? meta.chartPreviousClose
+          : price;
+    const change = price !== null && prev !== null ? price - prev : null;
+    const changePct = price !== null && prev ? ((price - prev) / prev) * 100 : null;
+    return {
+      ...item,
+      price: price !== null ? Number(price.toFixed(2)) : null,
+      prevClose: prev !== null ? Number(prev.toFixed(2)) : null,
+      change: change !== null ? Number(change.toFixed(2)) : null,
+      changePct: changePct !== null ? Number(changePct.toFixed(2)) : null,
+      currency: meta.currency || item.unit,
+      sparkline: closes.map((v) => Number(v.toFixed(2))),
+    };
+  } catch (err) {
+    console.warn(`  [WARN] ดึงราคา ${item.symbol} ไม่สำเร็จ: ${err.message}`);
+    return { ...item, price: null, change: null, changePct: null, sparkline: [] };
+  }
+}
+
+async function fetchMarketSnapshot() {
+  console.log("📈 กำลังดึงราคาหุ้น ทองคำ น้ำมัน ค่าเงิน และคริปโตล่าสุด...");
+  const quotes = await Promise.all(MARKET_SYMBOLS.map((s) => fetchOneMarketQuote(s)));
+  const nowTh = new Date(Date.now() + 7 * 3600 * 1000);
+  const updatedLabel = `${nowTh.toISOString().slice(0, 10)} ${String(
+    nowTh.getUTCHours()
+  ).padStart(2, "0")}:${String(nowTh.getUTCMinutes()).padStart(2, "0")} น.`;
+  const snapshot = {
+    updated_at: new Date().toISOString(),
+    updated_label_th: updatedLabel,
+    source: "Yahoo Finance (Delayed Public Feed)",
+    quotes,
+  };
+  if (!fs.existsSync(ARCHIVE_DIR)) fs.mkdirSync(ARCHIVE_DIR, { recursive: true });
+  fs.writeFileSync(MARKET_JSON_FILE, JSON.stringify(snapshot, null, 2), "utf-8");
+  const okCount = quotes.filter((q) => q.price !== null).length;
+  console.log(`  ✅ ดึงข้อมูลตลาดสำเร็จ ${okCount}/${quotes.length} สินทรัพย์`);
+  return snapshot;
 }
 
 // ============================================================================
 // 2. ดึงข่าว RSS และกรองข่าวที่เคยส่งไปแล้วออก (Deduplication)
 // ============================================================================
 const RSS_FEEDS = {
+  finance_economy: [
+    {
+      name: "ข่าวการเงิน หุ้น & เศรษฐกิจไทย",
+      url: "https://news.google.com/rss/search?q=%E0%B8%AB%E0%B8%B8%E0%B9%89%E0%B8%99+OR+SET+OR+%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%97%E0%B8%AD%E0%B8%87+OR+%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%A1%E0%B8%B1%E0%B8%99+OR+%E0%B9%80%E0%B8%A8%E0%B8%A3%E0%B8%A9%E0%B8%90%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B9%84%E0%B8%97%E0%B8%A2&hl=th&gl=TH&ceid=TH:th",
+    },
+    {
+      name: "ข่าวธุรกิจและการลงทุน",
+      url: "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=th&gl=TH&ceid=TH:th",
+    },
+  ],
   education_learning: [
     {
       name: "ข่าวการศึกษาและการเรียนรู้",
@@ -268,6 +364,7 @@ async function fetchAllNews(history) {
   const usedTitles = new Set(history.used_titles || []);
 
   const result = {
+    finance_economy: [],
     education_learning: [],
     thai_politics: [],
     social_movement: [],
@@ -324,8 +421,8 @@ function formatCleanSummary(item, defaultText) {
 function buildFallbackFromRealNews(newsByCategory, edition, rotatedTheories) {
   const isMorning = edition === "morning";
   const greeting_message = isMorning
-    ? "☀️ สวัสดีตอนเช้าครับทุกคน! จิบกาแฟแล้วมาอัปเดต 4 เรื่องราวสำคัญรอบตัว ทั้งการศึกษา การเมืองไทย การเคลื่อนไหวทางสังคม และข่าวโลก ผ่านแว่นสังคมวิทยาและทฤษฎีการเรียนรู้ไปด้วยกันนะครับ กดปุ่ม '🎓 เจาะลึกทฤษฎี' ท้ายการ์ดเพื่ออ่านสรุปเข้าใจไวใน 1 นาทีได้เลย!"
-    : "🌇 สวัสดีตอนเย็นครับทุกคน! เหนื่อยกันไหมวันนี้? ก่อนพักผ่อนลองมาทบทวน 4 เหตุการณ์สำคัญของวัน ผ่านมุมมองโครงสร้างสังคมและทฤษฎีการเรียนรู้ที่หมุนเวียนมาฝากกันไม่ซ้ำรอบนะครับ!";
+    ? "☀️ สวัสดีตอนเช้าครับ! มาอัปเดต 5 ข่าวเด่น (การเงิน/หุ้น/ทอง/น้ำมัน, การศึกษา, การเมืองไทย, สังคม และข่าวโลก) พร้อมกระดานราคาตลาดสดประจำเช้านี้ครับ กดเปิดดูกราฟและเครื่องคิดเลขความเสี่ยงได้จากปุ่มด้านล่างเลย!"
+    : "🌇 สวัสดีตอนเย็นครับ! ก่อนพักผ่อนลองมาเช็กราคาปิดตลาดหุ้น ทองคำ น้ำมัน พร้อมทบทวน 5 ประเด็นสำคัญของวันผ่านแว่นเศรษฐศาสตร์ สังคมวิทยา และทฤษฎีการเรียนรู้ไปด้วยกันนะครับ!";
 
   const usedUrls = new Set();
   const pickUnique = (list) => {
@@ -338,6 +435,7 @@ function buildFallbackFromRealNews(newsByCategory, edition, rotatedTheories) {
     return (list && list[0]) || {};
   };
 
+  const fe = pickUnique(newsByCategory.finance_economy);
   const ed = pickUnique(newsByCategory.education_learning);
   const tp = pickUnique(newsByCategory.thai_politics);
   const sm = pickUnique(newsByCategory.social_movement);
@@ -346,6 +444,29 @@ function buildFallbackFromRealNews(newsByCategory, edition, rotatedTheories) {
   return {
     greeting_message,
     cards: [
+      {
+        category_key: "finance_economy",
+        category_label: "การเงิน เศรษฐกิจ & การลงทุน",
+        headline:
+          fe.title ||
+          "จับตาความเคลื่อนไหวตลาดหุ้น ทองคำ และน้ำมัน ท่ามกลางทิศทางดอกเบี้ยโลก",
+        what_happened: formatCleanSummary(
+          fe,
+          "สรุปภาพรวมการเคลื่อนไหวของสินทรัพย์หลักและทิศทางเศรษฐกิจที่ส่งผลต่อการตัดสินใจลงทุนของนักลงทุนมือใหม่ในสัปดาห์นี้"
+        ),
+        social_theory_name:
+          "เศรษฐศาสตร์พฤติกรรมและอคติทางความคิด (Behavioral Economics - Daniel Kahneman)",
+        social_theory_analysis:
+          "ราคาสินทรัพย์ระยะสั้นมักถูกขับเคลื่อนด้วยอารมณ์ 'กลัวตกรถ (FOMO)' และ 'กลัวขาดทุน (Loss Aversion)' มากกว่ามูลค่าพื้นฐาน นักลงทุนที่เข้าใจโครงสร้างเศรษฐกิจและจิตวิทยาฝูงชนจะรักษาสติและบริหารความเสี่ยงได้ดีกว่าครับ",
+        learning_theory_name: rotatedTheories[4] ? rotatedTheories[4].title : rotatedTheories[0].title,
+        learning_theory_reflection: rotatedTheories[4] ? rotatedTheories[4].core_idea : rotatedTheories[0].core_idea,
+        direct_instruction_steps:
+          "1) แยกข่าวชั่วคราวออกจากปัจจัยพื้นฐาน | 2) ดูความสัมพันธ์ดอกเบี้ย-ทอง-หุ้น-น้ำมัน | 3) วางแผนขนาดไม้และจุดตัดขาดทุนก่อนซื้อเสมอ",
+        reflection_question:
+          "ก่อนตัดสินใจซื้อหุ้นตัวแรก คุณมีเกณฑ์ชัดเจนหรือยังว่าจะยอมขาดทุนได้สูงสุดกี่เปอร์เซ็นต์ต่อหนึ่งไม้?",
+        source_name: fe.source_name || "ข่าวธุรกิจและการลงทุน",
+        source_url: fe.url || "https://www.set.or.th",
+      },
       {
         category_key: "education_learning",
         category_label: "การศึกษาและการเรียนรู้",
@@ -448,8 +569,8 @@ async function analyzeWithGeminiOrFallback(newsByCategory, edition, rotatedTheor
     .map((t, idx) => `การ์ดใบที่ ${idx + 1}: ต้องใช้ทฤษฎีการเรียนรู้ "${t.title}" (${t.core_idea})`)
     .join("\n");
 
-  const prompt = `คุณคือ "บรรณาธิการข่าวรางวัลพูลิตเซอร์ (Pulitzer Explanatory Journalism) ร่วมกับนักสังคมวิทยาและนักการศึกษาเชิงวิพากษ์" ที่เชี่ยวชาญการเขียนแบบ Smart Brevity (สั้น กระชับ คมชัด แต่ครบทุกประเด็น 5W1H อ่านจบเข้าใจเรื่องทั้งหมดทันทีโดยไม่ต้องเปิดลิงก์ข่าวต้นฉบับ)
-ขณะนี้คือการส่งข่าว ${editionLabel} กรุณาคัดเลือกข่าวเด่นหมวดละ 1 ข่าว รวม 4 ข่าวที่ไม่ซ้ำกันเลย (เรียงตามลำดับ: education_learning, thai_politics, social_movement, world_news) จากข้อมูล RSS จริงด้านล่างนี้ (โดยเลือกข่าวที่มีเนื้อหาชัดเจนที่สุดในหมวดนั้น)
+  const prompt = `คุณคือ "บรรณาธิการข่าวรางวัลพูลิตเซอร์ (Pulitzer Explanatory Journalism) ร่วมกับนักวิเคราะห์เศรษฐกิจ-การลงทุน และนักสังคมวิทยา-นักการศึกษาเชิงวิพากษ์" ที่เชี่ยวชาญการเขียนแบบ Smart Brevity (สั้น กระชับ คมชัด ครบทุกประเด็น 5W1H อ่านจบเข้าใจเรื่องทั้งหมดทันทีโดยไม่ต้องเปิดลิงก์ข่าวต้นฉบับ)
+ขณะนี้คือการส่งข่าว ${editionLabel} กรุณาคัดเลือกข่าวเด่นหมวดละ 1 ข่าว รวม 5 ข่าวที่ไม่ซ้ำกันเลย (เรียงตามลำดับ: finance_economy, education_learning, thai_politics, social_movement, world_news) จากข้อมูล RSS จริงด้านล่างนี้ (โดยเลือกข่าวที่มีเนื้อหาชัดเจนที่สุดในหมวดนั้น)
 
 ข้อบังคับการหมุนเวียนทฤษฎีการเรียนรู้ประจำรอบนี้ (เพื่อไม่ให้ซ้ำกับรอบก่อนหน้า):
 ${assignedTheoriesText}
@@ -460,18 +581,18 @@ ${assignedTheoriesText}
 3. เนื้อข่าวสรุป (what_happened) ต้องใช้เทคนิค "พีระมิดหัวกลับ (Inverted Pyramid) + 5W1H + Smart Brevity" ความยาวประมาณ 240-360 ตัวอักษร แบ่งจังหวะให้อ่านง่าย ครบ 3 มิติในย่อหน้าเดียว:
    - • [เกิดอะไรขึ้น]: ระบุ ใคร ทำอะไร ที่ไหน อย่างไร (ใส่ตัวเลข/หน่วยงาน/ข้อเท็จจริงสำคัญให้เห็นภาพทันที)
    - • [ต้นสายปลายเหตุ]: ทำไมเรื่องนี้ถึงเกิดขึ้น หรือมีบริบทที่มาอย่างไร
-   - • [ทำไมเรื่องนี้สำคัญ]: ส่งผลกระทบต่อประชาชน ผู้เรียน หรือโครงสร้างสังคมอย่างไร
+   - • [ทำไมเรื่องนี้สำคัญ]: ส่งผลกระทบต่อประชาชน นักลงทุนมือใหม่ ผู้เรียน หรือโครงสร้างสังคมอย่างไร
 
 ในแต่ละการ์ดต้องมีฟิลด์ครบดังนี้:
-- category_key: "education_learning" | "thai_politics" | "social_movement" | "world_news"
-- category_label: "การศึกษาและการเรียนรู้" | "การเมืองไทย" | "การเคลื่อนไหวทางสังคม" | "ข่าวสำคัญของโลก"
+- category_key: "finance_economy" | "education_learning" | "thai_politics" | "social_movement" | "world_news"
+- category_label: "การเงิน เศรษฐกิจ & การลงทุน" | "การศึกษาและการเรียนรู้" | "การเมืองไทย" | "การเคลื่อนไหวทางสังคม" | "ข่าวสำคัญของโลก"
 - headline: พาดหัวข่าวแบบมืออาชีพ กระชับ คมชัด ครบใจความ (ไม่เกิน 85 ตัวอักษร)
 - what_happened: สรุปข้อเท็จจริงครบ 5W1H แบบพีระมิดหัวกลับ 3 มิติ (• เกิดอะไรขึ้น • ต้นสายปลายเหตุ • ทำไมเรื่องนี้สำคัญ) ภาษาไทยล้วน อ่านเข้าใจทันทีแม้ไม่ได้ตามข่าวมาก่อน
-- social_theory_name: ชื่อทฤษฎีสังคมวิทยาหรือรัฐศาสตร์ที่เข้ากับข่าวที่สุด 1-2 ทฤษฎี
-- social_theory_analysis: วิเคราะห์เชื่อมโยงข้อเท็จจริงในข่าวเข้ากับโครงสร้างอำนาจ/ความเหลื่อมล้ำ/พลวัตสังคมอย่างตรงจุด กระชับ เป็นระบบ เข้าใจง่าย
+- social_theory_name: ชื่อทฤษฎีเศรษฐศาสตร์/จิตวิทยาการลงทุน (สำหรับหมวด finance_economy) หรือทฤษฎีสังคมวิทยา/รัฐศาสตร์ (สำหรับหมวดอื่น)
+- social_theory_analysis: วิเคราะห์เชื่อมโยงข้อเท็จจริงในข่าวเข้ากับกลไกตลาด/ผลกระทบต่อนักลงทุน หรือโครงสร้างอำนาจ/พลวัตสังคมอย่างตรงจุด กระชับ เป็นระบบ เข้าใจง่าย
 - learning_theory_name: ชื่อทฤษฎีการเรียนรู้ตามที่กำหนดให้ในการ์ดใบนั้นๆ
 - learning_theory_reflection: อธิบายเชื่อมโยงเหตุการณ์ในข่าวเข้ากับแก่นทฤษฎีการเรียนรู้ที่ได้รับมอบหมายตามโครงสร้าง 4 คะแนนเต็ม (ระบุคำสำคัญของทฤษฎี + ผูกกับพฤติกรรม/ปรากฏการณ์ในข่าวอย่างเป็นรูปธรรม)
-- direct_instruction_steps: สรุปแก่นการนำไปใช้แบบ Direct Instruction 3 ขั้นตอนสั้นๆ (1) แก่นทฤษฎีคืออะไร | 2) เห็นจากข่าวนี้ตรงไหน | 3) เอาไปปรับใช้ในชีวิต/การเรียนอย่างไร) ความยาวไม่เกิน 250 ตัวอักษร
+- direct_instruction_steps: สรุปแก่นการนำไปใช้แบบ Direct Instruction 3 ขั้นตอนสั้นๆ (1) แก่นทฤษฎีคืออะไร | 2) เห็นจากข่าวนี้ตรงไหน | 3) เอาไปปรับใช้ในชีวิต/การลงทุน/การเรียนอย่างไร) ความยาวไม่เกิน 250 ตัวอักษร
 - reflection_question: คำถามชวนคิดท้ายข่าว 1 ข้อที่คมคาย เพื่อกระตุ้น Reflection, Articulation และยกระดับความสนใจจาก Situational interest ไปสู่ Individual interest
 - source_name: ชื่อสำนักข่าวอ้างอิง
 - source_url: ลิงก์ข่าวต้นฉบับจริงจากฟิลด์ url ของข่าวนั้นๆ โดยตรง ห้ามแต่ง URL เอง
@@ -540,6 +661,13 @@ ${JSON.stringify(newsByCategory, null, 2)}`;
 // 3. สร้างการ์ด LINE Flex Carousel พร้อมปุ่ม Direct Instruction & คลังความรู้
 // ============================================================================
 const THEMES = {
+  finance_economy: {
+    header_bg: "#064E3B",
+    badge_bg: "#D1FAE5",
+    badge_text: "#065F46",
+    accent: "#059669",
+    icon: "💰",
+  },
   education_learning: {
     header_bg: "#4C1D95",
     badge_bg: "#EDE9FE",
@@ -826,6 +954,177 @@ function buildBubble(card, edition, cardId) {
 }
 
 // ============================================================================
+// 3.5 การ์ดสรุปตลาดการเงิน หุ้น ทองคำ น้ำมัน ค่าเงิน & คริปโต (LINE Flex Market Card)
+// ============================================================================
+function fmtNum(v, decimals = 2) {
+  if (typeof v !== "number" || !Number.isFinite(v)) return "-";
+  return v.toLocaleString("en-US", { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
+}
+
+function buildMarketSnapshotBubble(marketSnapshot, edition) {
+  const quotes = (marketSnapshot && marketSnapshot.quotes) || [];
+  const primarySymbols = ["^SET.BK", "^GSPC", "^IXIC", "GC=F", "BZ=F", "THB=X", "BTC-USD", "NVDA", "PTT.BK"];
+  const picked = primarySymbols
+    .map((s) => quotes.find((q) => q.symbol === s))
+    .filter((q) => q && q.price !== null);
+
+  const rows = picked.map((q) => {
+    const up = (q.changePct ?? 0) >= 0;
+    const color = q.changePct === null ? "#94A3B8" : up ? "#34D399" : "#FB7185";
+    const arrow = q.changePct === null ? "" : up ? "▲ " : "▼ ";
+    const pctText = q.changePct === null ? "-" : `${arrow}${Math.abs(q.changePct).toFixed(2)}%`;
+    return {
+      type: "box",
+      layout: "horizontal",
+      alignItems: "center",
+      paddingTop: "6px",
+      paddingBottom: "6px",
+      contents: [
+        {
+          type: "text",
+          text: q.label,
+          size: "xs",
+          color: "#E2E8F0",
+          weight: "bold",
+          flex: 5,
+        },
+        {
+          type: "text",
+          text: fmtNum(q.price, q.symbol === "BTC-USD" ? 0 : 2),
+          size: "xs",
+          color: "#FFFFFF",
+          weight: "bold",
+          align: "end",
+          flex: 3,
+        },
+        {
+          type: "text",
+          text: pctText,
+          size: "xxs",
+          color,
+          weight: "bold",
+          align: "end",
+          flex: 3,
+        },
+      ],
+    };
+  });
+
+  const editionLabel = edition === "morning" ? "🌅 อัปเดตเช้า" : "🌇 อัปเดตเย็น";
+  return {
+    type: "bubble",
+    size: "mega",
+    header: {
+      type: "box",
+      layout: "vertical",
+      backgroundColor: "#064E3B",
+      paddingAll: "18px",
+      spacing: "sm",
+      contents: [
+        {
+          type: "box",
+          layout: "horizontal",
+          justifyContent: "space-between",
+          alignItems: "center",
+          contents: [
+            {
+              type: "box",
+              layout: "vertical",
+              backgroundColor: "#FDE68A",
+              cornerRadius: "20px",
+              paddingStart: "10px",
+              paddingEnd: "10px",
+              paddingTop: "4px",
+              paddingBottom: "4px",
+              contents: [
+                {
+                  type: "text",
+                  text: "📈 MARKET PULSE",
+                  color: "#78350F",
+                  size: "xs",
+                  weight: "bold",
+                },
+              ],
+            },
+            {
+              type: "text",
+              text: editionLabel,
+              color: "#A7F3D0",
+              size: "xxs",
+              align: "end",
+            },
+          ],
+        },
+        {
+          type: "text",
+          text: "สรุปราคาหุ้น ทองคำ น้ำมัน & ค่าเงิน",
+          color: "#FFFFFF",
+          size: "md",
+          weight: "bold",
+          wrap: true,
+          margin: "md",
+        },
+        {
+          type: "text",
+          text: `อัปเดต: ${marketSnapshot?.updated_label_th || "-"}`,
+          color: "#A7F3D0",
+          size: "xxs",
+        },
+      ],
+    },
+    body: {
+      type: "box",
+      layout: "vertical",
+      backgroundColor: "#0F172A",
+      paddingAll: "16px",
+      spacing: "xs",
+      contents:
+        rows.length > 0
+          ? rows
+          : [
+              {
+                type: "text",
+                text: "กำลังเชื่อมต่อข้อมูลราคาตลาดล่าสุด กดเปิดกระดานสดด้านล่างได้เลยครับ",
+                color: "#CBD5E1",
+                size: "xs",
+                wrap: true,
+              },
+            ],
+    },
+    footer: {
+      type: "box",
+      layout: "vertical",
+      backgroundColor: "#1E293B",
+      paddingAll: "14px",
+      spacing: "sm",
+      contents: [
+        {
+          type: "button",
+          style: "primary",
+          color: "#059669",
+          height: "sm",
+          action: {
+            type: "uri",
+            label: "📈 เปิดกระดานหุ้น & กราฟสด",
+            uri: `${GITHUB_PAGES_BASE_URL}markets.html`,
+          },
+        },
+        {
+          type: "button",
+          style: "secondary",
+          height: "sm",
+          action: {
+            type: "uri",
+            label: "🧮 เครื่องคิดเลขบริหารความเสี่ยง",
+            uri: `${GITHUB_PAGES_BASE_URL}markets.html#calculator`,
+          },
+        },
+      ],
+    },
+  };
+}
+
+// ============================================================================
 // 4. สร้างเว็บไซต์คลังความรู้ย้อนหลังอัตโนมัติ (GitHub Pages Knowledge Archive)
 // ============================================================================
 function buildKnowledgeHubBubble() {
@@ -901,9 +1200,21 @@ function buildKnowledgeHubBubble() {
         {
           type: "button",
           style: "primary",
-          color: "#4C1D95",
+          color: "#059669",
           height: "sm",
           margin: "md",
+          action: {
+            type: "uri",
+            label: "📈 หุ้น ทองคำ น้ำมัน & กราฟ",
+            uri: `${GITHUB_PAGES_BASE_URL}markets.html`,
+          },
+        },
+        {
+          type: "button",
+          style: "primary",
+          color: "#4C1D95",
+          height: "sm",
+          margin: "sm",
           action: {
             type: "uri",
             label: "🎓 เปิดคลังอินโฟกราฟิก",
@@ -1184,20 +1495,23 @@ function updateKnowledgeArchive(digest, edition) {
 </style>
 </head>
 <body>
-  <nav class="top-nav">
-    <a class="nav-btn active" href="index.html">📰 คลังการ์ดข่าวรายวัน (News Archive)</a>
-    <a class="nav-btn" href="theories.html">🎓 คลังทฤษฎี & อินโฟกราฟิกเจาะลึก (Learning Theories Hub)</a>
-    <a class="nav-btn" href="exam_prep.html">🎯 ติวสอบ & แบบทดสอบพิชิต 4 คะแนน (Exam Prep)</a>
+  <nav class="top-nav" style="flex-wrap:wrap;">
+    <a class="nav-btn active" href="index.html">📰 คลังข่าวรายวัน</a>
+    <a class="nav-btn" href="markets.html">📈 หุ้น ทองคำ & น้ำมัน</a>
+    <a class="nav-btn" href="theories.html">🎓 คลังทฤษฎี & 8 มิติ</a>
+    <a class="nav-btn" href="exam_prep.html">🎯 ติวสอบ 4 คะแนน</a>
   </nav>
   <header>
-    <h1>📚 คลังความรู้ข่าวสังคมวิทยา & ทฤษฎีการเรียนรู้</h1>
-    <p>รวบรวมการ์ดวิเคราะห์ข่าวประจำวัน (การศึกษา, การเมืองไทย, การเคลื่อนไหวทางสังคม และสถานการณ์โลก) เชื่อมโยงแว่นทฤษฎีสังคมวิทยาและศาสตร์การเรียนรู้ (Constructivism, Direct Instruction, 4-Phase Interest, Scaffolding, Connectivism)</p>
+    <h1>📚 คลังความรู้ข่าวสังคมวิทยา การเงิน & ทฤษฎีการเรียนรู้</h1>
+    <p>ศูนย์รวมการ์ดวิเคราะห์ข่าวประจำวัน (การเงิน-เศรษฐกิจ-หุ้น, การศึกษา, การเมืองไทย, การเคลื่อนไหวทางสังคม และสถานการณ์โลก) พร้อมกระดานราคาตลาดสดและคลังทฤษฎีเจาะลึก</p>
+    <div id="marketTickerStrip" style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px;max-width:1080px;margin-left:auto;margin-right:auto;"></div>
   </header>
   <div class="container">
     <div class="controls">
-      <input id="searchInput" class="search-input" type="search" placeholder="🔍 ค้นหาชื่อทฤษฎี (เช่น Vygotsky, Direct Instruction, Bourdieu) หรือหัวข้อข่าว..." />
+      <input id="searchInput" class="search-input" type="search" placeholder="🔍 ค้นหาชื่อหุ้น เศรษฐกิจ ทฤษฎี (เช่น ทองคำ, Vygotsky, Direct Instruction) หรือหัวข้อข่าว..." />
       <div class="filter-pills" id="categoryPills">
         <button class="pill active" data-cat="all">ทั้งหมด</button>
+        <button class="pill" data-cat="finance_economy">💰 การเงิน & เศรษฐกิจ</button>
         <button class="pill" data-cat="education_learning">📚 การศึกษาและการเรียนรู้</button>
         <button class="pill" data-cat="thai_politics">🏛️ การเมืองไทย</button>
         <button class="pill" data-cat="social_movement">✊ การเคลื่อนไหวทางสังคม</button>
@@ -1292,6 +1606,22 @@ function updateKnowledgeArchive(digest, edition) {
     });
 
     renderCards();
+    fetch('market_data.json').then(r => r.ok ? r.json() : null).then(data => {
+      if (!data || !Array.isArray(data.quotes)) return;
+      const strip = document.getElementById('marketTickerStrip');
+      if (!strip) return;
+      const pick = ['^SET.BK','^GSPC','GC=F','BZ=F','THB=X','BTC-USD'];
+      strip.innerHTML = pick.map(sym => {
+        const q = data.quotes.find(x => x.symbol === sym);
+        if (!q || q.price === null) return '';
+        const up = (q.changePct ?? 0) >= 0;
+        const c = up ? '#6EE7B7' : '#FDA4AF';
+        const arrow = up ? '▲' : '▼';
+        return '<a href="markets.html" style="text-decoration:none;background:rgba(15,23,42,0.55);border:1px solid rgba(255,255,255,0.2);color:#fff;padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:600;backdrop-filter:blur(6px);">' +
+          escapeHtml(q.name) + ' <strong style="margin:0 4px;">' + q.price.toLocaleString('en-US',{maximumFractionDigits:2}) + '</strong>' +
+          '<span style="color:' + c + ';">' + arrow + ' ' + Math.abs(q.changePct ?? 0).toFixed(2) + '%</span></a>';
+      }).join('');
+    }).catch(() => {});
   </script>
 </body>
 </html>`;
@@ -1350,7 +1680,10 @@ async function main() {
     rotatedTheories.map((t) => t.id).join(", ")
   );
 
-  const newsByCategory = await fetchAllNews(history);
+  const [newsByCategory, marketSnapshot] = await Promise.all([
+    fetchAllNews(history),
+    fetchMarketSnapshot(),
+  ]);
   const digest = await analyzeWithGeminiOrFallback(
     newsByCategory,
     edition,
@@ -1361,10 +1694,11 @@ async function main() {
 
   const flexPayload = {
     type: "flex",
-    altText: "📰 สรุปข่าวการศึกษา การเมือง สังคม และโลก ผ่านแว่นสังคมวิทยาและการเรียนรู้",
+    altText: "📈📰 สรุปตลาดหุ้น ทองคำ น้ำมัน & ข่าวเด่นการเงิน สังคมวิทยา และการเรียนรู้",
     contents: {
       type: "carousel",
       contents: [
+        buildMarketSnapshotBubble(marketSnapshot, edition),
         ...cardsWithIds.map((c) => buildBubble(c, edition, c.card_id)),
         buildKnowledgeHubBubble(),
       ],
