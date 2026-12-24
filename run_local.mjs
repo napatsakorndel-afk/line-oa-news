@@ -1224,18 +1224,6 @@ function buildKnowledgeHubBubble() {
         {
           type: "button",
           style: "primary",
-          color: "#D97706",
-          height: "sm",
-          margin: "sm",
-          action: {
-            type: "uri",
-            label: "🎯 แบบทดสอบพิชิต 4 คะแนน",
-            uri: `${GITHUB_PAGES_BASE_URL}exam_prep.html`,
-          },
-        },
-        {
-          type: "button",
-          style: "primary",
           color: "#1E3A8A",
           height: "sm",
           margin: "sm",
@@ -1499,7 +1487,6 @@ function updateKnowledgeArchive(digest, edition) {
     <a class="nav-btn active" href="index.html">📰 คลังข่าวรายวัน</a>
     <a class="nav-btn" href="markets.html">📈 หุ้น ทองคำ & น้ำมัน</a>
     <a class="nav-btn" href="theories.html">🎓 คลังทฤษฎี & 8 มิติ</a>
-    <a class="nav-btn" href="exam_prep.html">🎯 ติวสอบ 4 คะแนน</a>
   </nav>
   <header>
     <h1>📚 คลังความรู้ข่าวสังคมวิทยา การเงิน & ทฤษฎีการเรียนรู้</h1>
