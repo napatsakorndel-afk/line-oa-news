@@ -1,9 +1,668 @@
 {
   "type": "flex",
-  "altText": "📰 สรุปข่าวการศึกษา การเมือง สังคม และโลก ผ่านแว่นสังคมวิทยาและการเรียนรู้",
+  "altText": "📈📰 สรุปตลาดหุ้น ทองคำ น้ำมัน & ข่าวเด่นการเงิน สังคมวิทยา และการเรียนรู้",
   "contents": {
     "type": "carousel",
     "contents": [
+      {
+        "type": "bubble",
+        "size": "mega",
+        "header": {
+          "type": "box",
+          "layout": "vertical",
+          "backgroundColor": "#064E3B",
+          "paddingAll": "18px",
+          "spacing": "sm",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "justifyContent": "space-between",
+              "alignItems": "center",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "backgroundColor": "#FDE68A",
+                  "cornerRadius": "20px",
+                  "paddingStart": "10px",
+                  "paddingEnd": "10px",
+                  "paddingTop": "4px",
+                  "paddingBottom": "4px",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "📈 MARKET PULSE",
+                      "color": "#78350F",
+                      "size": "xs",
+                      "weight": "bold"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": "🌇 อัปเดตเย็น",
+                  "color": "#A7F3D0",
+                  "size": "xxs",
+                  "align": "end"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "สรุปราคาหุ้น ทองคำ น้ำมัน & ค่าเงิน",
+              "color": "#FFFFFF",
+              "size": "md",
+              "weight": "bold",
+              "wrap": true,
+              "margin": "md"
+            },
+            {
+              "type": "text",
+              "text": "อัปเดต: 2026-12-24 19:48 น.",
+              "color": "#A7F3D0",
+              "size": "xxs"
+            }
+          ]
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "backgroundColor": "#0F172A",
+          "paddingAll": "16px",
+          "spacing": "xs",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "alignItems": "center",
+              "paddingTop": "6px",
+              "paddingBottom": "6px",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "หุ้นไทย (SET)",
+                  "size": "xs",
+                  "color": "#E2E8F0",
+                  "weight": "bold",
+                  "flex": 5
+                },
+                {
+                  "type": "text",
+                  "text": "1,464.37",
+                  "size": "xs",
+                  "color": "#FFFFFF",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                },
+                {
+                  "type": "text",
+                  "text": "▲ 0.75%",
+                  "size": "xxs",
+                  "color": "#34D399",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "alignItems": "center",
+              "paddingTop": "6px",
+              "paddingBottom": "6px",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "หุ้นสหรัฐ (S&P 500)",
+                  "size": "xs",
+                  "color": "#E2E8F0",
+                  "weight": "bold",
+                  "flex": 5
+                },
+                {
+                  "type": "text",
+                  "text": "7,378.44",
+                  "size": "xs",
+                  "color": "#FFFFFF",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                },
+                {
+                  "type": "text",
+                  "text": "▲ 0.82%",
+                  "size": "xxs",
+                  "color": "#34D399",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "alignItems": "center",
+              "paddingTop": "6px",
+              "paddingBottom": "6px",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "หุ้นเทค (NASDAQ)",
+                  "size": "xs",
+                  "color": "#E2E8F0",
+                  "weight": "bold",
+                  "flex": 5
+                },
+                {
+                  "type": "text",
+                  "text": "25,028.96",
+                  "size": "xs",
+                  "color": "#FFFFFF",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                },
+                {
+                  "type": "text",
+                  "text": "▲ 1.14%",
+                  "size": "xxs",
+                  "color": "#34D399",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "alignItems": "center",
+              "paddingTop": "6px",
+              "paddingBottom": "6px",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "ทองคำโลก (Gold)",
+                  "size": "xs",
+                  "color": "#E2E8F0",
+                  "weight": "bold",
+                  "flex": 5
+                },
+                {
+                  "type": "text",
+                  "text": "3,655.00",
+                  "size": "xs",
+                  "color": "#FFFFFF",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                },
+                {
+                  "type": "text",
+                  "text": "▲ 1.01%",
+                  "size": "xxs",
+                  "color": "#34D399",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "alignItems": "center",
+              "paddingTop": "6px",
+              "paddingBottom": "6px",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "น้ำมันดิบ Brent",
+                  "size": "xs",
+                  "color": "#E2E8F0",
+                  "weight": "bold",
+                  "flex": 5
+                },
+                {
+                  "type": "text",
+                  "text": "87.93",
+                  "size": "xs",
+                  "color": "#FFFFFF",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                },
+                {
+                  "type": "text",
+                  "text": "▼ 3.00%",
+                  "size": "xxs",
+                  "color": "#FB7185",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "alignItems": "center",
+              "paddingTop": "6px",
+              "paddingBottom": "6px",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "ดอลลาร์/บาท",
+                  "size": "xs",
+                  "color": "#E2E8F0",
+                  "weight": "bold",
+                  "flex": 5
+                },
+                {
+                  "type": "text",
+                  "text": "33.90",
+                  "size": "xs",
+                  "color": "#FFFFFF",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                },
+                {
+                  "type": "text",
+                  "text": "▼ 0.41%",
+                  "size": "xxs",
+                  "color": "#FB7185",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "alignItems": "center",
+              "paddingTop": "6px",
+              "paddingBottom": "6px",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "บิตคอยน์ (BTC)",
+                  "size": "xs",
+                  "color": "#E2E8F0",
+                  "weight": "bold",
+                  "flex": 5
+                },
+                {
+                  "type": "text",
+                  "text": "48,404",
+                  "size": "xs",
+                  "color": "#FFFFFF",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                },
+                {
+                  "type": "text",
+                  "text": "▲ 2.99%",
+                  "size": "xxs",
+                  "color": "#34D399",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "alignItems": "center",
+              "paddingTop": "6px",
+              "paddingBottom": "6px",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "NVIDIA (US)",
+                  "size": "xs",
+                  "color": "#E2E8F0",
+                  "weight": "bold",
+                  "flex": 5
+                },
+                {
+                  "type": "text",
+                  "text": "140.81",
+                  "size": "xs",
+                  "color": "#FFFFFF",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                },
+                {
+                  "type": "text",
+                  "text": "▲ 4.36%",
+                  "size": "xxs",
+                  "color": "#34D399",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "alignItems": "center",
+              "paddingTop": "6px",
+              "paddingBottom": "6px",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "ปตท. (SET)",
+                  "size": "xs",
+                  "color": "#E2E8F0",
+                  "weight": "bold",
+                  "flex": 5
+                },
+                {
+                  "type": "text",
+                  "text": "38.00",
+                  "size": "xs",
+                  "color": "#FFFFFF",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                },
+                {
+                  "type": "text",
+                  "text": "▼ 0.52%",
+                  "size": "xxs",
+                  "color": "#FB7185",
+                  "weight": "bold",
+                  "align": "end",
+                  "flex": 3
+                }
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "backgroundColor": "#1E293B",
+          "paddingAll": "14px",
+          "spacing": "sm",
+          "contents": [
+            {
+              "type": "button",
+              "style": "primary",
+              "color": "#059669",
+              "height": "sm",
+              "action": {
+                "type": "uri",
+                "label": "📈 เปิดกระดานหุ้น & กราฟสด",
+                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/markets.html"
+              }
+            },
+            {
+              "type": "button",
+              "style": "secondary",
+              "height": "sm",
+              "action": {
+                "type": "uri",
+                "label": "🧮 เครื่องคิดเลขบริหารความเสี่ยง",
+                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/markets.html#calculator"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "header": {
+          "type": "box",
+          "layout": "vertical",
+          "backgroundColor": "#064E3B",
+          "paddingAll": "18px",
+          "spacing": "sm",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "justifyContent": "space-between",
+              "alignItems": "center",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "backgroundColor": "#D1FAE5",
+                  "cornerRadius": "20px",
+                  "paddingStart": "10px",
+                  "paddingEnd": "10px",
+                  "paddingTop": "4px",
+                  "paddingBottom": "4px",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "💰 การเงิน เศรษฐกิจ & การลงทุน",
+                      "color": "#065F46",
+                      "size": "xs",
+                      "weight": "bold"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": "🌇 สรุปข่าวรอบเย็น",
+                  "color": "#E2E8F0",
+                  "size": "xxs",
+                  "align": "end"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "กรุงเทพธุรกิจแนะ 9 ธีมลงทุนปี 2027 รับมือเศรษฐกิจโลกชะลอตัวและดอกเบี้ยขาขึ้น",
+              "color": "#FFFFFF",
+              "size": "md",
+              "weight": "bold",
+              "wrap": true,
+              "margin": "md"
+            }
+          ]
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "paddingAll": "18px",
+          "spacing": "md",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "spacing": "xs",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "📌 สรุปครบ 3 มิติ (เกิดอะไรขึ้น • ที่มา • ผลกระทบ)",
+                  "weight": "bold",
+                  "size": "sm",
+                  "color": "#1E293B"
+                },
+                {
+                  "type": "text",
+                  "text": "• [เกิดอะไรขึ้น]: สื่อเศรษฐกิจวิเคราะห์ 9 กลยุทธ์การลงทุนปี 2027 ท่ามกลางภาวะ 'โลกเดือด' และสัญญาณเศรษฐกิจชะลอตัวในครึ่งปีแรก โดยเน้นสินทรัพย์ที่ทนทานต่อเงินเฟ้อ • [ต้นสายปลายเหตุ]: คาดการณ์ว่าธนาคารกลางสหรัฐฯ (เฟด) อาจคงดอกเบี้ยสูงหรือปรับขึ้นต่อเพื่อคุมเงินเฟ้อที่ยังไม่นิ่ง ส่งผลให้สภาพคล่องในตลาดลดลง • [ทำไมเรื่องนี้สำคัญ]: นักลงทุนรายย่อยต้องปรับพอร์ตจากสินทรัพย์เสี่ยงสูงมาสู่กลุ่มที่มีพื้นฐานแกร่งเพื่อรักษาเงินต้นในระยะยาว ท่ามกลางความผันผวนของนโยบายการเงินโลก",
+                  "size": "xs",
+                  "color": "#334155",
+                  "wrap": true,
+                  "lineSpacing": "4px"
+                }
+              ]
+            },
+            {
+              "type": "separator",
+              "color": "#E2E8F0"
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "spacing": "xs",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "🔍 มองผ่านแว่นทฤษฎีสังคม",
+                  "weight": "bold",
+                  "size": "sm",
+                  "color": "#059669"
+                },
+                {
+                  "type": "text",
+                  "text": "ทฤษฎี: Modern Portfolio Theory (MPT) & Risk Management",
+                  "weight": "bold",
+                  "size": "xs",
+                  "color": "#0F172A",
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "ในภาวะตลาดผันผวน การกระจายความเสี่ยง (Diversification) ไม่ใช่แค่ทางเลือกแต่คือทางรอด ธีมลงทุนทั้ง 9 ทำหน้าที่เป็นกลไกป้องกันการสูญเสียความมั่งคั่งจากการพึ่งพาสินทรัพย์ชนิดเดียวมากเกินไป",
+                  "size": "xs",
+                  "color": "#334155",
+                  "wrap": true,
+                  "lineSpacing": "4px"
+                }
+              ]
+            },
+            {
+              "type": "separator",
+              "color": "#E2E8F0"
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "spacing": "xs",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "💡 เชื่อมโยงทฤษฎีการเรียนรู้",
+                  "weight": "bold",
+                  "size": "sm",
+                  "color": "#047857"
+                },
+                {
+                  "type": "text",
+                  "text": "แนวคิด: Visible Learning & Direct Instruction (John Hattie & Gregory Yates)",
+                  "weight": "bold",
+                  "size": "xs",
+                  "color": "#0F172A",
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "การนำเสนอ '9 ธีมลงทุน' คือการทำ Explicit Teaching ที่ช่วยลดภาระสมอง (Cognitive Load) ของนักลงทุน โดยการจัดระเบียบข้อมูลเศรษฐกิจที่ซับซ้อนให้กลายเป็นโครงสร้างที่ชัดเจน ช่วยให้นักลงทุนไม่ต้องลองผิดลองถูกเองในตลาดที่มีความเสี่ยงสูง",
+                  "size": "xs",
+                  "color": "#334155",
+                  "wrap": true,
+                  "lineSpacing": "4px"
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "backgroundColor": "#F0FDF4",
+              "cornerRadius": "10px",
+              "paddingAll": "11px",
+              "spacing": "xs",
+              "margin": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "🎓 สรุปทฤษฎีเข้าใจไว (Direct Instruction)",
+                  "weight": "bold",
+                  "size": "xs",
+                  "color": "#166534"
+                },
+                {
+                  "type": "text",
+                  "text": "1) การสอนแบบมีโครงสร้างช่วยลดความผิดพลาด | 2) เห็นได้จากการสรุป 9 ธีมลงทุนที่ชัดเจนแทนการปล่อยให้เดาทิศทางตลาดเอง | 3) นักลงทุนควรใช้เช็คลิสต์หรือโมเดลสำเร็จรูปในการคัดกรองหุ้นเพื่อความแม่นยำ",
+                  "size": "xxs",
+                  "color": "#14532D",
+                  "wrap": true,
+                  "lineSpacing": "4px"
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "backgroundColor": "#FFFBEB",
+              "cornerRadius": "10px",
+              "paddingAll": "12px",
+              "spacing": "xs",
+              "margin": "sm",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "💬 คำถามชวนคิดวันนี้",
+                  "weight": "bold",
+                  "size": "xs",
+                  "color": "#B45309"
+                },
+                {
+                  "type": "text",
+                  "text": "ในยุคที่ข้อมูลท่วมท้น การมี 'โครงสร้างการตัดสินใจ' ที่ชัดเจนสำคัญกว่าการมี 'ข้อมูลจำนวนมาก' จริงหรือไม่?",
+                  "size": "xs",
+                  "color": "#78350F",
+                  "wrap": true,
+                  "lineSpacing": "4px"
+                }
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "paddingAll": "14px",
+          "spacing": "sm",
+          "backgroundColor": "#F8FAFC",
+          "contents": [
+            {
+              "type": "text",
+              "text": "📰 แหล่งอ้างอิง: Facebook (ข่าวการเงิน หุ้น & เศรษฐกิจไทย)",
+              "size": "xxs",
+              "color": "#64748B",
+              "wrap": true
+            },
+            {
+              "type": "button",
+              "style": "primary",
+              "color": "#059669",
+              "height": "sm",
+              "action": {
+                "type": "uri",
+                "label": "🔗 อ่านข่าวต้นฉบับ",
+                "uri": "https://news.google.com/rss/articles/CBMixwVBVV95cUxNeGFvTmVfMThqMGtObUZES3diRjJqb185ZTh5VlpIeGFyOE1BcDA2dWhJeGlCVGpCTzBVNlVlcDRQd3N2TTFlWlhISmVVLWxCZF9FVld2cGQyRTNyMndpSUFCS0FYLUw4cmxqcHNDLXlUcTZoSTdLUWxmZURtWFBQV0NhZnNoVWpLT3JrUElfMDhzZmdxUVlmVkRsTHdaalJuUnBuTzIxNlhCeUFLajdTeFFVMFZJQkp4bkRYMzYwdXRpcERiWkpFaEM1aXZxTEhwaE5DcFNRVmNZUFRCdG9fV0duaXhVeFV6bHJ2WE1zZzNENFJta0pqOVVWRkJJQ0thZWxkREQweGo0eE5mekxNNUtpa1psUUE5ODJSTFc2OXVYMXp0X1JqZ0JOVVJhbFNNdjhCUTJVQnc4Y2RtcFpKMWV0NnFmaTR0VndNd0E2OWpWMkpWOUd"
+              }
+            },
+            {
+              "type": "button",
+              "style": "secondary",
+              "height": "sm",
+              "action": {
+                "type": "uri",
+                "label": "🎓 อินโฟกราฟิกทฤษฎี",
+                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html"
+              }
+            }
+          ]
+        }
+      },
       {
         "type": "bubble",
         "size": "mega",
@@ -41,7 +700,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "🌅 สรุปข่าวรอบเช้า",
+                  "text": "🌇 สรุปข่าวรอบเย็น",
                   "color": "#E2E8F0",
                   "size": "xxs",
                   "align": "end"
@@ -50,7 +709,7 @@
             },
             {
               "type": "text",
-              "text": "DBS ทุ่ม 600 ล้านขยายเฟส 3 ยกระดับอาคารเรียนและสิ่งอำนวยความสะดวกสู่อนาคต",
+              "text": "ธรรมศาสตร์ผนึกกระทรวงดีอีพัฒนากำลังคนดิจิทัล ต่อยอดวุฒิปริญญาโทสายเทคโนโลยี",
               "color": "#FFFFFF",
               "size": "md",
               "weight": "bold",
@@ -79,7 +738,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "• [เกิดอะไรขึ้น]: โรงเรียนนานาชาติ DBS Denla British School ประกาศแผนลงทุนกว่า 600 ล้านบาท เพื่อพัฒนาโครงการ Phase 3 ประกอบด้วยอาคารเรียนใหม่และศูนย์กีฬาครบวงจร รองรับนักเรียนระดับมัธยมศึกษาที่เพิ่มขึ้น • [ต้นสายปลายเหตุ]: เป็นการขยายโครงสร้างพื้นฐานเพื่อรองรับหลักสูตรอังกฤษ (Enhanced British Curriculum) ที่เน้นทักษะรอบด้าน • [ทำไมเรื่องนี้สำคัญ]: การจัดสภาพแวดล้อมที่เอื้อต่อการเรียนรู้เฉพาะทางช่วยลดอุปสรรคทางกายภาพและเพิ่มประสิทธิภาพในการถ่ายทอดความรู้ที่ซับซ้อนให้กับผู้เรียนได้อย่างเป็นระบบ",
+                  "text": "• [เกิดอะไรขึ้น]: ม.ธรรมศาสตร์ ร่วมกับกระทรวงดิจิทัลฯ ลงนามความร่วมมือพัฒนากำลังคนด้านดิจิทัล โดยเปิดช่องทางให้บุคลากรเข้าศึกษาต่อระดับปริญญาโทเพื่อยกระดับทักษะ • [ต้นสายปลายเหตุ]: ภาครัฐและเอกชนขาดแคลนผู้เชี่ยวชาญที่มีความรู้เชิงลึกด้านเทคโนโลยีที่สามารถประยุกต์ใช้กับนโยบายชาติได้จริง • [ทำไมเรื่องนี้สำคัญ]: เป็นการเชื่อมโยงโลกการทำงานเข้ากับวิชาการ ช่วยเพิ่มขีดความสามารถในการแข่งขันของประเทศผ่านเศรษฐกิจฐานความรู้ดิจิทัล",
                   "size": "xs",
                   "color": "#334155",
                   "wrap": true,
@@ -105,7 +764,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "ทฤษฎี: Social Capital & Educational Investment",
+                  "text": "ทฤษฎี: Human Capital Theory (ทฤษฎีทุนมนุษย์)",
                   "weight": "bold",
                   "size": "xs",
                   "color": "#0F172A",
@@ -113,7 +772,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "การลงทุนในโครงสร้างพื้นฐานราคาแพงสะท้อนถึงการสะสมทุนทางวัฒนธรรมและสังคม (Cultural Capital) ที่กระจุกตัวในกลุ่มโรงเรียนนานาชาติ ซึ่งสร้างความได้เปรียบเชิงทรัพยากรที่ส่งผลต่อโอกาสในอนาคตของผู้เรียน",
+                  "text": "การลงทุนในทักษะดิจิทัลระดับสูงคือการเพิ่มมูลค่าทางเศรษฐกิจให้แก่ตัวบุคคลและประเทศชาติ โดยมองว่าการศึกษาคือปัจจัยหลักที่จะขับเคลื่อนประสิทธิภาพการผลิตในยุคอุตสาหกรรม 4.0",
                   "size": "xs",
                   "color": "#334155",
                   "wrap": true,
@@ -139,7 +798,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "แนวคิด: Visible Learning & Direct Instruction (John Hattie & Gregory Yates)",
+                  "text": "แนวคิด: ทฤษฎีการพัฒนาความสนใจ 4 ระยะ (Four-Phase Model of Interest Development)",
                   "weight": "bold",
                   "size": "xs",
                   "color": "#0F172A",
@@ -147,7 +806,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "การมีโครงสร้างพื้นฐานที่ชัดเจนเปรียบเสมือน 'Explicit Teaching' ในเชิงกายภาพ ช่วยลดภาระสมอง (Cognitive Load) ของผู้เรียนในการจัดระเบียบความรู้ที่ซับซ้อนผ่านสภาพแวดล้อมที่ถูกออกแบบมาอย่างดี แทนการลองผิดลองถูกในพื้นที่ที่ไม่พร้อม",
+                  "text": "ความร่วมมือนี้เริ่มจาก Triggered situational interest ผ่านการประชาสัมพันธ์โครงการ และพัฒนาสู่ Well-developed individual interest โดยการเปิดโอกาสให้ศึกษาต่อระดับปริญญาโท ซึ่งเป็นการบ่มเพาะความสนใจให้กลายเป็นความเชี่ยวชาญเฉพาะทางที่ยั่งยืน",
                   "size": "xs",
                   "color": "#334155",
                   "wrap": true,
@@ -173,7 +832,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "1) การสอนที่มีโครงสร้างช่วยลดภาระสมอง 2) เห็นจากข่าวผ่านการจัดพื้นที่เรียนรู้เฉพาะทางที่ลดการเดาสุ่ม 3) นำไปใช้โดยจัดระเบียบสภาพแวดล้อมการทำงานให้ชัดเจนเพื่อเพิ่มสมาธิก่อนเริ่มงานยาก",
+                  "text": "1) การเรียนรู้ต้องมีลำดับจากความสนใจชั่วคราวสู่ความหลงใหลถาวร | 2) เห็นได้จากการสร้างหลักสูตรที่เชื่อมโยงงานจริงกับวุฒิการศึกษา | 3) ผู้เรียนควรหาจุดเชื่อมโยงระหว่างสิ่งที่เรียนกับอาชีพเพื่อรักษาแรงจูงใจ",
                   "size": "xxs",
                   "color": "#14532D",
                   "wrap": true,
@@ -199,7 +858,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "หากทรัพยากรการเรียนรู้ที่สมบูรณ์แบบจำกัดอยู่แค่ในโรงเรียนเอกชนราคาแพง เราจะสร้าง 'นั่งร้าน' ทางปัญญาให้เด็กในโรงเรียนรัฐบาลได้อย่างไร?",
+                  "text": "เราจะเปลี่ยนการเรียนรู้แบบ 'เรียนตามสั่ง' ให้กลายเป็น 'ความสนใจส่วนบุคคลที่ยั่งยืน' ได้อย่างไรในระบบการศึกษาไทย?",
                   "size": "xs",
                   "color": "#78350F",
                   "wrap": true,
@@ -218,7 +877,7 @@
           "contents": [
             {
               "type": "text",
-              "text": "📰 แหล่งอ้างอิง: Positioningmag (ข่าวการศึกษาและการเรียนรู้)",
+              "text": "📰 แหล่งอ้างอิง: มหาวิทยาลัยธรรมศาสตร์ (ข่าวการศึกษาและการเรียนรู้)",
               "size": "xxs",
               "color": "#64748B",
               "wrap": true
@@ -231,7 +890,7 @@
               "action": {
                 "type": "uri",
                 "label": "🔗 อ่านข่าวต้นฉบับ",
-                "uri": "https://news.google.com/rss/articles/CBMiU0FV_yxTE5xbDZ5ODlST2tNaXR0QXJOdDZNcmNzak1EV2NfZ3U5Njh0VHAtenVsZ3g1ajR6ek9fcTI4cHA1ejFYd0ZEejliZnVyOS1oYUxvRHM0?oc=5"
+                "uri": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5qTDJpX28zSDNiZVR1a1czVjdRZGVDUTY5WG41Q0oydmtfSVJfWl80WDlLeGVacFRfVzBLM2dXUWlEdw?oc=5"
               }
             },
             {
@@ -284,7 +943,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "🌅 สรุปข่าวรอบเช้า",
+                  "text": "🌇 สรุปข่าวรอบเย็น",
                   "color": "#E2E8F0",
                   "size": "xxs",
                   "align": "end"
@@ -293,7 +952,7 @@
             },
             {
               "type": "text",
-              "text": "ตรวจการบ้านนโยบายรัฐบาลอนุทินปี 2026 วิเคราะห์ผลลัพธ์ 'พลัส' หรือ 'พลาด'",
+              "text": "ประธาน กกต. เตรียมสู้คดีถูกฟ้องละเว้นปฏิบัติหน้าที่ปมโกงเลือกตั้ง สว.",
               "color": "#FFFFFF",
               "size": "md",
               "weight": "bold",
@@ -322,7 +981,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "• [เกิดอะไรขึ้น]: รายการ Policy What! วิเคราะห์เจาะลึกนโยบายภายใต้การนำของรัฐบาลอนุทินในปี 2026 เพื่อประเมินว่าสิ่งที่สัญญาไว้กับประชาชนได้ผลลัพธ์จริงหรือเป็นเพียงการโฆษณา • [ต้นสายปลายเหตุ]: เกิดจากการสะสมข้อมูลการทำงานตลอดปีเพื่อสร้างกลไกตรวจสอบภาคประชาชน • [ทำไมเรื่องนี้สำคัญ]: การประเมินนโยบายช่วยให้ประชาชนเห็นภาพรวมของอำนาจรัฐและการจัดการงบประมาณ ซึ่งส่งผลโดยตรงต่อคุณภาพชีวิตและความเหลื่อมล้ำในสังคมไทย",
+                  "text": "• [เกิดอะไรขึ้น]: ประธาน กกต. เปิดใจหลังตกเป็นจำเลยในคดีปล่อยปละละเลยให้เกิดการทุจริตในการเลือกสมาชิกวุฒิสภา (สว.) โดยยืนยันพร้อมพิสูจน์ความบริสุทธิ์ • [ต้นสายปลายเหตุ]: มีข้อร้องเรียนเรื่องการจัดตั้งกลุ่มโหวต (Block Vote) และความไม่โปร่งใสในกระบวนการเลือกกันเองของ สว. ชุดล่าสุด • [ทำไมเรื่องนี้สำคัญ]: กระทบต่อความเชื่อมั่นในองค์กรอิสระ หากกลไกตรวจสอบล้มเหลว จะส่งผลต่อความชอบธรรมของฝ่ายนิติบัญญัติและเสถียรภาพทางการเมืองในระยะยาว",
                   "size": "xs",
                   "color": "#334155",
                   "wrap": true,
@@ -348,7 +1007,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "ทฤษฎี: Accountability & Public Policy Evaluation",
+                  "text": "ทฤษฎี: Institutionalism & Accountability (สถาบันนิยมและความรับผิดชอบ)",
                   "weight": "bold",
                   "size": "xs",
                   "color": "#0F172A",
@@ -356,7 +1015,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "การตรวจสอบนโยบายคือการใช้อำนาจตรวจสอบ (Check and Balance) ของภาคประชาสังคม เพื่อลดช่องว่างระหว่างผู้ถือครองอำนาจรัฐและผู้รับผลประโยชน์จากนโยบาย",
+                  "text": "ปรากฏการณ์ที่ผู้คุมกฎกลายเป็นผู้ถูกฟ้อง สะท้อนถึงวิกฤตความเชื่อมั่นในสถาบันทางการเมือง (Institutional Crisis) ซึ่งหากไม่มีกระบวนการตรวจสอบที่โปร่งใส จะนำไปสู่ภาวะรัฐล้มเหลวในการบังคับใช้กฎหมาย",
                   "size": "xs",
                   "color": "#334155",
                   "wrap": true,
@@ -382,7 +1041,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "แนวคิด: ทฤษฎีการพัฒนาความสนใจ 4 ระยะ (Four-Phase Model of Interest Development)",
+                  "text": "แนวคิด: Cognitive Constructivism & Schema (Jean Piaget)",
                   "weight": "bold",
                   "size": "xs",
                   "color": "#0F172A",
@@ -390,7 +1049,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "การนำเสนอนโยบายที่เข้าใจง่ายช่วยเปลี่ยน 'Triggered situational interest' (ความสนใจชั่วคราวจากพาดหัวข่าว) ให้กลายเป็น 'Well-developed individual interest' ที่ประชาชนจะติดตามตรวจสอบการเมืองอย่างยั่งยืน",
+                  "text": "ประชาชนกำลังปรับขยาย Schema (โครงสร้างทางปัญญา) เกี่ยวกับ 'ความยุติธรรม' และ 'องค์กรอิสระ' เมื่อข้อมูลใหม่ (การฟ้องร้อง กกต.) ขัดแย้งกับความรู้เดิมที่คาดหวังว่า กกต. ต้องเป็นกลาง เกิดภาวะความไม่สมดุลทางปัญญาที่นำไปสู่การตั้งคำถามต่อระบบ",
                   "size": "xs",
                   "color": "#334155",
                   "wrap": true,
@@ -416,7 +1075,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "1) บ่มเพาะความสนใจจากจุดประกายสู่ความยั่งยืน 2) เห็นจากข่าวผ่านการย่อยข้อมูลนโยบายที่ซับซ้อนให้ประชาชนสนใจ 3) นำไปใช้โดยการตั้งคำถามกับข่าวรอบตัวเพื่อฝึกการคิดเชิงวิพากษ์",
+                  "text": "1) มนุษย์เรียนรู้ผ่านการปรับโครงสร้างความรู้เดิมให้เข้ากับความจริงใหม่ | 2) เห็นได้จากการที่สังคมเริ่มมอง กกต. ในมุมมองที่ต่างไปจากเดิม | 3) เราควรตรวจสอบข้อมูลจากหลายแหล่งเพื่อสร้างโครงสร้างความรู้ที่ถูกต้อง",
                   "size": "xxs",
                   "color": "#14532D",
                   "wrap": true,
@@ -442,7 +1101,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "เราจะเปลี่ยนความสนใจทางการเมืองที่เกิดจากอารมณ์ชั่ววูบ ให้กลายเป็นการตรวจสอบเชิงนโยบายที่ใช้ข้อมูลเป็นพื้นฐานได้อย่างไร?",
+                  "text": "เมื่อ 'ผู้คุมกฎ' ถูกตั้งคำถาม สังคมควรมี 'Schema' ใหม่ในการตรวจสอบอำนาจรัฐอย่างไรให้ยั่งยืน?",
                   "size": "xs",
                   "color": "#78350F",
                   "wrap": true,
@@ -461,7 +1120,7 @@
           "contents": [
             {
               "type": "text",
-              "text": "📰 แหล่งอ้างอิง: The101.world (ข่าวการเมืองไทย)",
+              "text": "📰 แหล่งอ้างอิง: BBC News ไทย",
               "size": "xxs",
               "color": "#64748B",
               "wrap": true
@@ -474,7 +1133,7 @@
               "action": {
                 "type": "uri",
                 "label": "🔗 อ่านข่าวต้นฉบับ",
-                "uri": "https://news.google.com/rss/articles/CBMiVkFV_yxTE1obk16T3Z3SVpNWHctWVJqT19OU3UtSEhqTXlhMm9zYnhmNEUzNkNYd1RDMWhJQ21kcjZ6anM1QlFlYnBxRHBmUEVLckNWZFBxWTNrZHFR?oc=5"
+                "uri": "https://www.bbc.com/thai/articles/cq7881gnxzndo?at_medium=RSS&at_campaign=rss"
               }
             },
             {
@@ -527,7 +1186,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "🌅 สรุปข่าวรอบเช้า",
+                  "text": "🌇 สรุปข่าวรอบเย็น",
                   "color": "#E2E8F0",
                   "size": "xxs",
                   "align": "end"
@@ -536,7 +1195,7 @@
             },
             {
               "type": "text",
-              "text": "ศาลอังกฤษรับฟ้อง 129 แรงงานเมียนมาคดีเทสโก้ ชี้สู้ในไทยเสี่ยงไม่ยุติธรรม",
+              "text": "งานวิจัยชี้เจน Z เอเชียใช้โซเชียลและวัฒนธรรมป๊อปเป็นอาวุธเคลื่อนไหวการเมือง",
               "color": "#FFFFFF",
               "size": "md",
               "weight": "bold",
@@ -565,7 +1224,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "• [เกิดอะไรขึ้น]: แรงงานชาวเมียนมา 129 คนฟ้องร้องบริษัทเทสโก้ในศาลอังกฤษกรณีบังคับใช้แรงงานในโรงงานที่แม่สอด โดยศาลปฏิเสธข้อโต้แย้งของบริษัทที่ต้องการให้ส่งคดีกลับมาพิจารณาในไทย • [ต้นสายปลายเหตุ]: แรงงานมองว่ากระบวนการยุติธรรมในไทยมีความเสี่ยงที่จะไม่ได้รับความเป็นธรรมและล่าช้า • [ทำไมเรื่องนี้สำคัญ]: เป็นบรรทัดฐานใหม่ที่บริษัทแม่ในระดับโลกต้องรับผิดชอบต่อการละเมิดสิทธิมนุษยชนในห่วงโซ่อุปทานของตนไม่ว่าจะเกิดขึ้นที่ใด",
+                  "text": "• [เกิดอะไรขึ้น]: ผลการศึกษา 'Why Gen-Z Is Rising' ระบุว่าคนรุ่นใหม่ในเอเชียใช้มีมอินเทอร์เน็ตและวัฒนธรรมป๊อป เช่น One Piece เป็นสัญลักษณ์ทางการเมืองในการประท้วงแบบไร้แกนนำ • [ต้นสายปลายเหตุ]: ความล้มเหลวของระบบการเมืองแบบเก่าและการปิดกั้นเสรีภาพ ทำให้เยาวชนสร้างพื้นที่สื่อสารใหม่ที่รัฐควบคุมได้ยาก • [ทำไมเรื่องนี้สำคัญ]: สะท้อนการเปลี่ยนผ่านของอำนาจจากแนวตั้งสู่แนวราบ (Decentralized) ซึ่งจะส่งผลต่อรูปแบบการต่อสู้ทางชนชั้นและสังคมในอนาคต",
                   "size": "xs",
                   "color": "#334155",
                   "wrap": true,
@@ -591,7 +1250,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "ทฤษฎี: Transnational Justice & Corporate Accountability",
+                  "text": "ทฤษฎี: Network Society & New Social Movements (สังคมเครือข่าย)",
                   "weight": "bold",
                   "size": "xs",
                   "color": "#0F172A",
@@ -599,7 +1258,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "คดีนี้สะท้อนความพยายามก้าวข้ามขีดจำกัดของรัฐชาติ (Nation-state) เพื่อเรียกร้องความยุติธรรมจากบรรษัทข้ามชาติที่ใช้ประโยชน์จากความอ่อนแอของกฎหมายในประเทศกำลังพัฒนา",
+                  "text": "การเคลื่อนไหวของเจน Z ไม่ได้ยึดติดกับอุดมการณ์พรรคการเมือง แต่ยึดติดกับ 'ประเด็น' และ 'เครือข่าย' โดยใช้เทคโนโลยีเป็นเครื่องมือสลายโครงสร้างอำนาจแบบรวมศูนย์",
                   "size": "xs",
                   "color": "#334155",
                   "wrap": true,
@@ -625,7 +1284,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "แนวคิด: Cognitive Constructivism & Schema (Jean Piaget)",
+                  "text": "แนวคิด: Social Constructivism, ZPD & Scaffolding (Lev Vygotsky)",
                   "weight": "bold",
                   "size": "xs",
                   "color": "#0F172A",
@@ -633,7 +1292,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "แรงงานได้สร้าง 'Schema' (โครงสร้างทางปัญญา) ใหม่เกี่ยวกับสิทธิของตน โดยเชื่อมโยงประสบการณ์การถูกกดขี่เข้ากับโอกาสในกระบวนการยุติธรรมสากล เพื่อปรับขยายเพดานการต่อสู้ให้กว้างกว่าเดิม",
+                  "text": "การประท้วงของเจน Z คือการเรียนรู้ผ่านปฏิสัมพันธ์ทางสังคม โดยมีโซเชียลมีเดียทำหน้าที่เป็น Scaffolding (นั่งร้านทางปัญญา) ช่วยให้พวกเขาก้าวข้ามขีดจำกัดเดิม (ZPD) ในการแสดงออกทางการเมืองที่ในห้องเรียนไม่เคยสอน",
                   "size": "xs",
                   "color": "#334155",
                   "wrap": true,
@@ -659,7 +1318,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "1) สร้างความรู้ใหม่ผ่านประสบการณ์เดิม 2) เห็นจากข่าวที่แรงงานใช้ประสบการณ์เลวร้ายมาเป็นฐานในการสู้คดีระดับสากล 3) นำไปใช้โดยการถอดบทเรียนจากความผิดพลาดในอดีตเพื่อวางแผนรับมือปัญหาใหม่",
+                  "text": "1) การเรียนรู้เกิดจากการลงมือทำร่วมกับผู้อื่นในสถานการณ์จริง | 2) เห็นได้จากการใช้มีมและสัญลักษณ์ป๊อปเพื่อสร้างความเข้าใจร่วมกันในกลุ่ม | 3) ควรส่งเสริมการเรียนรู้แบบกลุ่มที่เน้นการแก้ปัญหาสังคมจริง",
                   "size": "xxs",
                   "color": "#14532D",
                   "wrap": true,
@@ -685,7 +1344,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "เมื่อโครงสร้างยุติธรรมในท้องถิ่นล้มเหลว การแสวงหาความยุติธรรมข้ามพรมแดนถือเป็น 'ทางรอด' หรือ 'การตอกย้ำ' ความอ่อนแอของอำนาจอธิปไตยไทย?",
+                  "text": "หากห้องเรียนไม่สามารถเป็น 'นั่งร้าน' ให้เยาวชนเข้าใจโลกความจริงได้ พวกเขาจะสร้าง 'นั่งร้าน' ของตนเองในโลกออนไลน์ต่อไปอย่างไร?",
                   "size": "xs",
                   "color": "#78350F",
                   "wrap": true,
@@ -704,7 +1363,7 @@
           "contents": [
             {
               "type": "text",
-              "text": "📰 แหล่งอ้างอิง: ประชาไท Prachatai.com (ข่าวสังคมและสิทธิมนุษยชน)",
+              "text": "📰 แหล่งอ้างอิง: ประชาไท (สิทธิมนุษยชน/สังคม)",
               "size": "xxs",
               "color": "#64748B",
               "wrap": true
@@ -717,7 +1376,7 @@
               "action": {
                 "type": "uri",
                 "label": "🔗 อ่านข่าวต้นฉบับ",
-                "uri": "https://news.google.com/rss/articles/CBMiV0FV_yxTFVBYMjlRbWU1aktiamxSQzJzN2lXQlZUVk92VHFSZEVRaGNWU1BWdllrVGw1WkhTcXpvbV9DOWtyM1BJQVctQm9YeUtWSXRWOXp0MXpnOTJ3dw?oc=5"
+                "uri": "https://prachatai.com/journal/2026/12/119851"
               }
             },
             {
@@ -770,7 +1429,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "🌅 สรุปข่าวรอบเช้า",
+                  "text": "🌇 สรุปข่าวรอบเย็น",
                   "color": "#E2E8F0",
                   "size": "xxs",
                   "align": "end"
@@ -779,7 +1438,7 @@
             },
             {
               "type": "text",
-              "text": "รัสเซีย-ยูเครน เริ่มหยุดยิงคริสต์มาส 48 ชั่วโมง ท่ามกลางความกังวลเรื่องกลยุทธ์",
+              "text": "ทรัมป์หารือนายกฯ ใหม่蜕อิสราเอล ยันยังไม่มีแผนใช้กำลังทหารโจมตีอิหร่านทันที",
               "color": "#FFFFFF",
               "size": "md",
               "weight": "bold",
@@ -808,7 +1467,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "• [เกิดอะไรขึ้น]: รัสเซียประกาศหยุดยิงฝ่ายเดียวเป็นเวลา 48 ชั่วโมงในช่วงคริสต์มาสออร์โธดอกซ์ หลังจากที่เพิ่งโจมตีทางอากาศอย่างหนักก่อนหน้านี้ • [ต้นสายปลายเหตุ]: มอสโกอ้างเหตุผลทางศาสนา แต่ยูเครนและชาติตะวันตกมองว่าเป็นเพียงการซื้อเวลาเพื่อจัดระเบียบกองกำลังใหม่ • [ทำไมเรื่องนี้สำคัญ]: ช่วงเวลาหยุดยิงสั้นๆ นี้เป็นหน้าต่างแห่งโอกาสที่เปราะบาง ซึ่งอาจนำไปสู่การเจรจาหรือเป็นเพียงกับดักทางการทหารในสมรภูมิที่ยืดเยื้อ",
+                  "text": "• [เกิดอะไรขึ้น]: โดนัลด์ ทรัมป์ พบปะ กาดี ไอเซนคอต ผู้นำคนใหม่ของอิสราเอล โดยเน้นย้ำความสัมพันธ์ที่แน่นแฟ้น แต่ยังไม่มีแผนปฏิบัติการทางทหารเร่งด่วนต่ออิหร่าน • [ต้นสายปลายเหตุ]: ความตึงเครียดในตะวันออกกลางพุ่งสูงขึ้นจากการเปลี่ยนผ่านผู้นำอิสราเอลและการสู้รบที่ขยายวงกว้างในกาซาและซีเรีย • [ทำไมเรื่องนี้สำคัญ]: ท่าทีของสหรัฐฯ ช่วยลดความกังวลเรื่องสงครามเต็มรูปแบบในระยะสั้น ส่งผลต่อเสถียรภาพราคาน้ำมันและทิศทางความมั่นคงโลก",
                   "size": "xs",
                   "color": "#334155",
                   "wrap": true,
@@ -834,7 +1493,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "ทฤษฎี: Realism in International Relations",
+                  "text": "ทฤษฎี: Realism in International Relations (สัจนิยมในความสัมพันธ์ระหว่างประเทศ)",
                   "weight": "bold",
                   "size": "xs",
                   "color": "#0F172A",
@@ -842,7 +1501,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "การหยุดยิงถูกใช้เป็นเครื่องมือทางการเมือง (Political Instrument) มากกว่าเป้าหมายทางมนุษยธรรม สะท้อนแนวคิดสัจนิยมที่รัฐมุ่งรักษาผลประโยชน์และกำลังทหารเหนือสิ่งอื่นใด",
+                  "text": "การพบกันครั้งนี้คือการแสดงอำนาจและการจัดสมดุลใหม่ (Rebalancing) โดยมองผลประโยชน์แห่งชาติและความมั่นคงเป็นตัวตั้งเหนืออุดมการณ์ทางการเมือง",
                   "size": "xs",
                   "color": "#334155",
                   "wrap": true,
@@ -868,7 +1527,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "แนวคิด: Social Constructivism, ZPD & Scaffolding (Lev Vygotsky)",
+                  "text": "แนวคิด: Visible Learning & Direct Instruction (John Hattie & Gregory Yates)",
                   "weight": "bold",
                   "size": "xs",
                   "color": "#0F172A",
@@ -876,7 +1535,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "การหยุดยิงทำหน้าที่เป็น 'Scaffolding' (นั่งร้าน) ชั่วคราวที่ช่วยพยุงสถานการณ์ให้เข้าสู่ ZPD (พื้นที่รอยต่อของการพัฒนา) ซึ่งหากมีตัวกลางที่มีประสิทธิภาพ อาจช่วยให้คู่ขัดแย้งก้าวข้ามขีดจำกัดไปสู่การเจรจาสันติภาพได้",
+                  "text": "ถ้อยแถลงของทรัมป์ทำหน้าที่เป็น Explicit Teaching ต่อประชาคมโลก โดยการให้ข้อมูลที่ชัดเจนว่า 'ยังไม่มีแผนทหาร' เพื่อลดความสับสนและภาระทางปัญญาของตลาดโลกที่กำลังกังวลกับสถานการณ์ที่ซับซ้อน",
                   "size": "xs",
                   "color": "#334155",
                   "wrap": true,
@@ -902,7 +1561,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "1) เรียนรู้ผ่านปฏิสัมพันธ์และนั่งร้าน 2) เห็นจากข่าวผ่านการสร้างพื้นที่หยุดยิงเพื่อรอการสื่อสาร 3) นำไปใช้โดยการสร้าง 'พื้นที่ปลอดภัย' ในการพูดคุยเมื่อเกิดความขัดแย้งกับผู้อื่น",
+                  "text": "1) การสื่อสารที่ชัดเจนช่วยลดความโกลาหลในระบบที่ซับซ้อน | 2) เห็นได้จากการระบุสถานะทางการทหารที่ชัดเจนเพื่อสยบข่าวลือ | 3) ในการบริหารความเสี่ยง การสื่อสารเป้าหมายที่ชัดเจนสำคัญพอๆ กับการลงมือทำ",
                   "size": "xxs",
                   "color": "#14532D",
                   "wrap": true,
@@ -928,7 +1587,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "ในความขัดแย้งที่รุนแรง เราจะสร้าง 'นั่งร้าน' ทางการทูตที่แข็งแรงพอจะเปลี่ยนการหยุดยิงชั่วคราวให้เป็นสันติภาพที่ถาวรได้อย่างไร?",
+                  "text": "ในโลกที่เต็มไปด้วยความไม่แน่นอน 'คำมั่นสัญญา' ของผู้นำมหาอำนาจเพียงพอหรือไม่ที่จะสร้างเสถียรภาพที่แท้จริง?",
                   "size": "xs",
                   "color": "#78350F",
                   "wrap": true,
@@ -947,7 +1606,7 @@
           "contents": [
             {
               "type": "text",
-              "text": "📰 แหล่งอ้างอิง: Thairath.co.th (ข่าวต่างประเทศ (สำนักข่าวไทย))",
+              "text": "📰 แหล่งอ้างอิง: BBC (ข่าวต่างประเทศ (สำนักข่าวไทย))",
               "size": "xxs",
               "color": "#64748B",
               "wrap": true
@@ -960,7 +1619,7 @@
               "action": {
                 "type": "uri",
                 "label": "🔗 อ่านข่าวต้นฉบับ",
-                "uri": "https://news.google.com/rss/articles/CBMiW0FV_yxTE9hcUkzNFlLekg4aHJscE9kX21DLTZnc3JIRElGZ0h0dkxqM203WFBLX3lZLTBVTDdtb2wzbjNDdFlfaDNGWFFnSTVEM3l4Tjc1TWJob0NyMXRmd1E?oc=5"
+                "uri": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UbElyS3Q3bklZOHByakNwcTRWRHBpSTBqWjhoVy1MbEUxZ0F0WFJ1aTVtZHhGdEY3UVo4MWcwZTB1dEVOdjd4aFVkWlBaMTJzWWRhamFwRnZ1YjTSAWBBVV95cUxQbzhMWXhNS0tKYlpwcnI2RnZFLVBrS2JWbDhqYVRuTi1nZmpmZVVoMzl1dzAwX3hrS3dlQ3dBUHRuXzlVaGE1Yk96elRGa3hxeHNLOEowUHJ4RmNMRWRWdFA?oc=5"
               }
             },
             {
@@ -1048,25 +1707,25 @@
             {
               "type": "button",
               "style": "primary",
-              "color": "#4C1D95",
+              "color": "#059669",
               "height": "sm",
               "margin": "md",
               "action": {
                 "type": "uri",
-                "label": "🎓 เปิดคลังอินโฟกราฟิก",
-                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html"
+                "label": "📈 หุ้น ทองคำ น้ำมัน & กราฟ",
+                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/markets.html"
               }
             },
             {
               "type": "button",
               "style": "primary",
-              "color": "#D97706",
+              "color": "#4C1D95",
               "height": "sm",
               "margin": "sm",
               "action": {
                 "type": "uri",
-                "label": "🎯 แบบทดสอบพิชิต 4 คะแนน",
-                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/exam_prep.html"
+                "label": "🎓 เปิดคลังอินโฟกราฟิก",
+                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html"
               }
             },
             {
