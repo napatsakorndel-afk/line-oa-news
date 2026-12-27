@@ -19,6 +19,7 @@ const ARCHIVE_DIR = "docs";
 const ARCHIVE_JSON_FILE = path.join(ARCHIVE_DIR, "archive_data.json");
 const ARCHIVE_HTML_FILE = path.join(ARCHIVE_DIR, "index.html");
 const MARKET_JSON_FILE = path.join(ARCHIVE_DIR, "market_data.json");
+const VOCAB_JSON_FILE = path.join(ARCHIVE_DIR, "vocab_data.json");
 
 function loadDotEnv() {
   const envPath = path.resolve(process.cwd(), ".env");
@@ -443,6 +444,38 @@ function buildFallbackFromRealNews(newsByCategory, edition, rotatedTheories) {
 
   return {
     greeting_message,
+    english_vocab: [
+      {
+        word: "stimulus",
+        phonetic: "/ˈstɪmjələs/",
+        pos: "n.",
+        thai: "มาตรการกระตุ้นเศรษฐกิจ",
+        meaning_th: "นโยบายหรือเงินอัดฉีดจากภาครัฐ/ธนาคารกลางเพื่อทำให้เศรษฐกิจหรือตลาดหุ้นคึกคักขึ้น",
+        example_en: "Investors rallied on hopes of a new fiscal stimulus package.",
+        example_th: "นักลงทุนเข้าซื้อหุ้นคึกคักจากความหวังเรื่องมาตรการกระตุ้นเศรษฐกิจรอบใหม่",
+        news_topic: "การเงิน & เศรษฐกิจ",
+      },
+      {
+        word: "volatility",
+        phonetic: "/ˌvɒləˈtɪləti/",
+        pos: "n.",
+        thai: "ความผันผวน (ของราคา)",
+        meaning_th: "ระดับการเหวี่ยงขึ้น–ลงอย่างรวดเร็วของราคาหุ้น ทองคำ น้ำมัน หรือค่าเงิน",
+        example_en: "Beginners should manage position size during high market volatility.",
+        example_th: "มือใหม่ควรคุมขนาดไม้ลงทุนให้ดีในช่วงที่ตลาดมีความผันผวนสูง",
+        news_topic: "ตลาดหุ้น & การลงทุน",
+      },
+      {
+        word: "equity",
+        phonetic: "/ˈekwəti/",
+        pos: "n.",
+        thai: "ความเสมอภาค / หุ้นทุน",
+        meaning_th: "ในข่าวการศึกษาหมายถึงความเท่าเทียมเป็นธรรม ส่วนในข่าวการเงินหมายถึงหุ้นหรือส่วนของผู้ถือหุ้น",
+        example_en: "Educational equity gives every student a fair chance to succeed.",
+        example_th: "ความเสมอภาคทางการศึกษาเปิดโอกาสให้นักเรียนทุกคนประสบความสำเร็จได้อย่างเป็นธรรม",
+        news_topic: "การศึกษา & การเงิน",
+      },
+    ],
     cards: [
       {
         category_key: "finance_economy",
@@ -597,7 +630,24 @@ ${assignedTheoriesText}
 - source_name: ชื่อสำนักข่าวอ้างอิง
 - source_url: ลิงก์ข่าวต้นฉบับจริงจากฟิลด์ url ของข่าวนั้นๆ โดยตรง ห้ามแต่ง URL เอง
 
-ตอบกลับเป็น JSON Object ที่มีโครงสร้าง { "greeting_message": "...", "cards": [ ... ] } เท่านั้น:
+ตอบกลับเป็น JSON Object ที่มีโครงสร้างดังนี้เท่านั้น:
+{
+  "greeting_message": "...",
+  "english_vocab": [
+    {
+      "word": "คำศัพท์ภาษาอังกฤษตัวพิมพ์เล็ก 1 คำหรือวลีสั้นๆ ที่พบบ่อยในข่าววันนี้",
+      "phonetic": "/คำอ่าน IPA/",
+      "pos": "n. | v. | adj.",
+      "thai": "คำแปลภาษาไทยสั้นกระชับ",
+      "meaning_th": "คำอธิบายความหมายในบริบทข่าวให้จำง่าย 1 ประโยค",
+      "example_en": "ประโยคตัวอย่างข่าวภาษาอังกฤษที่เป็นธรรมชาติ 1 ประโยค",
+      "example_th": "คำแปลประโยคตัวอย่างภาษาไทย",
+      "news_topic": "หมวดข่าวที่เกี่ยวข้อง"
+    }
+  ],
+  "cards": [ ... ]
+}
+ข้อบังคับ: ต้องมีคำศัพท์ใน english_vocab ครบ 3 คำที่แตกต่างกันและมีประโยชน์จริงต่อการอ่านข่าวการเงิน/สังคม/โลก:
 ${JSON.stringify(newsByCategory, null, 2)}`;
 
   const modelsToTry = [
@@ -1125,6 +1175,233 @@ function buildMarketSnapshotBubble(marketSnapshot, edition) {
 }
 
 // ============================================================================
+// 3.6 ระบบคำศัพท์ภาษาอังกฤษจากข่าววันละ 3 คำ + การ์ด LINE Flex Vocab
+// ============================================================================
+const DEFAULT_FALLBACK_VOCAB = [
+  {
+    word: "stimulus",
+    phonetic: "/ˈstɪmjələs/",
+    pos: "n.",
+    thai: "มาตรการกระตุ้นเศรษฐกิจ",
+    meaning_th: "นโยบายหรือเงินอัดฉีดจากภาครัฐ/ธนาคารกลางเพื่อทำให้เศรษฐกิจหรือตลาดหุ้นคึกคักขึ้น",
+    example_en: "Investors rallied on hopes of a new fiscal stimulus package.",
+    example_th: "นักลงทุนเข้าซื้อหุ้นคึกคักจากความหวังเรื่องมาตรการกระตุ้นเศรษฐกิจรอบใหม่",
+    news_topic: "การเงิน & เศรษฐกิจ",
+  },
+  {
+    word: "volatility",
+    phonetic: "/ˌvɒləˈtɪləti/",
+    pos: "n.",
+    thai: "ความผันผวน (ของราคา)",
+    meaning_th: "ระดับการเหวี่ยงขึ้น–ลงอย่างรวดเร็วของราคาหุ้น ทองคำ น้ำมัน หรือค่าเงิน",
+    example_en: "Beginners should manage position size during high market volatility.",
+    example_th: "มือใหม่ควรคุมขนาดไม้ลงทุนให้ดีในช่วงที่ตลาดมีความผันผวนสูง",
+    news_topic: "ตลาดหุ้น & การลงทุน",
+  },
+  {
+    word: "equity",
+    phonetic: "/ˈekwəti/",
+    pos: "n.",
+    thai: "ความเสมอภาค / หุ้นทุน",
+    meaning_th: "ในข่าวการศึกษาหมายถึงความเท่าเทียมเป็นธรรม ส่วนในข่าวการเงินหมายถึงหุ้นหรือส่วนของผู้ถือหุ้น",
+    example_en: "Educational equity gives every student a fair chance to succeed.",
+    example_th: "ความเสมอภาคทางการศึกษาเปิดโอกาสให้นักเรียนทุกคนประสบความสำเร็จได้อย่างเป็นธรรม",
+    news_topic: "การศึกษา & การเงิน",
+  },
+];
+
+function updateVocabArchive(rawVocab, edition) {
+  if (!fs.existsSync(ARCHIVE_DIR)) fs.mkdirSync(ARCHIVE_DIR, { recursive: true });
+  let existing = [];
+  if (fs.existsSync(VOCAB_JSON_FILE)) {
+    try {
+      existing = JSON.parse(fs.readFileSync(VOCAB_JSON_FILE, "utf-8"));
+    } catch {
+      existing = [];
+    }
+  }
+  const dateLabel = new Date(Date.now() + 7 * 3600 * 1000).toISOString().slice(0, 10);
+  const incoming =
+    Array.isArray(rawVocab) && rawVocab.length > 0
+      ? rawVocab.slice(0, 3)
+      : DEFAULT_FALLBACK_VOCAB;
+
+  const todayEntries = incoming
+    .filter((v) => v && v.word)
+    .map((v, idx) => ({
+      id: `voc-${Date.now()}-${idx + 1}`,
+      word: String(v.word).trim(),
+      phonetic: String(v.phonetic || "").trim(),
+      pos: String(v.pos || "n.").trim(),
+      thai: String(v.thai || "").trim(),
+      meaning_th: String(v.meaning_th || "").trim(),
+      example_en: String(v.example_en || "").trim(),
+      example_th: String(v.example_th || "").trim(),
+      news_topic: String(v.news_topic || "ข่าวประจำวัน").trim(),
+      date_label: dateLabel,
+      edition,
+      created_at: new Date().toISOString(),
+    }));
+
+  const newKeys = new Set(todayEntries.map((v) => v.word.toLowerCase()));
+  const merged = [...todayEntries, ...existing.filter((x) => !newKeys.has(String(x.word || "").toLowerCase()))].slice(0, 180);
+  fs.writeFileSync(VOCAB_JSON_FILE, JSON.stringify(merged, null, 2), "utf-8");
+  console.log(`  ✅ บันทึกคำศัพท์ภาษาอังกฤษประจำวัน ${todayEntries.length} คำ (คลังสะสม ${merged.length} คำ)`);
+  return todayEntries;
+}
+
+function buildVocabBubble(vocabItems, edition) {
+  const list = (vocabItems && vocabItems.length > 0 ? vocabItems : DEFAULT_FALLBACK_VOCAB).slice(0, 3);
+  const editionBadge = edition === "morning" ? "🌅 เช้านี้" : "🌇 เย็นนี้";
+  const wordRows = list.map((v, i) => ({
+    type: "box",
+    layout: "vertical",
+    backgroundColor: "#F8FAFC",
+    borderColor: "#E2E8F0",
+    borderWidth: "1px",
+    cornerRadius: "10px",
+    paddingAll: "10px",
+    spacing: "xs",
+    margin: i === 0 ? "none" : "sm",
+    contents: [
+      {
+        type: "box",
+        layout: "horizontal",
+        justifyContent: "space-between",
+        alignItems: "center",
+        contents: [
+          {
+            type: "text",
+            text: `${i + 1}. ${v.word} (${v.pos || "n."})`,
+            size: "sm",
+            weight: "bold",
+            color: "#312E81",
+            flex: 3,
+            wrap: true,
+          },
+          {
+            type: "text",
+            text: v.phonetic || "",
+            size: "xxs",
+            color: "#64748B",
+            align: "end",
+            flex: 2,
+          },
+        ],
+      },
+      {
+        type: "text",
+        text: `แปล: ${v.thai}`,
+        size: "xs",
+        weight: "bold",
+        color: "#0F766E",
+        wrap: true,
+      },
+      {
+        type: "text",
+        text: String(v.meaning_th || "").slice(0, 120),
+        size: "xxs",
+        color: "#334155",
+        wrap: true,
+      },
+    ],
+  }));
+
+  return {
+    type: "bubble",
+    size: "mega",
+    header: {
+      type: "box",
+      layout: "vertical",
+      backgroundColor: "#312E81",
+      paddingAll: "18px",
+      spacing: "sm",
+      contents: [
+        {
+          type: "box",
+          layout: "horizontal",
+          justifyContent: "space-between",
+          alignItems: "center",
+          contents: [
+            {
+              type: "box",
+              layout: "vertical",
+              backgroundColor: "#C7D2FE",
+              cornerRadius: "20px",
+              paddingStart: "10px",
+              paddingEnd: "10px",
+              paddingTop: "4px",
+              paddingBottom: "4px",
+              contents: [
+                {
+                  type: "text",
+                  text: "🗣️ ENGLISH FROM NEWS",
+                  color: "#312E81",
+                  size: "xs",
+                  weight: "bold",
+                },
+              ],
+            },
+            {
+              type: "text",
+              text: `${editionBadge} • 3 คำ`,
+              color: "#E0E7FF",
+              size: "xxs",
+              align: "end",
+            },
+          ],
+        },
+        {
+          type: "text",
+          text: "ศัพท์อังกฤษจากข่าววันนี้ (พร้อมเสียงอ่าน)",
+          color: "#FFFFFF",
+          size: "md",
+          weight: "bold",
+          wrap: true,
+          margin: "md",
+        },
+      ],
+    },
+    body: {
+      type: "box",
+      layout: "vertical",
+      paddingAll: "16px",
+      contents: wordRows,
+    },
+    footer: {
+      type: "box",
+      layout: "vertical",
+      paddingAll: "14px",
+      spacing: "sm",
+      backgroundColor: "#EEF2FF",
+      contents: [
+        {
+          type: "button",
+          style: "primary",
+          color: "#4338CA",
+          height: "sm",
+          action: {
+            type: "uri",
+            label: "🔊 ฟังเสียงอ่าน & ฝึกจำ 3 คำ",
+            uri: `${GITHUB_PAGES_BASE_URL}vocab.html`,
+          },
+        },
+        {
+          type: "button",
+          style: "secondary",
+          height: "sm",
+          action: {
+            type: "uri",
+            label: "🃏 เล่น Flashcard ทบทวนศัพท์",
+            uri: `${GITHUB_PAGES_BASE_URL}vocab.html#flashcards`,
+          },
+        },
+      ],
+    },
+  };
+}
+
+// ============================================================================
 // 4. สร้างเว็บไซต์คลังความรู้ย้อนหลังอัตโนมัติ (GitHub Pages Knowledge Archive)
 // ============================================================================
 function buildKnowledgeHubBubble() {
@@ -1207,6 +1484,18 @@ function buildKnowledgeHubBubble() {
             type: "uri",
             label: "📈 หุ้น ทองคำ น้ำมัน & กราฟ",
             uri: `${GITHUB_PAGES_BASE_URL}markets.html`,
+          },
+        },
+        {
+          type: "button",
+          style: "primary",
+          color: "#4338CA",
+          height: "sm",
+          margin: "sm",
+          action: {
+            type: "uri",
+            label: "🔊 ศัพท์ข่าวอังกฤษ (3 คำ/วัน)",
+            uri: `${GITHUB_PAGES_BASE_URL}vocab.html`,
           },
         },
         {
@@ -1486,14 +1775,34 @@ function updateKnowledgeArchive(digest, edition) {
   <nav class="top-nav" style="flex-wrap:wrap;">
     <a class="nav-btn active" href="index.html">📰 คลังข่าวรายวัน</a>
     <a class="nav-btn" href="markets.html">📈 หุ้น ทองคำ & น้ำมัน</a>
+    <a class="nav-btn" href="vocab.html">🗣️ ศัพท์ข่าว 3 คำ</a>
     <a class="nav-btn" href="theories.html">🎓 คลังทฤษฎี & 8 มิติ</a>
   </nav>
   <header>
     <h1>📚 คลังความรู้ข่าวสังคมวิทยา การเงิน & ทฤษฎีการเรียนรู้</h1>
-    <p>ศูนย์รวมการ์ดวิเคราะห์ข่าวประจำวัน (การเงิน-เศรษฐกิจ-หุ้น, การศึกษา, การเมืองไทย, การเคลื่อนไหวทางสังคม และสถานการณ์โลก) พร้อมกระดานราคาตลาดสดและคลังทฤษฎีเจาะลึก</p>
+    <p>ศูนย์รวมการ์ดวิเคราะห์ข่าวประจำวัน (การเงิน-เศรษฐกิจ-หุ้น, การศึกษา, การเมืองไทย, การเคลื่อนไหวทางสังคม และสถานการณ์โลก) พร้อมกระดานราคาตลาดสด ศัพท์อังกฤษ 3 คำพร้อมเสียงอ่าน และระบบเก็บแต้มสร้างนิสัยการอ่าน</p>
     <div id="marketTickerStrip" style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px;max-width:1080px;margin-left:auto;margin-right:auto;"></div>
   </header>
   <div class="container">
+    <!-- Daily Habit & Engagement Bar -->
+    <div style="background:linear-gradient(135deg,#1E1B4B,#312E81);color:#fff;border-radius:16px;padding:16px 20px;margin-bottom:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;box-shadow:0 8px 20px rgba(30,27,75,0.18);">
+      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+        <div style="background:rgba(251,191,36,0.18);border:1px solid rgba(251,191,36,0.45);padding:8px 14px;border-radius:12px;font-weight:700;color:#FDE68A;">
+          🔥 สะสมอ่านต่อเนื่อง: <span id="streakCount">0</span> วัน
+        </div>
+        <div style="font-size:14px;">
+          🎯 เป้าหมายวันนี้: <strong id="todayReadText">0 / 3</strong> ข่าว
+          <div style="width:160px;height:8px;background:rgba(255,255,255,0.18);border-radius:99px;overflow:hidden;margin-top:4px;">
+            <div id="todayProgressBar" style="height:100%;width:0%;background:#34D399;transition:width 0.3s;"></div>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a href="vocab.html" style="text-decoration:none;background:#4F46E5;color:#fff;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700;">🔊 ฝึกศัพท์ 3 คำวันนี้</a>
+        <button id="savedOnlyBtn" class="pill" style="background:#fff;color:#1E1B4B;border:none;" onclick="toggleSavedFilter()">⭐ ข่าวที่บันทึก (<span id="savedCount">0</span>)</button>
+      </div>
+    </div>
+
     <div class="controls">
       <input id="searchInput" class="search-input" type="search" placeholder="🔍 ค้นหาชื่อหุ้น เศรษฐกิจ ทฤษฎี (เช่น ทองคำ, Vygotsky, Direct Instruction) หรือหัวข้อข่าว..." />
       <div class="filter-pills" id="categoryPills">
@@ -1512,6 +1821,64 @@ function updateKnowledgeArchive(digest, edition) {
     const ARCHIVE_DATA = ${JSON.stringify(updatedArchive)};
     const THEMES = ${JSON.stringify(THEMES)};
     let currentCat = 'all';
+    let savedOnly = false;
+
+    const TODAY_KEY = new Date(Date.now() + 7*3600*1000).toISOString().slice(0,10);
+    function loadState(key, fallback) {
+      try { return JSON.parse(localStorage.getItem(key) || 'null') || fallback; } catch { return fallback; }
+    }
+    function saveState(key, val) {
+      try { localStorage.setItem(key, JSON.stringify(val)); } catch {}
+    }
+    let readMap = loadState('news_read_map_v1', {});
+    let savedMap = loadState('news_saved_map_v1', {});
+    let noteMap = loadState('news_notes_map_v1', {});
+    let streakObj = loadState('news_streak_v1', { count: 0, lastDate: '' });
+
+    function updateHabitBar() {
+      const todayRead = Object.values(readMap).filter(d => d === TODAY_KEY).length;
+      document.getElementById('streakCount').textContent = streakObj.count || 0;
+      document.getElementById('todayReadText').textContent = Math.min(todayRead, 3) + ' / 3';
+      document.getElementById('todayProgressBar').style.width = Math.min(100, (todayRead / 3) * 100) + '%';
+      document.getElementById('savedCount').textContent = Object.values(savedMap).filter(Boolean).length;
+    }
+
+    function markRead(cardId) {
+      if (readMap[cardId]) { delete readMap[cardId]; }
+      else {
+        readMap[cardId] = TODAY_KEY;
+        const yest = new Date(Date.now() + 7*3600*1000 - 86400000).toISOString().slice(0,10);
+        if (streakObj.lastDate !== TODAY_KEY) {
+          streakObj.count = (streakObj.lastDate === yest) ? (streakObj.count || 0) + 1 : 1;
+          streakObj.lastDate = TODAY_KEY;
+          saveState('news_streak_v1', streakObj);
+        }
+      }
+      saveState('news_read_map_v1', readMap);
+      updateHabitBar();
+      renderCards();
+    }
+
+    function toggleSave(cardId) {
+      savedMap[cardId] = !savedMap[cardId];
+      if (!savedMap[cardId]) delete savedMap[cardId];
+      saveState('news_saved_map_v1', savedMap);
+      updateHabitBar();
+      renderCards();
+    }
+
+    function saveNote(cardId, val) {
+      noteMap[cardId] = val;
+      saveState('news_notes_map_v1', noteMap);
+    }
+
+    function toggleSavedFilter() {
+      savedOnly = !savedOnly;
+      const btn = document.getElementById('savedOnlyBtn');
+      btn.style.background = savedOnly ? '#F59E0B' : '#FFFFFF';
+      btn.style.color = '#1E1B4B';
+      renderCards();
+    }
 
     function escapeHtml(s = '') {
       return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -1521,6 +1888,7 @@ function updateKnowledgeArchive(digest, edition) {
       const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
       const grid = document.getElementById('cardsGrid');
       const filtered = ARCHIVE_DATA.filter(item => {
+        if (savedOnly && !savedMap[item.card_id]) return false;
         if (currentCat !== 'all' && item.category_key !== currentCat) return false;
         if (!q) return true;
         const hay = [
@@ -1538,8 +1906,12 @@ function updateKnowledgeArchive(digest, edition) {
       grid.innerHTML = filtered.map(card => {
         const theme = THEMES[card.category_key] || THEMES.thai_politics;
         const editionBadge = card.edition === 'morning' ? '🌅 รอบเช้า' : '🌇 รอบเย็น';
+        const cid = escapeHtml(card.card_id || '');
+        const isRead = !!readMap[card.card_id];
+        const isSaved = !!savedMap[card.card_id];
+        const myNote = escapeHtml(noteMap[card.card_id] || '');
         return \`
-          <div class="bubble" id="\${escapeHtml(card.card_id || '')}">
+          <div class="bubble" id="\${cid}" style="\${isRead ? 'border:2px solid #10B981;' : ''}">
             <div class="bubble-header" style="background:\${theme.header_bg};">
               <div class="header-top">
                 <span class="cat-badge" style="background:\${theme.badge_bg};color:\${theme.badge_text};">\${theme.icon} \${escapeHtml(card.category_label)}</span>
@@ -1549,12 +1921,12 @@ function updateKnowledgeArchive(digest, edition) {
             </div>
             <div class="bubble-body">
               <div class="section">
-                <div class="sec-title">📌 สรุปข้อเท็จจริง (What Happened)</div>
+                <div class="sec-title">📌 สรุปครบ 3 มิติ (เกิดอะไรขึ้น • ที่มา • ผลกระทบ)</div>
                 <div class="sec-text">\${escapeHtml(card.what_happened)}</div>
               </div>
               <hr/>
               <div class="section">
-                <div class="sec-title" style="color:\${theme.accent};">🔍 มองผ่านแว่นทฤษฎีสังคม</div>
+                <div class="sec-title" style="color:\${theme.accent};">🔍 มองผ่านแว่นทฤษฎีสังคม / เศรษฐศาสตร์</div>
                 <div class="sec-sub">ทฤษฎี: \${escapeHtml(card.social_theory_name)}</div>
                 <div class="sec-text">\${escapeHtml(card.social_theory_analysis)}</div>
               </div>
@@ -1565,22 +1937,28 @@ function updateKnowledgeArchive(digest, edition) {
                 <div class="sec-text">\${escapeHtml(card.learning_theory_reflection)}</div>
               </div>
               <div class="di-box">
-                <div class="di-title">🎓 สรุปทฤษฎีเข้าใจไว (Direct Instruction 3 ขั้นตอน)</div>
+                <div class="di-title">🎓 สรุปเข้าใจไว (Direct Instruction 3 ขั้นตอน)</div>
                 <div class="di-text">\${escapeHtml(card.direct_instruction_steps || '')}</div>
               </div>
               <div class="question-box">
-                <div class="q-title">💬 คำถามชวนคิดวันนี้</div>
+                <div class="q-title">💬 คำถามชวนคิด & จดจำ 1 บรรทัด (Active Recall)</div>
                 <div class="q-text">\${escapeHtml(card.reflection_question)}</div>
+                <input type="text" value="\${myNote}" placeholder="✍️ พิมพ์สิ่งที่ได้เรียนรู้ 1 ประโยคเพื่อไม่ให้ลืม..." oninput="saveNote('\${cid}', this.value)" style="width:100%;margin-top:8px;padding:7px 10px;border-radius:8px;border:1px solid #FCD34D;font-family:inherit;font-size:12.5px;background:#fff;" />
               </div>
             </div>
             <div class="bubble-footer">
               <div class="source-label">📰 แหล่งอ้างอิง: \${escapeHtml(card.source_name)}</div>
+              <div style="display:flex;gap:8px;margin-bottom:8px;">
+                <button onclick="markRead('\${cid}')" style="flex:1;border:none;border-radius:8px;padding:8px;font-family:inherit;font-size:12.5px;font-weight:700;cursor:pointer;background:\${isRead ? '#10B981' : '#E2E8F0'};color:\${isRead ? '#fff' : '#0F172A'};">\${isRead ? '✅ อ่านแล้ว (+แต้ม)' : '☑️ กดว่าอ่านจบแล้ว'}</button>
+                <button onclick="toggleSave('\${cid}')" style="border:none;border-radius:8px;padding:8px 12px;font-family:inherit;font-size:12.5px;font-weight:700;cursor:pointer;background:\${isSaved ? '#FEF3C7' : '#E2E8F0'};color:\${isSaved ? '#B45309' : '#0F172A'};">\${isSaved ? '⭐ บันทึกแล้ว' : '☆ บันทึก'}</button>
+              </div>
               <a class="read-btn" style="background:\${theme.accent};" href="\${escapeHtml(card.source_url)}" target="_blank" rel="noopener noreferrer">🔗 อ่านข่าวต้นฉบับ</a>
             </div>
           </div>
         \`;
       }).join('');
     }
+    updateHabitBar();
 
     document.getElementById('searchInput').addEventListener('input', renderCards);
     document.querySelectorAll('#categoryPills .pill').forEach(btn => {
@@ -1678,14 +2056,16 @@ async function main() {
   );
 
   const cardsWithIds = updateKnowledgeArchive(digest, edition);
+  const todayVocab = updateVocabArchive(digest.english_vocab, edition);
 
   const flexPayload = {
     type: "flex",
-    altText: "📈📰 สรุปตลาดหุ้น ทองคำ น้ำมัน & ข่าวเด่นการเงิน สังคมวิทยา และการเรียนรู้",
+    altText: "📈📰 สรุปตลาดหุ้น ทองคำ น้ำมัน ข่าวเด่น 5 หมวด & ศัพท์อังกฤษ 3 คำพร้อมเสียงอ่าน",
     contents: {
       type: "carousel",
       contents: [
         buildMarketSnapshotBubble(marketSnapshot, edition),
+        buildVocabBubble(todayVocab, edition),
         ...cardsWithIds.map((c) => buildBubble(c, edition, c.card_id)),
         buildKnowledgeHubBubble(),
       ],
