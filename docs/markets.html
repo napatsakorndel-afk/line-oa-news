@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0B1120">
+<link rel="manifest" href="manifest.json">
 <title>กระดานตลาดการเงิน หุ้น ทองคำ น้ำมัน & เครื่องมือมือใหม่หัดลงทุน</title>
 <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700;800&family=Kanit:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -447,6 +449,49 @@
       </div>
     </div>
 
+    <!-- TRADING JOURNAL & WATCHLIST -->
+    <div class="section-head" id="journal" style="margin-top:40px;">
+      <h2>📓 สมุดจดการลงทุน & Watchlist ส่วนตัว (Trading Journal)</h2>
+    </div>
+    <div class="panel" style="margin-bottom:28px;">
+      <p class="panel-sub">บันทึกเหตุผลก่อนซื้อ–หลังขายและสำรวจอารมณ์ตัวเอง (เชื่อมหลัก <strong>Reflection &amp; Behavioral Economics</strong>) — ข้อมูลเก็บไว้อย่างปลอดภัยในเครื่องของคุณเอง (localStorage)</p>
+      <div class="form-row">
+        <div class="field">
+          <label>ชื่อหุ้น / สินทรัพย์</label>
+          <input type="text" id="jSymbol" placeholder="เช่น PTT, NVDA, GOLD, BTC">
+        </div>
+        <div class="field">
+          <label>สถานะ / ประเภท</label>
+          <select id="jType" style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid rgba(148,163,184,0.3);background:#0B1120;color:#fff;font-family:inherit;font-size:15px;font-weight:700;">
+            <option value="WATCH">👀 เฝ้าดู (Watchlist)</option>
+            <option value="BUY">🟢 เข้าซื้อ (Buy)</option>
+            <option value="SELL">🔴 ขาย / ปิดไม้ (Sell)</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="field">
+          <label>ราคาอ้างอิง / เข้าซื้อ</label>
+          <input type="text" id="jPrice" placeholder="เช่น 38.00 หรือ Stop 35.50">
+        </div>
+        <div class="field">
+          <label>อารมณ์ตอนตัดสินใจ</label>
+          <select id="jMood" style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid rgba(148,163,184,0.3);background:#0B1120;color:#fff;font-family:inherit;font-size:15px;font-weight:700;">
+            <option value="😌 มีแผนชัดเจน &amp; สงบ">😌 มีแผนชัดเจน &amp; สงบ</option>
+            <option value="⚡ กลัวตกรถ (FOMO)">⚡ กลัวตกรถ (FOMO)</option>
+            <option value="😰 กังวล / กลัวขาดทุน">😰 กังวล / กลัวขาดทุน</option>
+            <option value="🔍 กำลังศึกษาข้อมูล">🔍 กำลังศึกษาข้อมูล</option>
+          </select>
+        </div>
+      </div>
+      <div class="field" style="margin-bottom:12px;">
+        <label>เหตุผล / สมมติฐานการลงทุน (Thesis 1–2 ประโยค)</label>
+        <input type="text" id="jNote" placeholder="เช่น รอราคาย่อใกล้แนวรับและงบไตรมาสหน้ามีแนวโน้มโต...">
+      </div>
+      <button onclick="addJournalEntry()" style="background:#10B981;color:#052E16;border:none;border-radius:10px;padding:10px 20px;font-family:inherit;font-size:14.5px;font-weight:800;cursor:pointer;">➕ บันทึกลงสมุดการลงทุน</button>
+      <div id="journalList" style="display:grid;gap:10px;margin-top:16px;"></div>
+    </div>
+
     <!-- FINANCE & ECONOMY NEWS FEED -->
     <div class="section-head" style="margin-top:40px;">
       <h2>💰 ข่าวการเงิน เศรษฐกิจ & การลงทุนล่าสุด (จาก LINE OA)</h2>
@@ -605,6 +650,65 @@
       })
       .catch(() => {});
 
+    // Trading Journal & Watchlist (localStorage)
+    let journalItems = [];
+    try { journalItems = JSON.parse(localStorage.getItem('investor_journal_v1') || '[]'); } catch {}
+
+    function renderJournal() {
+      const box = document.getElementById('journalList');
+      if (!box) return;
+      if (!journalItems.length) {
+        box.innerHTML = '<div style="color:#94A3B8;font-size:13.5px;padding:8px 0;">ยังไม่มีรายการบันทึก ลองจดหุ้นที่กำลังเล็งไว้ตัวแรกได้เลยครับ!</div>';
+        return;
+      }
+      const badgeColors = {
+        WATCH: { bg: 'rgba(59,130,246,0.18)', c: '#93C5FD', label: '👀 Watchlist' },
+        BUY: { bg: 'rgba(16,185,129,0.18)', c: '#6EE7B7', label: '🟢 Buy' },
+        SELL: { bg: 'rgba(244,63,94,0.18)', c: '#FDA4AF', label: '🔴 Sell' }
+      };
+      box.innerHTML = journalItems.map((it, idx) => {
+        const b = badgeColors[it.type] || badgeColors.WATCH;
+        return `<div style="background:#0B1120;border:1px solid rgba(148,163,184,0.18);border-radius:12px;padding:12px 14px;display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;">
+          <div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <strong style="font-size:16px;color:#fff;">${esc(it.symbol)}</strong>
+              <span style="background:${b.bg};color:${b.c};font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;">${b.label}</span>
+              ${it.price ? `<span style="color:#FDE68A;font-size:12.5px;font-weight:700;">@ ${esc(it.price)}</span>` : ''}
+              <span style="color:#94A3B8;font-size:12px;">${esc(it.mood)} • ${esc(it.date)}</span>
+            </div>
+            ${it.note ? `<div style="color:#CBD5E1;font-size:13.5px;margin-top:4px;">${esc(it.note)}</div>` : ''}
+          </div>
+          <button onclick="deleteJournal(${idx})" style="background:transparent;border:1px solid rgba(248,113,113,0.4);color:#FDA4AF;border-radius:8px;padding:4px 10px;font-family:inherit;font-size:12px;cursor:pointer;">ลบ</button>
+        </div>`;
+      }).join('');
+    }
+
+    function addJournalEntry() {
+      const symbol = (document.getElementById('jSymbol').value || '').trim().toUpperCase();
+      if (!symbol) { alert('กรุณากรอกชื่อหุ้นหรือสินทรัพย์ครับ'); return; }
+      const entry = {
+        symbol,
+        type: document.getElementById('jType').value,
+        price: (document.getElementById('jPrice').value || '').trim(),
+        mood: document.getElementById('jMood').value,
+        note: (document.getElementById('jNote').value || '').trim(),
+        date: new Date(Date.now() + 7*3600*1000).toISOString().slice(0,10)
+      };
+      journalItems.unshift(entry);
+      try { localStorage.setItem('investor_journal_v1', JSON.stringify(journalItems.slice(0, 100))); } catch {}
+      document.getElementById('jSymbol').value = '';
+      document.getElementById('jPrice').value = '';
+      document.getElementById('jNote').value = '';
+      renderJournal();
+    }
+
+    function deleteJournal(idx) {
+      journalItems.splice(idx, 1);
+      try { localStorage.setItem('investor_journal_v1', JSON.stringify(journalItems)); } catch {}
+      renderJournal();
+    }
+
+    renderJournal();
     calcPosition();
   </script>
 </body>
