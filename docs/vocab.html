@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ศัพท์ภาษาอังกฤษจากข่าววันละ 3 คำ (พร้อมเสียงอ่าน & Flashcard)</title>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700;800&family=Kanit:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F1F5F9;
+    --card: #FFFFFF;
+    --ink: #0F172A;
+    --muted: #475569;
+    --indigo: #312E81;
+    --accent: #4F46E5;
+    --teal: #0F766E;
+    --amber: #D97706;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Sarabun', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+  }
+  .top-nav {
+    background: #1E1B4B;
+    padding: 12px 16px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+  }
+  .nav-btn {
+    color: #E0E7FF;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 13.5px;
+    transition: all 0.2s;
+    border: 1px solid rgba(255,255,255,0.15);
+  }
+  .nav-btn:hover { background: rgba(255,255,255,0.12); }
+  .nav-btn.active {
+    background: #F59E0B;
+    color: #1E1B4B;
+    border-color: #F59E0B;
+  }
+  header {
+    background: linear-gradient(135deg, #1E1B4B 0%, #3730A3 55%, #0F766E 100%);
+    color: #fff;
+    padding: 38px 20px 30px;
+    text-align: center;
+  }
+  header h1 { font-family: 'Kanit', 'Sarabun', sans-serif; margin: 0 0 8px; font-size: 28px; }
+  header p { margin: 0 auto; max-width: 760px; color: #E0E7FF; font-size: 15px; }
+
+  .habit-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 18px;
+  }
+  .habit-pill {
+    background: rgba(255,255,255,0.14);
+    border: 1px solid rgba(255,255,255,0.28);
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
+  }
+  .voice-select {
+    background: #fff;
+    color: #1E1B4B;
+    border: none;
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+  }
+
+  .container { max-width: 1120px; margin: 0 auto; padding: 26px 16px 70px; }
+  .section-title {
+    font-family: 'Kanit', 'Sarabun', sans-serif;
+    font-size: 21px;
+    margin: 26px 0 14px;
+    color: #1E1B4B;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  /* Today 3 Words Cards */
+  .vocab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 18px;
+  }
+  .v-card {
+    background: var(--card);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 8px 22px rgba(15,23,42,0.07);
+    border: 2px solid transparent;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform 0.15s ease;
+  }
+  .v-card.mastered { border-color: #10B981; background: #F0FDF4; }
+  .v-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .v-word { font-family: 'Kanit', sans-serif; font-size: 26px; font-weight: 700; color: var(--indigo); line-height: 1.15; }
+  .v-pos { font-size: 12px; font-weight: 700; color: #4338CA; background: #E0E7FF; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+  .v-phonetic { font-size: 13.5px; color: #64748B; margin-top: 2px; }
+  .v-thai { font-size: 17px; font-weight: 800; color: var(--teal); }
+  .v-meaning { font-size: 13.8px; color: #334155; }
+  .v-example {
+    background: #F8FAFC;
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 13.2px;
+  }
+  .v-example-en { font-weight: 700; color: #1E293B; }
+  .v-example-th { color: #475569; margin-top: 3px; }
+  .audio-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+  .btn {
+    border: none;
+    border-radius: 10px;
+    padding: 8px 13px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn-audio { background: #4F46E5; color: #fff; }
+  .btn-audio:hover { background: #3730A3; }
+  .btn-slow { background: #E0E7FF; color: #312E81; }
+  .btn-check { background: #E2E8F0; color: #0F172A; flex: 1; }
+  .btn-check.done { background: #10B981; color: #fff; }
+
+  /* 3D Flip Flashcard */
+  .flash-wrap {
+    max-width: 560px;
+    margin: 12px auto 0;
+    perspective: 1100px;
+  }
+  .flashcard {
+    width: 100%;
+    min-height: 230px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.55s ease;
+    cursor: pointer;
+  }
+  .flashcard.flipped { transform: rotateY(180deg); }
+  .face {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    border-radius: 22px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(30,27,75,0.14);
+  }
+  .face-front { background: linear-gradient(135deg, #312E81 0%, #4338CA 100%); color: #fff; }
+  .face-back { background: #FFFFFF; color: #0F172A; transform: rotateY(180deg); border: 2px solid #4F46E5; }
+  .flash-controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 14px;
+    flex-wrap: wrap;
+  }
+
+  /* Quick Recall Quiz */
+  .quiz-box {
+    background: #FFFFFF;
+    border-radius: 20px;
+    padding: 22px;
+    box-shadow: 0 8px 22px rgba(15,23,42,0.07);
+  }
+  .quiz-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 12px; }
+  .quiz-opt {
+    background: #F8FAFC;
+    border: 1.5px solid #CBD5E1;
+    border-radius: 12px;
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #0F172A;
+    cursor: pointer;
+    text-align: left;
+  }
+  .quiz-opt.correct { background: #DCFCE7; border-color: #16A34A; color: #14532D; }
+  .quiz-opt.wrong { background: #FFE4E6; border-color: #E11D48; color: #881337; }
+
+  .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+  .pill {
+    border: 1px solid #CBD5E1;
+    background: #fff;
+    color: #334155;
+    padding: 6px 13px;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .pill.active { background: #312E81; color: #fff; border-color: #312E81; }
+  .search-input {
+    flex: 1;
+    min-width: 210px;
+    padding: 8px 14px;
+    border: 1px solid #CBD5E1;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+  <nav class="top-nav">
+    <a class="nav-btn" href="index.html">📰 คลังข่าวรายวัน</a>
+    <a class="nav-btn" href="markets.html">📈 หุ้น ทองคำ & น้ำมัน</a>
+    <a class="nav-btn active" href="vocab.html">🗣️ ศัพท์ข่าว 3 คำ</a>
+    <a class="nav-btn" href="theories.html">🎓 คลังทฤษฎี & 8 มิติ</a>
+  </nav>
+
+  <header>
+    <h1>🗣️ ศัพท์ภาษาอังกฤษจากข่าว (วันละ 3 คำ พร้อมเสียงอ่าน)</h1>
+    <p>ฝึกจำคำศัพท์การเงิน เศรษฐกิจ และสังคมโลกจากข่าวจริงทุกวัน กดฟังเสียงอ่านได้ทั้งความเร็วปกติ/ช้า พร้อมการ์ดพลิกทบทวน (Flashcard) และมินิควิซกันลืม!</p>
+    <div class="habit-bar">
+      <span class="habit-pill">🔥 ฝึกต่อเนื่อง: <span id="vStreak">0</span> วัน</span>
+      <span class="habit-pill">✅ จำขึ้นใจแล้ว: <span id="vMasteredCount">0</span> / <span id="vTotalCount">0</span> คำ</span>
+      <select id="accentSelect" class="voice-select" title="เลือกสำเนียงเสียงอ่าน">
+        <option value="en-US">🇺🇸 สำเนียงอเมริกัน (US)</option>
+        <option value="en-GB">🇬🇧 สำเนียงอังกฤษ (UK)</option>
+      </select>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- TODAY'S 3 WORDS -->
+    <div class="section-title">
+      <span>🌟 3 คำเด่นจากข่าวล่าสุด</span>
+      <button class="btn btn-audio" onclick="playAllToday()">▶️ ฟังต่อเนื่องครบ 3 คำ</button>
+    </div>
+    <div id="todayGrid" class="vocab-grid"></div>
+
+    <!-- FLIP FLASHCARD -->
+    <div class="section-title" id="flashcards" style="margin-top:38px;">
+      <span>🃏 การ์ดพลิกฝึกจำ (Active Recall Flashcard)</span>
+      <span id="flashCounter" style="font-size:14px;color:#475569;">1 / 3</span>
+    </div>
+    <div class="flash-wrap">
+      <div class="flashcard" id="flashcard" onclick="this.classList.toggle('flipped')">
+        <div class="face face-front">
+          <div style="font-size:13px;opacity:0.85;margin-bottom:6px;" id="fcPos">n.</div>
+          <div style="font-family:'Kanit',sans-serif;font-size:38px;font-weight:700;" id="fcWord">stimulus</div>
+          <div style="font-size:16px;opacity:0.9;margin-top:4px;" id="fcPhonetic">/ˈstɪmjələs/</div>
+          <div style="font-size:13px;margin-top:18px;opacity:0.8;">👆 แตะการ์ดเพื่อดูคำแปล & ตัวอย่าง</div>
+        </div>
+        <div class="face face-back">
+          <div style="font-size:24px;font-weight:800;color:#0F766E;" id="fcThai">มาตรการกระตุ้นเศรษฐกิจ</div>
+          <div style="font-size:14.5px;color:#334155;margin-top:8px;" id="fcMeaning"></div>
+          <div style="font-size:13.5px;color:#1E293B;background:#EEF2FF;padding:10px 14px;border-radius:10px;margin-top:12px;" id="fcExample"></div>
+        </div>
+      </div>
+      <div class="flash-controls">
+        <button class="btn btn-slow" onclick="prevCard()">⬅️ คำก่อนหน้า</button>
+        <button class="btn btn-audio" onclick="speakCurrentCard(0.95)">🔊 ฟังเสียง</button>
+        <button class="btn btn-slow" onclick="speakCurrentCard(0.68)">🐢 ฟังช้าๆ</button>
+        <button class="btn btn-slow" onclick="nextCard()">คำถัดไป ➡️</button>
+      </div>
+    </div>
+
+    <!-- MINI RECALL QUIZ -->
+    <div class="section-title" style="margin-top:38px;">
+      <span>⚡ มินิควิซกันลืม (10 วินาทีทวนความจำ)</span>
+      <button class="btn btn-slow" onclick="startQuiz()">🔄 สุ่มคำถามใหม่</button>
+    </div>
+    <div class="quiz-box" id="quizBox"></div>
+
+    <!-- FULL WORD BANK -->
+    <div class="section-title" style="margin-top:38px;">
+      <span>📚 คลังคำศัพท์สะสมทั้งหมด</span>
+    </div>
+    <div class="filter-bar">
+      <input id="vocabSearch" class="search-input" type="search" placeholder="🔍 ค้นหาคำศัพท์ภาษาอังกฤษ หรือคำแปลไทย..." oninput="renderBank()">
+      <button class="pill active" data-f="all" onclick="setBankFilter('all', this)">ทั้งหมด</button>
+      <button class="pill" data-f="todo" onclick="setBankFilter('todo', this)">ยังไม่จำ</button>
+      <button class="pill" data-f="done" onclick="setBankFilter('done', this)">✅ จำได้แล้ว</button>
+    </div>
+    <div id="bankGrid" class="vocab-grid"></div>
+
+  </div>
+
+  <script>
+    const FALLBACK = [
+      { word: "stimulus", phonetic: "/ˈstɪmjələs/", pos: "n.", thai: "มาตรการกระตุ้นเศรษฐกิจ", meaning_th: "นโยบายหรือเงินอัดฉีดจากภาครัฐเพื่อทำให้เศรษฐกิจคึกคักขึ้น", example_en: "Investors rallied on hopes of a new fiscal stimulus package.", example_th: "นักลงทุนเข้าซื้อหุ้นคึกคักจากความหวังเรื่องมาตรการกระตุ้นเศรษฐกิจรอบใหม่", news_topic: "การเงิน & เศรษฐกิจ" },
+      { word: "volatility", phonetic: "/ˌvɒləˈtɪləti/", pos: "n.", thai: "ความผันผวน (ของราคา)", meaning_th: "ระดับการเหวี่ยงขึ้น–ลงอย่างรวดเร็วของราคาหุ้น ทองคำ น้ำมัน", example_en: "Beginners should manage position size during high market volatility.", example_th: "มือใหม่ควรคุมขนาดไม้ลงทุนให้ดีในช่วงตลาดผันผวนสูง", news_topic: "ตลาดหุ้น" },
+      { word: "equity", phonetic: "/ˈekwəti/", pos: "n.", thai: "ความเสมอภาค / หุ้นทุน", meaning_th: "ในข่าวการศึกษาแปลว่าความเท่าเทียม ในข่าวการเงินแปลว่าหุ้นทุน", example_en: "Educational equity gives every student a fair chance to succeed.", example_th: "ความเสมอภาคทางการศึกษาเปิดโอกาสให้นักเรียนทุกคนประสบความสำเร็จอย่างเป็นธรรม", news_topic: "การศึกษา & การเงิน" }
+    ];
+
+    let VOCAB = [];
+    let mastered = {};
+    let bankFilter = 'all';
+    let fcIndex = 0;
+    let streak = { count: 0, lastDate: '' };
+    const TODAY = new Date(Date.now() + 7*3600*1000).toISOString().slice(0,10);
+
+    try { mastered = JSON.parse(localStorage.getItem('vocab_mastered_v1') || '{}'); } catch {}
+    try { streak = JSON.parse(localStorage.getItem('vocab_streak_v1') || '{"count":0,"lastDate":""}'); } catch {}
+
+    function esc(s = '') {
+      return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+
+    function speakText(text, rate = 0.95) {
+      if (!('speechSynthesis' in window)) {
+        alert('เบราว์เซอร์นี้ไม่รองรับเสียงอ่านอัตโนมัติ กรุณาเปิดผ่าน Chrome / Safari ครับ');
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      const lang = document.getElementById('accentSelect').value || 'en-US';
+      utter.lang = lang;
+      utter.rate = rate;
+      const voices = window.speechSynthesis.getVoices();
+      const match = voices.find(v => v.lang && v.lang.toLowerCase().startsWith(lang.toLowerCase()));
+      if (match) utter.voice = match;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function playAllToday() {
+      const top3 = VOCAB.slice(0, 3);
+      if (!top3.length) return;
+      const script = top3.map((v, i) => `${v.word}. ${v.example_en || ''}`).join(' ... ');
+      speakText(script, 0.9);
+    }
+
+    function touchStreak() {
+      if (streak.lastDate === TODAY) return;
+      const yest = new Date(Date.now() + 7*3600*1000 - 86400000).toISOString().slice(0,10);
+      streak.count = streak.lastDate === yest ? (streak.count || 0) + 1 : 1;
+      streak.lastDate = TODAY;
+      try { localStorage.setItem('vocab_streak_v1', JSON.stringify(streak)); } catch {}
+    }
+
+    function toggleMastered(word) {
+      const k = word.toLowerCase();
+      if (mastered[k]) delete mastered[k];
+      else { mastered[k] = TODAY; touchStreak(); }
+      try { localStorage.setItem('vocab_mastered_v1', JSON.stringify(mastered)); } catch {}
+      updateStats();
+      renderToday();
+      renderBank();
+    }
+
+    function updateStats() {
+      document.getElementById('vStreak').textContent = streak.count || 0;
+      document.getElementById('vTotalCount').textContent = VOCAB.length;
+      document.getElementById('vMasteredCount').textContent = VOCAB.filter(v => mastered[v.word.toLowerCase()]).length;
+    }
+
+    function makeCardHtml(v) {
+      const isDone = !!mastered[v.word.toLowerCase()];
+      const safeWord = v.word.replace(/'/g, "\\'");
+      const safeEx = (v.example_en || '').replace(/'/g, "\\'");
+      return `
+        <div class="v-card ${isDone ? 'mastered' : ''}">
+          <div class="v-top">
+            <div>
+              <div class="v-word">${esc(v.word)}</div>
+              <div class="v-phonetic">${esc(v.phonetic)} • ${esc(v.news_topic || 'ข่าวประจำวัน')}</div>
+            </div>
+            <span class="v-pos">${esc(v.pos || 'n.')}</span>
+          </div>
+          <div class="v-thai">${esc(v.thai)}</div>
+          <div class="v-meaning">${esc(v.meaning_th)}</div>
+          ${v.example_en ? `
+          <div class="v-example">
+            <div class="v-example-en">“${esc(v.example_en)}”</div>
+            <div class="v-example-th">${esc(v.example_th)}</div>
+          </div>` : ''}
+          <div class="audio-row">
+            <button class="btn btn-audio" onclick="speakText('${safeWord}', 0.95)">🔊 ฟังคำ</button>
+            <button class="btn btn-slow" onclick="speakText('${safeWord}', 0.65)">🐢 ช้า</button>
+            ${v.example_en ? `<button class="btn btn-slow" onclick="speakText('${safeEx}', 0.9)">📖 ฟังประโยค</button>` : ''}
+            <button class="btn btn-check ${isDone ? 'done' : ''}" onclick="toggleMastered('${safeWord}')">${isDone ? '✅ จำได้แล้ว' : '☐ จำขึ้นใจ'}</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderToday() {
+      document.getElementById('todayGrid').innerHTML = VOCAB.slice(0, 3).map(makeCardHtml).join('');
+    }
+
+    function renderBank() {
+      const q = (document.getElementById('vocabSearch').value || '').trim().toLowerCase();
+      const filtered = VOCAB.filter(v => {
+        const isDone = !!mastered[v.word.toLowerCase()];
+        if (bankFilter === 'todo' && isDone) return false;
+        if (bankFilter === 'done' && !isDone) return false;
+        if (!q) return true;
+        return (v.word + ' ' + v.thai + ' ' + v.meaning_th).toLowerCase().includes(q);
+      });
+      document.getElementById('bankGrid').innerHTML = filtered.length
+        ? filtered.map(makeCardHtml).join('')
+        : '<div style="color:#64748B;padding:14px;">ไม่พบคำศัพท์ตามเงื่อนไขที่เลือก</div>';
+    }
+
+    function setBankFilter(f, btn) {
+      bankFilter = f;
+      document.querySelectorAll('.filter-bar .pill').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      renderBank();
+    }
+
+    function renderFlashcard() {
+      if (!VOCAB.length) return;
+      const v = VOCAB[fcIndex % VOCAB.length];
+      document.getElementById('flashcard').classList.remove('flipped');
+      document.getElementById('fcPos').textContent = (v.pos || 'n.') + ' • ' + (v.news_topic || '');
+      document.getElementById('fcWord').textContent = v.word;
+      document.getElementById('fcPhonetic').textContent = v.phonetic || '';
+      document.getElementById('fcThai').textContent = v.thai;
+      document.getElementById('fcMeaning').textContent = v.meaning_th;
+      document.getElementById('fcExample').innerHTML = v.example_en ? `<strong>“${esc(v.example_en)}”</strong><br>${esc(v.example_th)}` : '';
+      document.getElementById('flashCounter').textContent = `${(fcIndex % VOCAB.length) + 1} / ${VOCAB.length}`;
+    }
+
+    function nextCard() { fcIndex = (fcIndex + 1) % VOCAB.length; renderFlashcard(); }
+    function prevCard() { fcIndex = (fcIndex - 1 + VOCAB.length) % VOCAB.length; renderFlashcard(); }
+    function speakCurrentCard(rate) { if (VOCAB.length) speakText(VOCAB[fcIndex % VOCAB.length].word, rate); }
+
+    function startQuiz() {
+      if (VOCAB.length < 3) return;
+      const pool = [...VOCAB].sort(() => Math.random() - 0.5);
+      const q = pool[0];
+      const distractors = pool.slice(1, 4).filter(x => x.thai !== q.thai).slice(0, 3);
+      const opts = [q, ...distractors].sort(() => Math.random() - 0.5);
+      const safeWord = q.word.replace(/'/g, "\\'");
+      document.getElementById('quizBox').innerHTML = `
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+          <div>
+            <div style="font-size:13px;color:#64748B;font-weight:700;">คำศัพท์นี้แปลว่าอะไร?</div>
+            <div style="font-family:'Kanit',sans-serif;font-size:28px;color:#312E81;">${esc(q.word)} <span style="font-size:15px;color:#64748B;">${esc(q.phonetic)}</span></div>
+          </div>
+          <button class="btn btn-audio" onclick="speakText('${safeWord}', 0.9)">🔊 ฟังเสียงคำถาม</button>
+        </div>
+        <div class="quiz-opts">
+          ${opts.map(o => `<button class="quiz-opt" onclick="answerQuiz(this, ${o.word === q.word}, '${safeWord}')">${esc(o.thai)}</button>`).join('')}
+        </div>
+        <div id="quizFeedback" style="margin-top:12px;font-size:14px;font-weight:700;"></div>
+      `;
+    }
+
+    function answerQuiz(btn, isCorrect, word) {
+      document.querySelectorAll('.quiz-opt').forEach(b => b.disabled = true);
+      const fb = document.getElementById('quizFeedback');
+      if (isCorrect) {
+        btn.classList.add('correct');
+        fb.style.color = '#059669';
+        fb.textContent = '🎉 ถูกต้องครับ! กดสุ่มคำถามใหม่เพื่อฝึกคำถัดไปได้เลย';
+        touchStreak();
+        updateStats();
+      } else {
+        btn.classList.add('wrong');
+        fb.style.color = '#BE123C';
+        fb.textContent = `💡 ยังไม่ตรงครับ ลองกด "ฟังเสียง" และดูตัวอย่างคำ "${word}" ด้านบนได้เลย`;
+      }
+    }
+
+    fetch('vocab_data.json')
+      .then(r => r.ok ? r.json() : FALLBACK)
+      .then(data => {
+        VOCAB = Array.isArray(data) && data.length ? data : FALLBACK;
+        updateStats();
+        renderToday();
+        renderFlashcard();
+        startQuiz();
+        renderBank();
+      })
+      .catch(() => {
+        VOCAB = FALLBACK;
+        updateStats();
+        renderToday();
+        renderFlashcard();
+        startQuiz();
+        renderBank();
+      });
+  </script>
+</body>
+</html>
