@@ -1,0 +1,16 @@
+{
+  "name": "คลังข่าวสังคมวิทยา การเงิน & ศัพท์อังกฤษ",
+  "short_name": "ข่าว & หุ้น Hub",
+  "description": "สรุปข่าว 6 หมวด (การเงิน/หุ้น, Tech & AI, การศึกษา, การเมือง, สังคม, โลก) พร้อมกระดานราคาตลาดและศัพท์อังกฤษวันละ 3 คำ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#1E1B4B",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2965/2965879.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
