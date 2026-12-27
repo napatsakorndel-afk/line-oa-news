@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly Sunday Wrap-up: สรุปข่าวเด่นประจำสัปดาห์ & ทบทวนศัพท์ 15 คำ</title>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700;800&family=Kanit:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F8FAFC;
+    --ink: #0F172A;
+    --muted: #475569;
+    --rust: #9A3412;
+    --amber: #D97706;
+    --indigo: #312E81;
+  }
+  * { box-sizing: border-box; }
+  body { font-family: 'Sarabun', sans-serif; background: var(--bg); color: var(--ink); margin: 0; padding: 0; line-height: 1.6; }
+  .top-nav {
+    background: #1E1B4B; padding: 12px 14px; position: sticky; top: 0; z-index: 100;
+    display: flex; justify-content: center; gap: 8px; flex-wrap: wrap;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+  }
+  .nav-btn {
+    color: #E0E7FF; text-decoration: none; padding: 8px 14px; border-radius: 999px;
+    font-weight: 700; font-size: 13px; border: 1px solid rgba(255,255,255,0.15);
+  }
+  .nav-btn:hover { background: rgba(255,255,255,0.12); }
+  .nav-btn.active { background: #F59E0B; color: #1E1B4B; border-color: #F59E0B; }
+  header {
+    background: linear-gradient(135deg, #7C2D12 0%, #B45309 55%, #1E1B4B 100%);
+    color: #fff; padding: 40px 20px 30px; text-align: center;
+  }
+  header h1 { font-family: 'Kanit', 'Sarabun', sans-serif; margin: 0 0 8px; font-size: 28px; }
+  header p { margin: 0 auto; max-width: 780px; color: #FFEDD5; font-size: 15px; }
+  .badge-week {
+    display: inline-block; margin-top: 14px; background: rgba(254,240,138,0.2);
+    border: 1px solid rgba(254,240,138,0.5); color: #FEF08A; padding: 5px 14px;
+    border-radius: 999px; font-size: 13px; font-weight: 700;
+  }
+  .container { max-width: 1140px; margin: 0 auto; padding: 26px 16px 70px; }
+  .sec-title {
+    font-family: 'Kanit', 'Sarabun', sans-serif; font-size: 21px; margin: 28px 0 14px;
+    color: #1E1B4B; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+  }
+  .market-strip { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 12px; }
+  .m-tile {
+    background: #0F172A; color: #fff; border-radius: 14px; padding: 14px;
+    box-shadow: 0 6px 16px rgba(15,23,42,0.12);
+  }
+  .m-name { font-size: 12px; color: #94A3B8; font-weight: 700; }
+  .m-price { font-family: 'Kanit', sans-serif; font-size: 20px; font-weight: 700; margin: 2px 0; }
+  .m-pct { font-size: 12.5px; font-weight: 800; }
+  .up { color: #34D399; } .down { color: #FB7185; }
+
+  .news-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 16px; }
+  .n-card {
+    background: #fff; border-radius: 16px; overflow: hidden;
+    box-shadow: 0 6px 18px rgba(15,23,42,0.07); border: 1px solid #E2E8F0;
+    display: flex; flex-direction: column;
+  }
+  .n-head { padding: 14px 16px; color: #fff; }
+  .n-cat { font-size: 11.5px; font-weight: 800; background: rgba(255,255,255,0.2); padding: 3px 9px; border-radius: 999px; display: inline-block; margin-bottom: 6px; }
+  .n-title { font-weight: 800; font-size: 15.5px; line-height: 1.4; }
+  .n-body { padding: 14px 16px; font-size: 13.5px; color: #334155; flex: 1; }
+  .n-foot { padding: 10px 16px; background: #F8FAFC; border-top: 1px solid #E2E8F0; font-size: 12.5px; display: flex; justify-content: space-between; align-items: center; }
+  .n-foot a { color: #1E3A8A; font-weight: 700; text-decoration: none; }
+
+  .vocab-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
+  .v-row {
+    background: #fff; border: 1px solid #E2E8F0; border-radius: 14px; padding: 14px;
+    display: flex; flex-direction: column; gap: 6px; box-shadow: 0 4px 12px rgba(15,23,42,0.04);
+  }
+  .v-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .v-word { font-family: 'Kanit', sans-serif; font-size: 19px; font-weight: 700; color: var(--indigo); }
+  .v-thai { font-weight: 800; color: #0F766E; font-size: 14.5px; }
+  .v-mean { font-size: 12.8px; color: #475569; }
+  .btn {
+    border: none; border-radius: 8px; padding: 6px 11px; font-family: inherit;
+    font-size: 12.5px; font-weight: 700; cursor: pointer;
+  }
+  .btn-play { background: #4F46E5; color: #fff; }
+  .btn-slow { background: #E0E7FF; color: #312E81; }
+
+  .quiz-wrap { background: #fff; border-radius: 18px; padding: 20px; box-shadow: 0 6px 18px rgba(15,23,42,0.07); border: 1px solid #E2E8F0; }
+  .q-item { padding: 14px 0; border-bottom: 1px solid #E2E8F0; }
+  .q-item:last-child { border-bottom: none; }
+  .q-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; margin-top: 8px; }
+  .q-btn {
+    background: #F8FAFC; border: 1.5px solid #CBD5E1; border-radius: 10px;
+    padding: 9px 12px; font-family: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; text-align: left;
+  }
+  .q-btn.ok { background: #DCFCE7; border-color: #16A34A; color: #14532D; }
+  .q-btn.no { background: #FFE4E6; border-color: #E11D48; color: #881337; }
+</style>
+</head>
+<body>
+
+  <nav class="top-nav">
+    <a class="nav-btn" href="index.html">📰 ข่าวรายวัน</a>
+    <a class="nav-btn" href="markets.html">📈 ตลาดหุ้น & ทอง</a>
+    <a class="nav-btn" href="vocab.html">🗣️ ศัพท์ 3 คำ</a>
+    <a class="nav-btn active" href="weekly.html">🗓️ สรุปสัปดาห์</a>
+    <a class="nav-btn" href="theories.html">🎓 คลังทฤษฎี</a>
+  </nav>
+
+  <header>
+    <h1>🗓️ Weekly Sunday Wrap-up</h1>
+    <p>สรุปภาพใหญ่ประจำสัปดาห์ครบ 6 หมวดข่าว (การเงิน-หุ้น, Tech & AI, การศึกษา, การเมืองไทย, สังคม และข่าวโลก) พร้อมทบทวนคำศัพท์ภาษาอังกฤษ 15 คำและควิซ 5 ข้อให้จำแม่นขึ้นใจ!</p>
+    <span class="badge-week" id="weekLabel">ฉบับประจำวันอาทิตย์ • ทบทวน 7 วันล่าสุด</span>
+  </header>
+
+  <div class="container">
+    <div class="sec-title"><span>📊 สรุปกระดานตลาดประจำสัปดาห์</span></div>
+    <div id="weeklyMarkets" class="market-strip"></div>
+
+    <div class="sec-title"><span>🏆 ข่าวเด่นครบ 6 หมวดในรอบสัปดาห์</span></div>
+    <div id="weeklyNews" class="news-grid"></div>
+
+    <div class="sec-title" id="weekly_vocab">
+      <span>🔊 ทบทวนศัพท์ข่าวภาษาอังกฤษ 15 คำประจำสัปดาห์</span>
+      <button class="btn btn-play" onclick="playAllWeekly()">▶️ ฟังรวดเดียว 15 คำ</button>
+    </div>
+    <div id="weeklyVocab" class="vocab-list"></div>
+
+    <div class="sec-title">
+      <span>⚡ มินิควิซทบทวนสัปดาห์ (5 ข้อ)</span>
+      <span id="quizScore" style="font-size:15px;color:#0F766E;">คะแนน: 0 / 5</span>
+    </div>
+    <div class="quiz-wrap" id="weeklyQuiz"></div>
+  </div>
+
+  <script>
+    const CAT_COLORS = {
+      finance_economy: '#064E3B',
+      tech_ai: '#0E7490',
+      education_learning: '#4C1D95',
+      thai_politics: '#1E3A8A',
+      social_movement: '#0F766E',
+      world_news: '#7C2D12'
+    };
+    let VOCAB15 = [];
+    let qScore = 0;
+
+    function esc(s='') { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+    function speak(text, rate=0.92) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = 'en-US'; u.rate = rate;
+      window.speechSynthesis.speak(u);
+    }
+    function playAllWeekly() {
+      speak(VOCAB15.map(v => `${v.word}.`).join(' '), 0.86);
+    }
+
+    // Load markets
+    fetch('market_data.json').then(r => r.ok ? r.json() : null).then(data => {
+      if (!data || !data.quotes) return;
+      const pick = ['^SET.BK','^GSPC','^IXIC','GC=F','BZ=F','THB=X','BTC-USD','NVDA'];
+      document.getElementById('weeklyMarkets').innerHTML = pick.map(sym => {
+        const q = data.quotes.find(x => x.symbol === sym);
+        if (!q || q.price === null) return '';
+        const up = (q.changePct ?? 0) >= 0;
+        return `<div class="m-tile">
+          <div class="m-name">${esc(q.label)}</div>
+          <div class="m-price">${q.price.toLocaleString('en-US',{maximumFractionDigits:2})}</div>
+          <div class="m-pct ${up?'up':'down'}">${up?'▲':'▼'} ${Math.abs(q.changePct ?? 0).toFixed(2)}%</div>
+        </div>`;
+      }).join('');
+    }).catch(()=>{});
+
+    // Load top highlight per category (6 beats)
+    fetch('archive_data.json').then(r => r.ok ? r.json() : []).then(items => {
+      const order = ['finance_economy','tech_ai','education_learning','thai_politics','social_movement','world_news'];
+      const picked = order.map(k => (items||[]).find(x => x.category_key === k)).filter(Boolean);
+      document.getElementById('weeklyNews').innerHTML = picked.map(c => `
+        <div class="n-card">
+          <div class="n-head" style="background:${CAT_COLORS[c.category_key] || '#1E3A8A'};">
+            <span class="n-cat">${esc(c.category_label)} • ${esc(c.date_label||'')}</span>
+            <div class="n-title">${esc(c.headline)}</div>
+          </div>
+          <div class="n-body">${esc(c.what_happened)}</div>
+          <div class="n-foot">
+            <span style="color:#64748B;">${esc(c.source_name||'')}</span>
+            <a href="${esc(c.source_url)}" target="_blank" rel="noopener noreferrer">อ่านต้นฉบับ ›</a>
+          </div>
+        </div>
+      `).join('');
+    }).catch(()=>{});
+
+    // Load 15 vocab words & build 5-question quiz
+    fetch('vocab_data.json').then(r => r.ok ? r.json() : []).then(items => {
+      VOCAB15 = (items || []).slice(0, 15);
+      document.getElementById('weeklyVocab').innerHTML = VOCAB15.map((v, i) => {
+        const sw = String(v.word||'').replace(/'/g,"\\'");
+        return `<div class="v-row">
+          <div class="v-top">
+            <span class="v-word">${i+1}. ${esc(v.word)} <small style="font-size:12px;color:#64748B;">${esc(v.phonetic||'')}</small></span>
+            <div style="display:flex;gap:5px;">
+              <button class="btn btn-play" onclick="speak('${sw}',0.95)">🔊</button>
+              <button class="btn btn-slow" onclick="speak('${sw}',0.65)">🐢</button>
+            </div>
+          </div>
+          <div class="v-thai">${esc(v.thai)}</div>
+          <div class="v-mean">${esc(v.meaning_th||'')}</div>
+        </div>`;
+      }).join('');
+
+      if (VOCAB15.length >= 4) {
+        const questions = [...VOCAB15].sort(() => Math.random() - 0.5).slice(0, 5);
+        document.getElementById('weeklyQuiz').innerHTML = questions.map((q, qi) => {
+          const distractors = VOCAB15.filter(x => x.word !== q.word).sort(() => Math.random()-0.5).slice(0, 3);
+          const opts = [q, ...distractors].sort(() => Math.random()-0.5);
+          const sw = String(q.word||'').replace(/'/g,"\\'");
+          return `<div class="q-item" id="wq-${qi}">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+              <strong>ข้อ ${qi+1}: คำว่า “${esc(q.word)}” แปลว่าอะไร?</strong>
+              <button class="btn btn-slow" onclick="speak('${sw}',0.9)">🔊 ฟังเสียง</button>
+            </div>
+            <div class="q-opts">
+              ${opts.map(o => `<button class="q-btn" onclick="checkWQ(${qi}, this, ${o.word===q.word})">${esc(o.thai)}</button>`).join('')}
+            </div>
+          </div>`;
+        }).join('');
+      }
+    }).catch(()=>{});
+
+    function checkWQ(qi, btn, isOk) {
+      document.querySelectorAll('#wq-' + qi + ' .q-btn').forEach(b => b.disabled = true);
+      if (isOk) { btn.classList.add('ok'); qScore++; }
+      else btn.classList.add('no');
+      document.getElementById('quizScore').textContent = `คะแนน: ${qScore} / 5`;
+    }
+  </script>
+</body>
+</html>
