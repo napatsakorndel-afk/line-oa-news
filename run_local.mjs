@@ -2231,26 +2231,36 @@ async function main() {
     totalVocabCount = JSON.parse(fs.readFileSync(VOCAB_JSON_FILE, "utf-8")).length;
   } catch {}
 
-  const carouselContents = [
-    buildMarketSnapshotBubble(marketSnapshot, edition),
-    buildVocabBubble(todayVocab, edition),
-    ...cardsWithIds.map((c) => buildBubble(c, edition, c.card_id)),
-    ...(includeWeekly ? [buildWeeklyWrapupBubble(totalVocabCount)] : []),
-    buildKnowledgeHubBubble(),
-  ];
-
-  const flexPayload = {
+  const summaryCarousel = {
     type: "flex",
     altText: includeWeekly
-      ? "🗓️ Weekly Sunday Wrap-up: สรุปข่าวเด่น 6 หมวด ตลาดหุ้น & ทบทวนศัพท์ 15 คำ"
-      : "📈🤖 สรุปตลาดหุ้น ทองคำ น้ำมัน ข่าวเด่น 6 หมวด (รวม Tech & AI) & ศัพท์อังกฤษ 3 คำ",
+      ? "🗓️ Market Pulse + ศัพท์ข่าว 3 คำ + Weekly Sunday Wrap-up"
+      : "📈 Market Pulse + ศัพท์อังกฤษจากข่าว 3 คำพร้อมเสียงอ่าน",
     contents: {
       type: "carousel",
-      contents: carouselContents,
+      contents: [
+        buildMarketSnapshotBubble(marketSnapshot, edition),
+        buildVocabBubble(todayVocab, edition),
+        ...(includeWeekly ? [buildWeeklyWrapupBubble(totalVocabCount)] : []),
+        buildKnowledgeHubBubble(),
+      ],
     },
   };
 
-  fs.writeFileSync("latest_flex_payload.json", JSON.stringify(flexPayload, null, 2), "utf-8");
+  const newsCarousel = {
+    type: "flex",
+    altText: "🤖📰 ข่าวเด่น 6 หมวด: การเงิน, Tech & AI, การศึกษา, การเมืองไทย, สังคม และโลก",
+    contents: {
+      type: "carousel",
+      contents: cardsWithIds.map((c) => buildBubble(c, edition, c.card_id)),
+    },
+  };
+
+  fs.writeFileSync(
+    "latest_flex_payload.json",
+    JSON.stringify([summaryCarousel, newsCarousel], null, 2),
+    "utf-8"
+  );
 
   // บันทึกประวัติข่าวและทฤษฎีที่ใช้ในรอบนี้เพื่อไม่ให้รอบหน้าซ้ำ
   history.used_urls = [
@@ -2280,7 +2290,7 @@ async function main() {
       Authorization: `Bearer ${lineToken}`,
     },
     body: JSON.stringify({
-      messages: [{ type: "text", text: digest.greeting_message }, flexPayload],
+      messages: [{ type: "text", text: digest.greeting_message }, summaryCarousel, newsCarousel],
     }),
   });
   if (!res.ok) {
