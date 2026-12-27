@@ -120,7 +120,7 @@ function saveHistory(history) {
   fs.writeFileSync(HISTORY_FILE, JSON.stringify(trimmed, null, 2), "utf-8");
 }
 
-function selectRotatedTheories(history, count = 5) {
+function selectRotatedTheories(history, count = 6) {
   const lastIds = new Set(history.last_theory_ids || []);
   const fresh = LEARNING_THEORY_POOL.filter((t) => !lastIds.has(t.id));
   const picked = fresh.slice(0, count);
@@ -227,6 +227,16 @@ const RSS_FEEDS = {
     {
       name: "ข่าวธุรกิจและการลงทุน",
       url: "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=th&gl=TH&ceid=TH:th",
+    },
+  ],
+  tech_ai: [
+    {
+      name: "ข่าวเทคโนโลยี & AI",
+      url: "https://news.google.com/rss/search?q=AI+OR+%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B4%E0%B8%A9%E0%B8%90%E0%B9%8C+OR+%E0%B8%8A%E0%B8%B4%E0%B8%9B+OR+NVIDIA+OR+%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%A2%E0%B8%B5&hl=th&gl=TH&ceid=TH:th",
+    },
+    {
+      name: "ข่าวเทคโลก (ภาษาไทย)",
+      url: "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=th&gl=TH&ceid=TH:th",
     },
   ],
   education_learning: [
@@ -366,6 +376,7 @@ async function fetchAllNews(history) {
 
   const result = {
     finance_economy: [],
+    tech_ai: [],
     education_learning: [],
     thai_politics: [],
     social_movement: [],
@@ -437,6 +448,7 @@ function buildFallbackFromRealNews(newsByCategory, edition, rotatedTheories) {
   };
 
   const fe = pickUnique(newsByCategory.finance_economy);
+  const ta = pickUnique(newsByCategory.tech_ai);
   const ed = pickUnique(newsByCategory.education_learning);
   const tp = pickUnique(newsByCategory.thai_politics);
   const sm = pickUnique(newsByCategory.social_movement);
@@ -499,6 +511,28 @@ function buildFallbackFromRealNews(newsByCategory, edition, rotatedTheories) {
           "ก่อนตัดสินใจซื้อหุ้นตัวแรก คุณมีเกณฑ์ชัดเจนหรือยังว่าจะยอมขาดทุนได้สูงสุดกี่เปอร์เซ็นต์ต่อหนึ่งไม้?",
         source_name: fe.source_name || "ข่าวธุรกิจและการลงทุน",
         source_url: fe.url || "https://www.set.or.th",
+      },
+      {
+        category_key: "tech_ai",
+        category_label: "เทคโนโลยี & AI",
+        headline:
+          ta.title ||
+          "การแข่งขันด้าน AI และชิประดับโลกเร่งเปลี่ยนโฉมอาชีพและหุ้นเทคโนโลยี",
+        what_happened: formatCleanSummary(
+          ta,
+          "ความเคลื่อนไหวสำคัญในอุตสาหกรรมปัญญาประดิษฐ์และเทคโนโลยีที่ส่งผลโดยตรงต่อหุ้นเทค ทักษะการทำงานในอนาคต และการปรับตัวของภาคการศึกษา"
+        ),
+        social_theory_name: "การทำลายล้างอย่างสร้างสรรค์ (Creative Destruction - Joseph Schumpeter)",
+        social_theory_analysis:
+          "เทคโนโลยีใหม่อย่าง AI ไม่ได้เพียงทำให้การทำงานเร็วขึ้น แต่กำลังรื้อโครงสร้างธุรกิจและอาชีพเดิม พร้อมเปิดตลาดใหม่ให้กับคนที่ปรับตัวและใช้เครื่องมือเป็น",
+        learning_theory_name: rotatedTheories[5] ? rotatedTheories[5].title : rotatedTheories[0].title,
+        learning_theory_reflection: rotatedTheories[5] ? rotatedTheories[5].core_idea : rotatedTheories[0].core_idea,
+        direct_instruction_steps:
+          "1) ใช้ AI เป็นผู้ช่วยคิด ไม่ใช่แค่คัดลอกคำตอบ | 2) สังเกตว่าข่าวเทคนี้กระทบอุตสาหกรรมไหน | 3) ฝึกทักษะที่ AI ทำแทนไม่ได้ เช่น การตั้งคำถามและวิจารณญาณ",
+        reflection_question:
+          "หาก AI ทำงานซ้ำๆ แทนเราได้มากขึ้น ทักษะ 1 อย่างที่คุณอยากเร่งพัฒนาให้เด่นกว่า AI ในปีนี้คืออะไรครับ?",
+        source_name: ta.source_name || "ข่าวเทคโนโลยี & AI",
+        source_url: ta.url || "https://news.google.com",
       },
       {
         category_key: "education_learning",
@@ -587,7 +621,7 @@ function buildFallbackFromRealNews(newsByCategory, edition, rotatedTheories) {
   };
 }
 
-async function analyzeWithGeminiOrFallback(newsByCategory, edition, rotatedTheories) {
+async function analyzeWithGeminiOrFallback(newsByCategory, edition, rotatedTheories, marketSnapshot) {
   const apiKey = (process.env.GEMINI_API_KEY || "").trim();
   if (!apiKey || apiKey === "your_gemini_api_key_here") {
     console.log("ℹ️ ยังไม่ได้ตั้งค่า GEMINI_API_KEY -> สร้างบทวิเคราะห์ตัวอย่างจากข่าวจริงล่าสุด");
@@ -598,12 +632,20 @@ async function analyzeWithGeminiOrFallback(newsByCategory, edition, rotatedTheor
   const editionLabel =
     edition === "morning" ? "รอบเช้า (07:30 น.)" : "รอบเย็น (18:30 น.)";
 
+  const marketSummaryText = ((marketSnapshot && marketSnapshot.quotes) || [])
+    .filter((q) => q.price !== null)
+    .map((q) => `${q.name}: ${q.price} (${(q.changePct ?? 0) >= 0 ? "+" : ""}${(q.changePct ?? 0).toFixed(2)}%)`)
+    .join(" | ");
+
   const assignedTheoriesText = rotatedTheories
     .map((t, idx) => `การ์ดใบที่ ${idx + 1}: ต้องใช้ทฤษฎีการเรียนรู้ "${t.title}" (${t.core_idea})`)
     .join("\n");
 
-  const prompt = `คุณคือ "บรรณาธิการข่าวรางวัลพูลิตเซอร์ (Pulitzer Explanatory Journalism) ร่วมกับนักวิเคราะห์เศรษฐกิจ-การลงทุน และนักสังคมวิทยา-นักการศึกษาเชิงวิพากษ์" ที่เชี่ยวชาญการเขียนแบบ Smart Brevity (สั้น กระชับ คมชัด ครบทุกประเด็น 5W1H อ่านจบเข้าใจเรื่องทั้งหมดทันทีโดยไม่ต้องเปิดลิงก์ข่าวต้นฉบับ)
-ขณะนี้คือการส่งข่าว ${editionLabel} กรุณาคัดเลือกข่าวเด่นหมวดละ 1 ข่าว รวม 5 ข่าวที่ไม่ซ้ำกันเลย (เรียงตามลำดับ: finance_economy, education_learning, thai_politics, social_movement, world_news) จากข้อมูล RSS จริงด้านล่างนี้ (โดยเลือกข่าวที่มีเนื้อหาชัดเจนที่สุดในหมวดนั้น)
+  const prompt = `คุณคือ "บรรณาธิการข่าวรางวัลพูลิตเซอร์ (Pulitzer Explanatory Journalism) ร่วมกับนักวิเคราะห์เศรษฐกิจ-เทคโนโลยี และนักสังคมวิทยา-นักการศึกษาเชิงวิพากษ์" ที่เชี่ยวชาญการเขียนแบบ Smart Brevity (สั้น กระชับ คมชัด ครบทุกประเด็น 5W1H อ่านจบเข้าใจเรื่องทั้งหมดทันทีโดยไม่ต้องเปิดลิงก์ข่าวต้นฉบับ)
+ขณะนี้คือการส่งข่าว ${editionLabel} กรุณาคัดเลือกข่าวเด่นหมวดละ 1 ข่าว รวม 6 ข่าวที่ไม่ซ้ำกันเลย (เรียงตามลำดับ: finance_economy, tech_ai, education_learning, thai_politics, social_movement, world_news) จากข้อมูล RSS จริงด้านล่างนี้
+
+ข้อมูลราคาตลาดสดจริง ณ ปัจจุบัน (ใช้เป็นข้อมูลอ้างอิงเพื่อไม่ให้ตัวเลขคลาดเคลื่อนในหมวด finance_economy และ tech_ai):
+${marketSummaryText || "ไม่มีข้อมูลราคาตลาดสด"}
 
 ข้อบังคับการหมุนเวียนทฤษฎีการเรียนรู้ประจำรอบนี้ (เพื่อไม่ให้ซ้ำกับรอบก่อนหน้า):
 ${assignedTheoriesText}
@@ -617,8 +659,8 @@ ${assignedTheoriesText}
    - • [ทำไมเรื่องนี้สำคัญ]: ส่งผลกระทบต่อประชาชน นักลงทุนมือใหม่ ผู้เรียน หรือโครงสร้างสังคมอย่างไร
 
 ในแต่ละการ์ดต้องมีฟิลด์ครบดังนี้:
-- category_key: "finance_economy" | "education_learning" | "thai_politics" | "social_movement" | "world_news"
-- category_label: "การเงิน เศรษฐกิจ & การลงทุน" | "การศึกษาและการเรียนรู้" | "การเมืองไทย" | "การเคลื่อนไหวทางสังคม" | "ข่าวสำคัญของโลก"
+- category_key: "finance_economy" | "tech_ai" | "education_learning" | "thai_politics" | "social_movement" | "world_news"
+- category_label: "การเงิน เศรษฐกิจ & การลงทุน" | "เทคโนโลยี & AI" | "การศึกษาและการเรียนรู้" | "การเมืองไทย" | "การเคลื่อนไหวทางสังคม" | "ข่าวสำคัญของโลก"
 - headline: พาดหัวข่าวแบบมืออาชีพ กระชับ คมชัด ครบใจความ (ไม่เกิน 85 ตัวอักษร)
 - what_happened: สรุปข้อเท็จจริงครบ 5W1H แบบพีระมิดหัวกลับ 3 มิติ (• เกิดอะไรขึ้น • ต้นสายปลายเหตุ • ทำไมเรื่องนี้สำคัญ) ภาษาไทยล้วน อ่านเข้าใจทันทีแม้ไม่ได้ตามข่าวมาก่อน
 - social_theory_name: ชื่อทฤษฎีเศรษฐศาสตร์/จิตวิทยาการลงทุน (สำหรับหมวด finance_economy) หรือทฤษฎีสังคมวิทยา/รัฐศาสตร์ (สำหรับหมวดอื่น)
@@ -717,6 +759,13 @@ const THEMES = {
     badge_text: "#065F46",
     accent: "#059669",
     icon: "💰",
+  },
+  tech_ai: {
+    header_bg: "#0E7490",
+    badge_bg: "#CFFAFE",
+    badge_text: "#155E75",
+    accent: "#0891B2",
+    icon: "🤖",
   },
   education_learning: {
     header_bg: "#4C1D95",
@@ -1402,6 +1451,121 @@ function buildVocabBubble(vocabItems, edition) {
 }
 
 // ============================================================================
+// 3.7 การ์ดพิเศษประจำวันอาทิตย์เย็น: Weekly Sunday Wrap-up (สรุปข่าวเด่น & ศัพท์ 15 คำ)
+// ============================================================================
+function buildWeeklyWrapupBubble(totalVocabCount = 15) {
+  return {
+    type: "bubble",
+    size: "mega",
+    header: {
+      type: "box",
+      layout: "vertical",
+      backgroundColor: "#7C2D12",
+      paddingAll: "18px",
+      spacing: "sm",
+      contents: [
+        {
+          type: "box",
+          layout: "horizontal",
+          justifyContent: "space-between",
+          alignItems: "center",
+          contents: [
+            {
+              type: "box",
+              layout: "vertical",
+              backgroundColor: "#FEF08A",
+              cornerRadius: "20px",
+              paddingStart: "10px",
+              paddingEnd: "10px",
+              paddingTop: "4px",
+              paddingBottom: "4px",
+              contents: [
+                {
+                  type: "text",
+                  text: "🗓️ SUNDAY WRAP-UP",
+                  color: "#7C2D12",
+                  size: "xs",
+                  weight: "bold",
+                },
+              ],
+            },
+            {
+              type: "text",
+              text: "ฉบับทบทวน 7 วัน",
+              color: "#FFEDD5",
+              size: "xxs",
+              align: "end",
+            },
+          ],
+        },
+        {
+          type: "text",
+          text: "สรุปข่าวเด่นประจำสัปดาห์ & ทบทวนศัพท์อังกฤษ 15 คำ",
+          color: "#FFFFFF",
+          size: "md",
+          weight: "bold",
+          wrap: true,
+          margin: "md",
+        },
+      ],
+    },
+    body: {
+      type: "box",
+      layout: "vertical",
+      paddingAll: "16px",
+      spacing: "sm",
+      contents: [
+        {
+          type: "text",
+          text: "ใช้เวลาแค่ 3 นาทีเย็นวันอาทิตย์ เพื่อเชื่อมภาพใหญ่ของสัปดาห์และทบทวนคำศัพท์กันลืมครับ:",
+          size: "xs",
+          color: "#334155",
+          wrap: true,
+        },
+        {
+          type: "text",
+          text: `• 📊 สรุปตลาดหุ้น ทองคำ น้ำมัน & AI\n• 📰 คัดข่าวสำคัญครบ 6 หมวดตลอด 7 วัน\n• 🔊 ทบทวนศัพท์ข่าวอังกฤษ ${Math.min(15, Math.max(3, totalVocabCount))} คำพร้อมเสียงอ่าน\n• ⚡ มินิควิซทบทวนสัปดาห์ 5 ข้อ`,
+          size: "xs",
+          color: "#1E293B",
+          wrap: true,
+          lineSpacing: "6px",
+        },
+      ],
+    },
+    footer: {
+      type: "box",
+      layout: "vertical",
+      paddingAll: "14px",
+      spacing: "sm",
+      backgroundColor: "#FFF7ED",
+      contents: [
+        {
+          type: "button",
+          style: "primary",
+          color: "#C2410C",
+          height: "sm",
+          action: {
+            type: "uri",
+            label: "🗓️ เปิดหน้าสรุปสัปดาห์",
+            uri: `${GITHUB_PAGES_BASE_URL}weekly.html`,
+          },
+        },
+        {
+          type: "button",
+          style: "secondary",
+          height: "sm",
+          action: {
+            type: "uri",
+            label: "🔊 ทบทวนศัพท์ 15 คำพร้อมเสียง",
+            uri: `${GITHUB_PAGES_BASE_URL}weekly.html#weekly_vocab`,
+          },
+        },
+      ],
+    },
+  };
+}
+
+// ============================================================================
 // 4. สร้างเว็บไซต์คลังความรู้ย้อนหลังอัตโนมัติ (GitHub Pages Knowledge Archive)
 // ============================================================================
 function buildKnowledgeHubBubble() {
@@ -1773,10 +1937,11 @@ function updateKnowledgeArchive(digest, edition) {
 </head>
 <body>
   <nav class="top-nav" style="flex-wrap:wrap;">
-    <a class="nav-btn active" href="index.html">📰 คลังข่าวรายวัน</a>
-    <a class="nav-btn" href="markets.html">📈 หุ้น ทองคำ & น้ำมัน</a>
-    <a class="nav-btn" href="vocab.html">🗣️ ศัพท์ข่าว 3 คำ</a>
-    <a class="nav-btn" href="theories.html">🎓 คลังทฤษฎี & 8 มิติ</a>
+    <a class="nav-btn active" href="index.html">📰 ข่าวรายวัน</a>
+    <a class="nav-btn" href="markets.html">📈 ตลาดหุ้น & ทอง</a>
+    <a class="nav-btn" href="vocab.html">🗣️ ศัพท์ 3 คำ</a>
+    <a class="nav-btn" href="weekly.html">🗓️ สรุปสัปดาห์</a>
+    <a class="nav-btn" href="theories.html">🎓 คลังทฤษฎี</a>
   </nav>
   <header>
     <h1>📚 คลังความรู้ข่าวสังคมวิทยา การเงิน & ทฤษฎีการเรียนรู้</h1>
@@ -1808,6 +1973,7 @@ function updateKnowledgeArchive(digest, edition) {
       <div class="filter-pills" id="categoryPills">
         <button class="pill active" data-cat="all">ทั้งหมด</button>
         <button class="pill" data-cat="finance_economy">💰 การเงิน & เศรษฐกิจ</button>
+        <button class="pill" data-cat="tech_ai">🤖 Tech & AI</button>
         <button class="pill" data-cat="education_learning">📚 การศึกษาและการเรียนรู้</button>
         <button class="pill" data-cat="thai_politics">🏛️ การเมืองไทย</button>
         <button class="pill" data-cat="social_movement">✊ การเคลื่อนไหวทางสังคม</button>
@@ -2052,23 +2218,35 @@ async function main() {
   const digest = await analyzeWithGeminiOrFallback(
     newsByCategory,
     edition,
-    rotatedTheories
+    rotatedTheories,
+    marketSnapshot
   );
 
   const cardsWithIds = updateKnowledgeArchive(digest, edition);
   const todayVocab = updateVocabArchive(digest.english_vocab, edition);
+  const thDayOfWeek = nowThDateObj.getUTCDay(); // 0 = Sunday
+  const includeWeekly = args.includes("--weekly") || (thDayOfWeek === 0 && edition === "evening");
+  let totalVocabCount = todayVocab.length;
+  try {
+    totalVocabCount = JSON.parse(fs.readFileSync(VOCAB_JSON_FILE, "utf-8")).length;
+  } catch {}
+
+  const carouselContents = [
+    buildMarketSnapshotBubble(marketSnapshot, edition),
+    buildVocabBubble(todayVocab, edition),
+    ...cardsWithIds.map((c) => buildBubble(c, edition, c.card_id)),
+    ...(includeWeekly ? [buildWeeklyWrapupBubble(totalVocabCount)] : []),
+    buildKnowledgeHubBubble(),
+  ];
 
   const flexPayload = {
     type: "flex",
-    altText: "📈📰 สรุปตลาดหุ้น ทองคำ น้ำมัน ข่าวเด่น 5 หมวด & ศัพท์อังกฤษ 3 คำพร้อมเสียงอ่าน",
+    altText: includeWeekly
+      ? "🗓️ Weekly Sunday Wrap-up: สรุปข่าวเด่น 6 หมวด ตลาดหุ้น & ทบทวนศัพท์ 15 คำ"
+      : "📈🤖 สรุปตลาดหุ้น ทองคำ น้ำมัน ข่าวเด่น 6 หมวด (รวม Tech & AI) & ศัพท์อังกฤษ 3 คำ",
     contents: {
       type: "carousel",
-      contents: [
-        buildMarketSnapshotBubble(marketSnapshot, edition),
-        buildVocabBubble(todayVocab, edition),
-        ...cardsWithIds.map((c) => buildBubble(c, edition, c.card_id)),
-        buildKnowledgeHubBubble(),
-      ],
+      contents: carouselContents,
     },
   };
 
