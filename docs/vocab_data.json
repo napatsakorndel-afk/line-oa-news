@@ -1,0 +1,44 @@
+[
+  {
+    "id": "voc-1798375144153-1",
+    "word": "instability",
+    "phonetic": "/ˌɪn.stəˈbɪl.ə.ti/",
+    "pos": "n.",
+    "thai": "ความไม่มั่นคง",
+    "meaning_th": "สภาวะที่ขาดเสถียรภาพหรือความแน่นอน มักใช้กับสถานการณ์ทางการเมืองหรือเศรษฐกิจ",
+    "example_en": "The U.S. ambassador highlighted the growing political instability in Cuba.",
+    "example_th": "ทูตสหรัฐฯ เน้นย้ำถึงความไม่มั่นคงทางการเมืองที่เพิ่มขึ้นในคิวบา",
+    "news_topic": "world_news",
+    "date_label": "2026-12-27",
+    "edition": "evening",
+    "created_at": "2026-12-27T12:39:04.153Z"
+  },
+  {
+    "id": "voc-1798375144153-2",
+    "word": "amendment",
+    "phonetic": "/əˈmend.mənt/",
+    "pos": "n.",
+    "thai": "การแก้ไขเพิ่มเติม",
+    "meaning_th": "การเปลี่ยนแปลงหรือแก้ไขข้อความในกฎหมายหรือเอกสารทางการเพื่อให้ทันสมัยหรือดีขึ้น",
+    "example_en": "The proposed amendment to the healthcare law has sparked intense public debate.",
+    "example_th": "ข้อเสนอแก้ไขเพิ่มเติมกฎหมายสาธารณสุขได้จุดชนวนให้เกิดการถกเถียงอย่างหนักในสังคม",
+    "news_topic": "thai_politics",
+    "date_label": "2026-12-27",
+    "edition": "evening",
+    "created_at": "2026-12-27T12:39:04.153Z"
+  },
+  {
+    "id": "voc-1798375144153-3",
+    "word": "contamination",
+    "phonetic": "/kənˌtæm.ɪˈneɪ.ʃən/",
+    "pos": "n.",
+    "thai": "การปนเปื้อน",
+    "meaning_th": "ภาวะที่มีสารพิษหรือสิ่งแปลกปลอมเข้าไปปะปนในสิ่งแวดล้อมหรืออาหาร",
+    "example_en": "Authorities found arsenic contamination in the school's water supply.",
+    "example_th": "เจ้าหน้าที่พบการปนเปื้อนของสารหนูในระบบน้ำประปาของโรงเรียน",
+    "news_topic": "education_learning",
+    "date_label": "2026-12-27",
+    "edition": "evening",
+    "created_at": "2026-12-27T12:39:04.153Z"
+  }
+]
