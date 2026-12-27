@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#1E1B4B">
 <link rel="manifest" href="manifest.json">
 <title>ศัพท์ภาษาอังกฤษจากข่าววันละ 3 คำ (พร้อมเสียงอ่าน & Flashcard)</title>
@@ -341,27 +342,87 @@
       return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
     }
 
-    function speakText(text, rate = 0.95) {
-      if (!('speechSynthesis' in window)) {
-        alert('เบราว์เซอร์นี้ไม่รองรับเสียงอ่านอัตโนมัติ กรุณาเปิดผ่าน Chrome / Safari ครับ');
-        return;
+    const SHARED_AUDIO = new Audio();
+    SHARED_AUDIO.setAttribute('playsinline', '');
+    SHARED_AUDIO.preload = 'none';
+    let playQueue = [];
+
+    function showAudioToast(msg, isWarn = false) {
+      let el = document.getElementById('audioToast');
+      if (!el) {
+        el = document.createElement('div');
+        el.id = 'audioToast';
+        el.style.cssText = 'position:fixed;bottom:18px;left:50%;transform:translateX(-50%);padding:9px 18px;border-radius:999px;font-size:13.5px;font-weight:700;z-index:9999;box-shadow:0 8px 24px rgba(0,0,0,0.28);transition:opacity 0.25s;pointer-events:none;';
+        document.body.appendChild(el);
       }
-      window.speechSynthesis.cancel();
-      const utter = new SpeechSynthesisUtterance(text);
+      el.style.background = isWarn ? '#B45309' : '#312E81';
+      el.style.color = '#FFFFFF';
+      el.textContent = msg;
+      el.style.opacity = '1';
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => { el.style.opacity = '0'; }, 2600);
+    }
+
+    function speakWithSynthesis(text, rate, lang) {
+      if (!('speechSynthesis' in window)) return false;
+      try {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = lang;
+        u.rate = rate;
+        window.speechSynthesis.speak(u);
+        return true;
+      } catch {
+        return false;
+      }
+    }
+
+    function speakText(text, rate = 0.95, onDone = null) {
+      const clean = String(text || '').trim();
+      if (!clean) { if (onDone) onDone(); return; }
       const lang = document.getElementById('accentSelect').value || 'en-US';
-      utter.lang = lang;
-      utter.rate = rate;
-      const voices = window.speechSynthesis.getVoices();
-      const match = voices.find(v => v.lang && v.lang.toLowerCase().startsWith(lang.toLowerCase()));
-      if (match) utter.voice = match;
-      window.speechSynthesis.speak(utter);
+      const isSingleWord = clean.split(/\s+/).length <= 2;
+      const gtxUrl = `https://translate.googleapis.com/translate_tts?ie=UTF-8&q=${encodeURIComponent(clean)}&tl=${encodeURIComponent(lang)}&client=gtx`;
+      const youdaoUrl = `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(clean)}&type=${lang === 'en-GB' ? 1 : 2}`;
+
+      const sources = isSingleWord ? [youdaoUrl, gtxUrl] : [gtxUrl];
+      let idx = 0;
+
+      SHARED_AUDIO.pause();
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      SHARED_AUDIO.onended = () => { if (onDone) onDone(); };
+
+      function tryNext() {
+        if (idx >= sources.length) {
+          const ok = speakWithSynthesis(clean, rate, lang);
+          if (!ok) showAudioToast('⚠️ กรุณากดเปิดเว็บผ่าน Chrome/Safari เพื่อฟังเสียง', true);
+          if (onDone) setTimeout(onDone, 900);
+          return;
+        }
+        const src = sources[idx++];
+        SHARED_AUDIO.onerror = tryNext;
+        SHARED_AUDIO.src = src;
+        SHARED_AUDIO.playbackRate = rate;
+        const p = SHARED_AUDIO.play();
+        if (p && typeof p.then === 'function') {
+          p.then(() => {
+            showAudioToast(`🔊 กำลังอ่าน: ${clean.length > 26 ? clean.slice(0, 26) + '...' : clean}`);
+          }).catch(() => tryNext());
+        }
+      }
+      tryNext();
     }
 
     function playAllToday() {
       const top3 = VOCAB.slice(0, 3);
       if (!top3.length) return;
-      const script = top3.map((v, i) => `${v.word}. ${v.example_en || ''}`).join(' ... ');
-      speakText(script, 0.9);
+      playQueue = top3.map(v => v.word);
+      function nextInQueue() {
+        if (!playQueue.length) return;
+        const w = playQueue.shift();
+        speakText(w, 0.92, () => setTimeout(nextInQueue, 350));
+      }
+      nextInQueue();
     }
 
     function touchStreak() {
