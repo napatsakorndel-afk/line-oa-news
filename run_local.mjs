@@ -1779,7 +1779,9 @@ function updateKnowledgeArchive(digest, edition) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>คลังความรู้ข่าวสังคมวิทยา & ทฤษฎีการเรียนรู้ (Knowledge Archive)</title>
+<meta name="theme-color" content="#1E1B4B">
+<link rel="manifest" href="manifest.json">
+<title>คลังความรู้ข่าวสังคมวิทยา การเงิน & ทฤษฎีการเรียนรู้</title>
 <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -1984,7 +1986,8 @@ function updateKnowledgeArchive(digest, edition) {
   </div>
 
   <script>
-    const ARCHIVE_DATA = ${JSON.stringify(updatedArchive)};
+    let ARCHIVE_DATA = [];
+    const FALLBACK_ARCHIVE = ${JSON.stringify(updatedArchive.slice(0, 6))};
     const THEMES = ${JSON.stringify(THEMES)};
     let currentCat = 'all';
     let savedOnly = false;
@@ -2136,7 +2139,10 @@ function updateKnowledgeArchive(digest, edition) {
       });
     });
 
-    renderCards();
+    fetch('archive_data.json').then(r => r.ok ? r.json() : FALLBACK_ARCHIVE).then(data => {
+      ARCHIVE_DATA = (Array.isArray(data) && data.length) ? data : FALLBACK_ARCHIVE;
+      renderCards();
+    }).catch(() => { ARCHIVE_DATA = FALLBACK_ARCHIVE; renderCards(); });
     fetch('market_data.json').then(r => r.ok ? r.json() : null).then(data => {
       if (!data || !Array.isArray(data.quotes)) return;
       const strip = document.getElementById('marketTickerStrip');
