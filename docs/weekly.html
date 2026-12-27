@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#7C2D12">
 <link rel="manifest" href="manifest.json">
 <title>Weekly Sunday Wrap-up: สรุปข่าวเด่นประจำสัปดาห์ & ทบทวนศัพท์ 15 คำ</title>
@@ -145,15 +146,47 @@
     let qScore = 0;
 
     function esc(s='') { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
-    function speak(text, rate=0.92) {
-      if (!('speechSynthesis' in window)) return;
-      window.speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(text);
-      u.lang = 'en-US'; u.rate = rate;
-      window.speechSynthesis.speak(u);
+    const SHARED_AUDIO = new Audio();
+    SHARED_AUDIO.setAttribute('playsinline', '');
+    SHARED_AUDIO.preload = 'none';
+    let wQueue = [];
+
+    function speak(text, rate = 0.92, onDone = null) {
+      const clean = String(text || '').trim();
+      if (!clean) { if (onDone) onDone(); return; }
+      const sources = [
+        `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(clean)}&type=2`,
+        `https://translate.googleapis.com/translate_tts?ie=UTF-8&q=${encodeURIComponent(clean)}&tl=en-US&client=gtx`
+      ];
+      let idx = 0;
+      SHARED_AUDIO.pause();
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      SHARED_AUDIO.onended = () => { if (onDone) onDone(); };
+      function tryNext() {
+        if (idx >= sources.length) {
+          if ('speechSynthesis' in window) {
+            const u = new SpeechSynthesisUtterance(clean);
+            u.lang = 'en-US'; u.rate = rate;
+            window.speechSynthesis.speak(u);
+          }
+          if (onDone) setTimeout(onDone, 900);
+          return;
+        }
+        SHARED_AUDIO.onerror = tryNext;
+        SHARED_AUDIO.src = sources[idx++];
+        SHARED_AUDIO.playbackRate = rate;
+        const p = SHARED_AUDIO.play();
+        if (p && p.catch) p.catch(() => tryNext());
+      }
+      tryNext();
     }
     function playAllWeekly() {
-      speak(VOCAB15.map(v => `${v.word}.`).join(' '), 0.86);
+      wQueue = VOCAB15.map(v => v.word);
+      function step() {
+        if (!wQueue.length) return;
+        speak(wQueue.shift(), 0.9, () => setTimeout(step, 350));
+      }
+      step();
     }
 
     // Load markets
