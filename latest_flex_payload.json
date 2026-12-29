@@ -1,1797 +1,2315 @@
-{
-  "type": "flex",
-  "altText": "📈📰 สรุปตลาดหุ้น ทองคำ น้ำมัน & ข่าวเด่นการเงิน สังคมวิทยา และการเรียนรู้",
-  "contents": {
-    "type": "carousel",
-    "contents": [
-      {
-        "type": "bubble",
-        "size": "mega",
-        "header": {
-          "type": "box",
-          "layout": "vertical",
-          "backgroundColor": "#064E3B",
-          "paddingAll": "18px",
-          "spacing": "sm",
-          "contents": [
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "justifyContent": "space-between",
-              "alignItems": "center",
-              "contents": [
-                {
-                  "type": "box",
-                  "layout": "vertical",
-                  "backgroundColor": "#FDE68A",
-                  "cornerRadius": "20px",
-                  "paddingStart": "10px",
-                  "paddingEnd": "10px",
-                  "paddingTop": "4px",
-                  "paddingBottom": "4px",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "📈 MARKET PULSE",
-                      "color": "#78350F",
-                      "size": "xs",
-                      "weight": "bold"
-                    }
-                  ]
-                },
-                {
-                  "type": "text",
-                  "text": "🌇 อัปเดตเย็น",
-                  "color": "#A7F3D0",
-                  "size": "xxs",
-                  "align": "end"
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": "สรุปราคาหุ้น ทองคำ น้ำมัน & ค่าเงิน",
-              "color": "#FFFFFF",
-              "size": "md",
-              "weight": "bold",
-              "wrap": true,
-              "margin": "md"
-            },
-            {
-              "type": "text",
-              "text": "อัปเดต: 2026-12-27 19:08 น.",
-              "color": "#A7F3D0",
-              "size": "xxs"
-            }
-          ]
-        },
-        "body": {
-          "type": "box",
-          "layout": "vertical",
-          "backgroundColor": "#0F172A",
-          "paddingAll": "16px",
-          "spacing": "xs",
-          "contents": [
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "alignItems": "center",
-              "paddingTop": "6px",
-              "paddingBottom": "6px",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "หุ้นไทย (SET)",
-                  "size": "xs",
-                  "color": "#E2E8F0",
-                  "weight": "bold",
-                  "flex": 5
-                },
-                {
-                  "type": "text",
-                  "text": "1,467.69",
-                  "size": "xs",
-                  "color": "#FFFFFF",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                },
-                {
-                  "type": "text",
-                  "text": "▲ 0.23%",
-                  "size": "xxs",
-                  "color": "#34D399",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "alignItems": "center",
-              "paddingTop": "6px",
-              "paddingBottom": "6px",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "หุ้นสหรัฐ (S&P 500)",
-                  "size": "xs",
-                  "color": "#E2E8F0",
-                  "weight": "bold",
-                  "flex": 5
-                },
-                {
-                  "type": "text",
-                  "text": "7,430.93",
-                  "size": "xs",
-                  "color": "#FFFFFF",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                },
-                {
-                  "type": "text",
-                  "text": "▲ 0.71%",
-                  "size": "xxs",
-                  "color": "#34D399",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "alignItems": "center",
-              "paddingTop": "6px",
-              "paddingBottom": "6px",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "หุ้นเทค (NASDAQ)",
-                  "size": "xs",
-                  "color": "#E2E8F0",
-                  "weight": "bold",
-                  "flex": 5
-                },
-                {
-                  "type": "text",
-                  "text": "25,187.15",
-                  "size": "xs",
-                  "color": "#FFFFFF",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                },
-                {
-                  "type": "text",
-                  "text": "▲ 0.63%",
-                  "size": "xxs",
-                  "color": "#34D399",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "alignItems": "center",
-              "paddingTop": "6px",
-              "paddingBottom": "6px",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "ทองคำโลก (Gold)",
-                  "size": "xs",
-                  "color": "#E2E8F0",
-                  "weight": "bold",
-                  "flex": 5
-                },
-                {
-                  "type": "text",
-                  "text": "3,651.50",
-                  "size": "xs",
-                  "color": "#FFFFFF",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                },
-                {
-                  "type": "text",
-                  "text": "▲ 0.91%",
-                  "size": "xxs",
-                  "color": "#34D399",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "alignItems": "center",
-              "paddingTop": "6px",
-              "paddingBottom": "6px",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "น้ำมันดิบ Brent",
-                  "size": "xs",
-                  "color": "#E2E8F0",
-                  "weight": "bold",
-                  "flex": 5
-                },
-                {
-                  "type": "text",
-                  "text": "87.94",
-                  "size": "xs",
-                  "color": "#FFFFFF",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                },
-                {
-                  "type": "text",
-                  "text": "▼ 2.99%",
-                  "size": "xxs",
-                  "color": "#FB7185",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "alignItems": "center",
-              "paddingTop": "6px",
-              "paddingBottom": "6px",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "ดอลลาร์/บาท",
-                  "size": "xs",
-                  "color": "#E2E8F0",
-                  "weight": "bold",
-                  "flex": 5
-                },
-                {
-                  "type": "text",
-                  "text": "34.02",
-                  "size": "xs",
-                  "color": "#FFFFFF",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                },
-                {
-                  "type": "text",
-                  "text": "▼ 0.06%",
-                  "size": "xxs",
-                  "color": "#FB7185",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "alignItems": "center",
-              "paddingTop": "6px",
-              "paddingBottom": "6px",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "บิตคอยน์ (BTC)",
-                  "size": "xs",
-                  "color": "#E2E8F0",
-                  "weight": "bold",
-                  "flex": 5
-                },
-                {
-                  "type": "text",
-                  "text": "49,937",
-                  "size": "xs",
-                  "color": "#FFFFFF",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                },
-                {
-                  "type": "text",
-                  "text": "▲ 1.30%",
-                  "size": "xxs",
-                  "color": "#34D399",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "alignItems": "center",
-              "paddingTop": "6px",
-              "paddingBottom": "6px",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "NVIDIA (US)",
-                  "size": "xs",
-                  "color": "#E2E8F0",
-                  "weight": "bold",
-                  "flex": 5
-                },
-                {
-                  "type": "text",
-                  "text": "141.83",
-                  "size": "xs",
-                  "color": "#FFFFFF",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                },
-                {
-                  "type": "text",
-                  "text": "▲ 0.72%",
-                  "size": "xxs",
-                  "color": "#34D399",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "alignItems": "center",
-              "paddingTop": "6px",
-              "paddingBottom": "6px",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "ปตท. (SET)",
-                  "size": "xs",
-                  "color": "#E2E8F0",
-                  "weight": "bold",
-                  "flex": 5
-                },
-                {
-                  "type": "text",
-                  "text": "38.10",
-                  "size": "xs",
-                  "color": "#FFFFFF",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                },
-                {
-                  "type": "text",
-                  "text": "▲ 0.26%",
-                  "size": "xxs",
-                  "color": "#34D399",
-                  "weight": "bold",
-                  "align": "end",
-                  "flex": 3
-                }
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "type": "box",
-          "layout": "vertical",
-          "backgroundColor": "#1E293B",
-          "paddingAll": "14px",
-          "spacing": "sm",
-          "contents": [
-            {
-              "type": "button",
-              "style": "primary",
-              "color": "#059669",
-              "height": "sm",
-              "action": {
-                "type": "uri",
-                "label": "📈 เปิดกระดานหุ้น & กราฟสด",
-                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/markets.html"
+[
+  {
+    "type": "flex",
+    "altText": "📈 Market Pulse + ศัพท์อังกฤษจากข่าว 3 คำพร้อมเสียงอ่าน",
+    "contents": {
+      "type": "carousel",
+      "contents": [
+        {
+          "type": "bubble",
+          "size": "mega",
+          "header": {
+            "type": "box",
+            "layout": "vertical",
+            "backgroundColor": "#064E3B",
+            "paddingAll": "18px",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "justifyContent": "space-between",
+                "alignItems": "center",
+                "contents": [
+                  {
+                    "type": "box",
+                    "layout": "vertical",
+                    "backgroundColor": "#FDE68A",
+                    "cornerRadius": "20px",
+                    "paddingStart": "10px",
+                    "paddingEnd": "10px",
+                    "paddingTop": "4px",
+                    "paddingBottom": "4px",
+                    "contents": [
+                      {
+                        "type": "text",
+                        "text": "📈 MARKET PULSE",
+                        "color": "#78350F",
+                        "size": "xs",
+                        "weight": "bold"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "🌅 อัปเดตเช้า",
+                    "color": "#A7F3D0",
+                    "size": "xxs",
+                    "align": "end"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "สรุปราคาหุ้น ทองคำ น้ำมัน & ค่าเงิน",
+                "color": "#FFFFFF",
+                "size": "md",
+                "weight": "bold",
+                "wrap": true,
+                "margin": "md"
+              },
+              {
+                "type": "text",
+                "text": "อัปเดต: 2026-12-29 09:04 น.",
+                "color": "#A7F3D0",
+                "size": "xxs"
               }
-            },
-            {
-              "type": "button",
-              "style": "secondary",
-              "height": "sm",
-              "action": {
-                "type": "uri",
-                "label": "🧮 เครื่องคิดเลขบริหารความเสี่ยง",
-                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/markets.html#calculator"
+            ]
+          },
+          "body": {
+            "type": "box",
+            "layout": "vertical",
+            "backgroundColor": "#0F172A",
+            "paddingAll": "16px",
+            "spacing": "xs",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "alignItems": "center",
+                "paddingTop": "6px",
+                "paddingBottom": "6px",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "หุ้นไทย (SET)",
+                    "size": "xs",
+                    "color": "#E2E8F0",
+                    "weight": "bold",
+                    "flex": 5
+                  },
+                  {
+                    "type": "text",
+                    "text": "1,468.94",
+                    "size": "xs",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  },
+                  {
+                    "type": "text",
+                    "text": "▲ 0.09%",
+                    "size": "xxs",
+                    "color": "#34D399",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "alignItems": "center",
+                "paddingTop": "6px",
+                "paddingBottom": "6px",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "หุ้นสหรัฐ (S&P 500)",
+                    "size": "xs",
+                    "color": "#E2E8F0",
+                    "weight": "bold",
+                    "flex": 5
+                  },
+                  {
+                    "type": "text",
+                    "text": "7,418.97",
+                    "size": "xs",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  },
+                  {
+                    "type": "text",
+                    "text": "▼ 0.16%",
+                    "size": "xxs",
+                    "color": "#FB7185",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "alignItems": "center",
+                "paddingTop": "6px",
+                "paddingBottom": "6px",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "หุ้นเทค (NASDAQ)",
+                    "size": "xs",
+                    "color": "#E2E8F0",
+                    "weight": "bold",
+                    "flex": 5
+                  },
+                  {
+                    "type": "text",
+                    "text": "25,090.63",
+                    "size": "xs",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  },
+                  {
+                    "type": "text",
+                    "text": "▼ 0.38%",
+                    "size": "xxs",
+                    "color": "#FB7185",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "alignItems": "center",
+                "paddingTop": "6px",
+                "paddingBottom": "6px",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "ทองคำโลก (Gold)",
+                    "size": "xs",
+                    "color": "#E2E8F0",
+                    "weight": "bold",
+                    "flex": 5
+                  },
+                  {
+                    "type": "text",
+                    "text": "3,614.80",
+                    "size": "xs",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  },
+                  {
+                    "type": "text",
+                    "text": "▲ 0.32%",
+                    "size": "xxs",
+                    "color": "#34D399",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "alignItems": "center",
+                "paddingTop": "6px",
+                "paddingBottom": "6px",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "น้ำมันดิบ Brent",
+                    "size": "xs",
+                    "color": "#E2E8F0",
+                    "weight": "bold",
+                    "flex": 5
+                  },
+                  {
+                    "type": "text",
+                    "text": "88.70",
+                    "size": "xs",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  },
+                  {
+                    "type": "text",
+                    "text": "▼ 1.61%",
+                    "size": "xxs",
+                    "color": "#FB7185",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "alignItems": "center",
+                "paddingTop": "6px",
+                "paddingBottom": "6px",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "ดอลลาร์/บาท",
+                    "size": "xs",
+                    "color": "#E2E8F0",
+                    "weight": "bold",
+                    "flex": 5
+                  },
+                  {
+                    "type": "text",
+                    "text": "34.02",
+                    "size": "xs",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  },
+                  {
+                    "type": "text",
+                    "text": "▲ 0.36%",
+                    "size": "xxs",
+                    "color": "#34D399",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "alignItems": "center",
+                "paddingTop": "6px",
+                "paddingBottom": "6px",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "บิตคอยน์ (BTC)",
+                    "size": "xs",
+                    "color": "#E2E8F0",
+                    "weight": "bold",
+                    "flex": 5
+                  },
+                  {
+                    "type": "text",
+                    "text": "48,819",
+                    "size": "xs",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  },
+                  {
+                    "type": "text",
+                    "text": "▼ 0.85%",
+                    "size": "xxs",
+                    "color": "#FB7185",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "alignItems": "center",
+                "paddingTop": "6px",
+                "paddingBottom": "6px",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "NVIDIA (US)",
+                    "size": "xs",
+                    "color": "#E2E8F0",
+                    "weight": "bold",
+                    "flex": 5
+                  },
+                  {
+                    "type": "text",
+                    "text": "141.85",
+                    "size": "xs",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  },
+                  {
+                    "type": "text",
+                    "text": "▲ 0.74%",
+                    "size": "xxs",
+                    "color": "#34D399",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "alignItems": "center",
+                "paddingTop": "6px",
+                "paddingBottom": "6px",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "ปตท. (SET)",
+                    "size": "xs",
+                    "color": "#E2E8F0",
+                    "weight": "bold",
+                    "flex": 5
+                  },
+                  {
+                    "type": "text",
+                    "text": "38.20",
+                    "size": "xs",
+                    "color": "#FFFFFF",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  },
+                  {
+                    "type": "text",
+                    "text": "▲ 0.26%",
+                    "size": "xxs",
+                    "color": "#34D399",
+                    "weight": "bold",
+                    "align": "end",
+                    "flex": 3
+                  }
+                ]
               }
-            }
-          ]
+            ]
+          },
+          "footer": {
+            "type": "box",
+            "layout": "vertical",
+            "backgroundColor": "#1E293B",
+            "paddingAll": "14px",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "button",
+                "style": "primary",
+                "color": "#059669",
+                "height": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "📈 เปิดกระดานหุ้น & กราฟสด",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/markets.html"
+                }
+              },
+              {
+                "type": "button",
+                "style": "secondary",
+                "height": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🧮 เครื่องคิดเลขบริหารความเสี่ยง",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/markets.html#calculator"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "bubble",
+          "size": "mega",
+          "header": {
+            "type": "box",
+            "layout": "vertical",
+            "backgroundColor": "#312E81",
+            "paddingAll": "18px",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "justifyContent": "space-between",
+                "alignItems": "center",
+                "contents": [
+                  {
+                    "type": "box",
+                    "layout": "vertical",
+                    "backgroundColor": "#C7D2FE",
+                    "cornerRadius": "20px",
+                    "paddingStart": "10px",
+                    "paddingEnd": "10px",
+                    "paddingTop": "4px",
+                    "paddingBottom": "4px",
+                    "contents": [
+                      {
+                        "type": "text",
+                        "text": "🗣️ ENGLISH FROM NEWS",
+                        "color": "#312E81",
+                        "size": "xs",
+                        "weight": "bold"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "🌅 เช้านี้ • 3 คำ",
+                    "color": "#E0E7FF",
+                    "size": "xxs",
+                    "align": "end"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "ศัพท์อังกฤษจากข่าววันนี้ (พร้อมเสียงอ่าน)",
+                "color": "#FFFFFF",
+                "size": "md",
+                "weight": "bold",
+                "wrap": true,
+                "margin": "md"
+              }
+            ]
+          },
+          "body": {
+            "type": "box",
+            "layout": "vertical",
+            "paddingAll": "16px",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#F8FAFC",
+                "borderColor": "#E2E8F0",
+                "borderWidth": "1px",
+                "cornerRadius": "10px",
+                "paddingAll": "10px",
+                "spacing": "xs",
+                "margin": "none",
+                "contents": [
+                  {
+                    "type": "box",
+                    "layout": "horizontal",
+                    "justifyContent": "space-between",
+                    "alignItems": "center",
+                    "contents": [
+                      {
+                        "type": "text",
+                        "text": "1. precision strike (n.)",
+                        "size": "sm",
+                        "weight": "bold",
+                        "color": "#312E81",
+                        "flex": 3,
+                        "wrap": true
+                      },
+                      {
+                        "type": "text",
+                        "text": "/prɪˈsɪʒ.ən straɪk/",
+                        "size": "xxs",
+                        "color": "#64748B",
+                        "align": "end",
+                        "flex": 2
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "แปล: การโจมตีอย่างแม่นยำ",
+                    "size": "xs",
+                    "weight": "bold",
+                    "color": "#0F766E",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "การใช้อาวุธนำวิถีโจมตีเป้าหมายเฉพาะเจาะจงเพื่อลดความเสียหายข้างเคียง",
+                    "size": "xxs",
+                    "color": "#334155",
+                    "wrap": true
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#F8FAFC",
+                "borderColor": "#E2E8F0",
+                "borderWidth": "1px",
+                "cornerRadius": "10px",
+                "paddingAll": "10px",
+                "spacing": "xs",
+                "margin": "sm",
+                "contents": [
+                  {
+                    "type": "box",
+                    "layout": "horizontal",
+                    "justifyContent": "space-between",
+                    "alignItems": "center",
+                    "contents": [
+                      {
+                        "type": "text",
+                        "text": "2. scaffolding (n.)",
+                        "size": "sm",
+                        "weight": "bold",
+                        "color": "#312E81",
+                        "flex": 3,
+                        "wrap": true
+                      },
+                      {
+                        "type": "text",
+                        "text": "/ˈskæf.əl.dɪŋ/",
+                        "size": "xxs",
+                        "color": "#64748B",
+                        "align": "end",
+                        "flex": 2
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "แปล: นั่งร้านทางปัญญา",
+                    "size": "xs",
+                    "weight": "bold",
+                    "color": "#0F766E",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "การให้ความช่วยเหลือชั่วคราวเพื่อให้ผู้เรียนก้าวข้ามขีดความสามารถเดิม",
+                    "size": "xxs",
+                    "color": "#334155",
+                    "wrap": true
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#F8FAFC",
+                "borderColor": "#E2E8F0",
+                "borderWidth": "1px",
+                "cornerRadius": "10px",
+                "paddingAll": "10px",
+                "spacing": "xs",
+                "margin": "sm",
+                "contents": [
+                  {
+                    "type": "box",
+                    "layout": "horizontal",
+                    "justifyContent": "space-between",
+                    "alignItems": "center",
+                    "contents": [
+                      {
+                        "type": "text",
+                        "text": "3. volatility (n.)",
+                        "size": "sm",
+                        "weight": "bold",
+                        "color": "#312E81",
+                        "flex": 3,
+                        "wrap": true
+                      },
+                      {
+                        "type": "text",
+                        "text": "/ˌvɒl.əˈtɪl.ə.ti/",
+                        "size": "xxs",
+                        "color": "#64748B",
+                        "align": "end",
+                        "flex": 2
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "แปล: ความผันผวน",
+                    "size": "xs",
+                    "weight": "bold",
+                    "color": "#0F766E",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "ภาวะที่ราคาสินทรัพย์หรือสถานการณ์เปลี่ยนแปลงอย่างรวดเร็วและรุนแรง",
+                    "size": "xxs",
+                    "color": "#334155",
+                    "wrap": true
+                  }
+                ]
+              }
+            ]
+          },
+          "footer": {
+            "type": "box",
+            "layout": "vertical",
+            "paddingAll": "14px",
+            "spacing": "sm",
+            "backgroundColor": "#EEF2FF",
+            "contents": [
+              {
+                "type": "button",
+                "style": "primary",
+                "color": "#4338CA",
+                "height": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🔊 ฟังเสียงอ่าน & ฝึกจำ 3 คำ",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/vocab.html"
+                }
+              },
+              {
+                "type": "button",
+                "style": "secondary",
+                "height": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🃏 เล่น Flashcard ทบทวนศัพท์",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/vocab.html#flashcards"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "bubble",
+          "size": "mega",
+          "header": {
+            "type": "box",
+            "layout": "vertical",
+            "backgroundColor": "#311068",
+            "paddingAll": "18px",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "justifyContent": "space-between",
+                "alignItems": "center",
+                "contents": [
+                  {
+                    "type": "box",
+                    "layout": "vertical",
+                    "backgroundColor": "#FEF3C7",
+                    "cornerRadius": "20px",
+                    "paddingStart": "10px",
+                    "paddingEnd": "10px",
+                    "paddingTop": "4px",
+                    "paddingBottom": "4px",
+                    "contents": [
+                      {
+                        "type": "text",
+                        "text": "🎓 KNOWLEDGE HUB",
+                        "color": "#B45309",
+                        "size": "xs",
+                        "weight": "bold"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "📊 อินโฟกราฟิกเจาะลึก",
+                    "color": "#E2E8F0",
+                    "size": "xxs",
+                    "align": "end"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "คลังสรุปทฤษฎีการเรียนรู้ & แว่นสังคมวิทยาเชิงวิพากษ์",
+                "color": "#FFFFFF",
+                "size": "md",
+                "weight": "bold",
+                "wrap": true,
+                "margin": "md"
+              }
+            ]
+          },
+          "body": {
+            "type": "box",
+            "layout": "vertical",
+            "paddingAll": "18px",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "text",
+                "text": "เลือกกดหัวข้อทฤษฎีด้านล่างเพื่อเปิดอ่านสรุปแบบเจาะลึกพร้อมภาพอินโฟกราฟิกเปรียบเทียบได้เลยครับ:",
+                "size": "xs",
+                "color": "#334155",
+                "wrap": true,
+                "margin": "none"
+              },
+              {
+                "type": "button",
+                "style": "primary",
+                "color": "#059669",
+                "height": "sm",
+                "margin": "md",
+                "action": {
+                  "type": "uri",
+                  "label": "📈 หุ้น ทองคำ น้ำมัน & กราฟ",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/markets.html"
+                }
+              },
+              {
+                "type": "button",
+                "style": "primary",
+                "color": "#4338CA",
+                "height": "sm",
+                "margin": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🔊 ศัพท์ข่าวอังกฤษ (3 คำ/วัน)",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/vocab.html"
+                }
+              },
+              {
+                "type": "button",
+                "style": "primary",
+                "color": "#4C1D95",
+                "height": "sm",
+                "margin": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🎓 เปิดคลังอินโฟกราฟิก",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html"
+                }
+              },
+              {
+                "type": "button",
+                "style": "primary",
+                "color": "#1E3A8A",
+                "height": "sm",
+                "margin": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "📰 ค้นหาข่าวย้อนหลัง",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/index.html"
+                }
+              },
+              {
+                "type": "separator",
+                "margin": "md",
+                "color": "#E2E8F0"
+              },
+              {
+                "type": "button",
+                "style": "secondary",
+                "height": "sm",
+                "margin": "md",
+                "action": {
+                  "type": "uri",
+                  "label": "🎯 Direct Instruction",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html#direct_instruction"
+                }
+              },
+              {
+                "type": "button",
+                "style": "secondary",
+                "height": "sm",
+                "margin": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🪜 ความสนใจ 4 ระยะ",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html#interest_4_phases"
+                }
+              },
+              {
+                "type": "button",
+                "style": "secondary",
+                "height": "sm",
+                "margin": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🧠 Piaget & Vygotsky",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html#constructivism"
+                }
+              },
+              {
+                "type": "button",
+                "style": "secondary",
+                "height": "sm",
+                "margin": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🎨 ตาราง 8 มิติเรียนรู้",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html#concrete_to_abstract"
+                }
+              }
+            ]
+          }
         }
-      },
-      {
-        "type": "bubble",
-        "size": "mega",
-        "header": {
-          "type": "box",
-          "layout": "vertical",
-          "backgroundColor": "#064E3B",
-          "paddingAll": "18px",
-          "spacing": "sm",
-          "contents": [
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "justifyContent": "space-between",
-              "alignItems": "center",
-              "contents": [
-                {
-                  "type": "box",
-                  "layout": "vertical",
-                  "backgroundColor": "#D1FAE5",
-                  "cornerRadius": "20px",
-                  "paddingStart": "10px",
-                  "paddingEnd": "10px",
-                  "paddingTop": "4px",
-                  "paddingBottom": "4px",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "💰 การเงิน เศรษฐกิจ & การลงทุน",
-                      "color": "#065F46",
-                      "size": "xs",
-                      "weight": "bold"
-                    }
-                  ]
-                },
-                {
-                  "type": "text",
-                  "text": "🌇 สรุปข่าวรอบเย็น",
-                  "color": "#E2E8F0",
-                  "size": "xxs",
-                  "align": "end"
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": "ตระกูลชิดชอบขยายอาณาจักรพลังงาน โอนหุ้นโรงไฟฟ้าเชื่อมโยงยักษ์รับเหมา",
-              "color": "#FFFFFF",
-              "size": "md",
-              "weight": "bold",
-              "wrap": true,
-              "margin": "md"
-            }
-          ]
-        },
-        "body": {
-          "type": "box",
-          "layout": "vertical",
-          "paddingAll": "18px",
-          "spacing": "md",
-          "contents": [
-            {
-              "type": "box",
-              "layout": "vertical",
-              "spacing": "xs",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "📌 สรุปครบ 3 มิติ (เกิดอะไรขึ้น • ที่มา • ผลกระทบ)",
-                  "weight": "bold",
-                  "size": "sm",
-                  "color": "#1E293B"
-                },
-                {
-                  "type": "text",
-                  "text": "• [เกิดอะไรขึ้น]: ไชยชนก ชิดชอบ โอนหุ้นธุรกิจผลิตไฟฟ้าให้พี่สาว พบการร่วมทุนกับบริษัทรับเหมาก่อสร้างยักษ์ใหญ่ระดับหมื่นล้านบาท ขยายพอร์ตธุรกิจจากเดิมที่มีเพียงรับเหมา กีฬา และอสังหาริมทรัพย์ • [ต้นสายปลายเหตุ]: เป็นการปรับโครงสร้างการถือหุ้นภายในครอบครัวเพื่อรุกเข้าสู่ธุรกิจโครงสร้างพื้นฐานด้านพลังงาน ซึ่งเป็นอุตสาหกรรมที่มีรายได้สม่ำเสมอ (Recurring Income) • [ทำไมเรื่องนี้สำคัญ]: สะท้อนการปรับตัวของกลุ่มทุนการเมืองที่หันมาจับธุรกิจสัมปทานพลังงานเพื่อสร้างความมั่งคั่งที่ยั่งยืน นักลงทุนควรจับตาความเชื่อมโยงระหว่างนโยบายรัฐกับธุรกิจในเครือข่ายอำนาจ",
-                  "size": "xs",
-                  "color": "#334155",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "separator",
-              "color": "#E2E8F0"
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "spacing": "xs",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "🔍 มองผ่านแว่นทฤษฎีสังคม",
-                  "weight": "bold",
-                  "size": "sm",
-                  "color": "#059669"
-                },
-                {
-                  "type": "text",
-                  "text": "ทฤษฎี: Political Capitalism & Diversification",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#0F172A",
-                  "wrap": true
-                },
-                {
-                  "type": "text",
-                  "text": "การขยายตัวจากธุรกิจรับเหมาสู่พลังงานสะท้อนกลยุทธ์การกระจายความเสี่ยงเชิงโครงสร้าง โดยใช้ความได้เปรียบจากเครือข่ายความสัมพันธ์ (Social Capital) เข้าสู่ธุรกิจที่มีกำแพงภาษีหรือสัมปทานสูง ช่วยสร้างฐานกำไรที่มั่นคงในระยะยาว",
-                  "size": "xs",
-                  "color": "#334155",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "separator",
-              "color": "#E2E8F0"
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "spacing": "xs",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "💡 เชื่อมโยงทฤษฎีการเรียนรู้",
-                  "weight": "bold",
-                  "size": "sm",
-                  "color": "#047857"
-                },
-                {
-                  "type": "text",
-                  "text": "แนวคิด: การสร้างความรู้จากรูปธรรมสู่นามธรรม (Building from Concrete to Abstract Knowledge)",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#0F172A",
-                  "wrap": true
-                },
-                {
-                  "type": "text",
-                  "text": "เริ่มต้นจากตัวอย่าง 'รูปธรรม' คือการโอนหุ้นของบุคคลในตระกูลดัง นำไปสู่ความเข้าใจ 'นามธรรม' คือกลไกการสะสมทุนของกลุ่มทุนการเมืองและการปรับโครงสร้างธุรกิจเพื่อรองรับการเปลี่ยนแปลงของระบบเศรษฐกิจระดับมหภาค",
-                  "size": "xs",
-                  "color": "#334155",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "backgroundColor": "#F0FDF4",
-              "cornerRadius": "10px",
-              "paddingAll": "11px",
-              "spacing": "xs",
-              "margin": "sm",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "🎓 สรุปทฤษฎีเข้าใจไว (Direct Instruction)",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#166534"
-                },
-                {
-                  "type": "text",
-                  "text": "1) เริ่มจากข้อมูลใกล้ตัว | 2) เห็นการโอนหุ้นรายตัวในข่าว | 3) เข้าใจภาพรวมการผูกขาดหรือการขยายตัวของกลุ่มทุนข้ามอุตสาหกรรม",
-                  "size": "xxs",
-                  "color": "#14532D",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "backgroundColor": "#FFFBEB",
-              "cornerRadius": "10px",
-              "paddingAll": "12px",
-              "spacing": "xs",
-              "margin": "sm",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "💬 คำถามชวนคิดวันนี้",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#B45309"
-                },
-                {
-                  "type": "text",
-                  "text": "การขยายพอร์ตธุรกิจของกลุ่มทุนการเมืองส่งผลต่อการแข่งขันที่เสรีและเป็นธรรมในตลาดพลังงานอย่างไร?",
-                  "size": "xs",
-                  "color": "#78350F",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "type": "box",
-          "layout": "vertical",
-          "paddingAll": "14px",
-          "spacing": "sm",
-          "backgroundColor": "#F8FAFC",
-          "contents": [
-            {
-              "type": "text",
-              "text": "📰 แหล่งอ้างอิง: Facebook (ข่าวการเงิน หุ้น & เศรษฐกิจไทย)",
-              "size": "xxs",
-              "color": "#64748B",
-              "wrap": true
-            },
-            {
-              "type": "button",
-              "style": "primary",
-              "color": "#059669",
-              "height": "sm",
-              "action": {
-                "type": "uri",
-                "label": "🔗 อ่านข่าวต้นฉบับ",
-                "uri": "https://news.google.com/rss/articles/CBMilAhBVV95cUxOS3dJU2lSS0t0WEhjbjkxZ1VDYXFxMkpoeFNKMXI4RFpaZjQ5VHZ3dWUtWndzakFoLWZEZFBDM0hUWnUyLUlzdXNvUGlkZ3JhYnI4eE5aNlB3OXByTzZlbEhzTDN6eXpBa09GME1EbjNCS3dHU1BFU3VxSVRFVWFrMGptd0gyd2VSWU1rUUJIVHBranJvcG9PcklnUTEtWGRCajItYlgzTF9weEhyX3gtUnl1WERHZ3JHQnN2N2xXSmp6cnNTVy1zbExhQm5hU3QzMG9HUUVxbGl4d01wY1VKZlQ2OGhaVE5EYURtZE5ZQTVLeGFBWUdVa1hoWjJqdnFqUk9zUi1zdEFyblU4blNMM3VGVHZrZUZORFFrcnh1dnZ4SHVFVDhfeWt1Q2RkWTJsWk9rZHJ2bmU2LTdIQUhWMmczNFNqcE0xZng1d3ZRUHpQclZudzV"
+      ]
+    }
+  },
+  {
+    "type": "flex",
+    "altText": "🤖📰 ข่าวเด่น 6 หมวด: การเงิน, Tech & AI, การศึกษา, การเมืองไทย, สังคม และโลก",
+    "contents": {
+      "type": "carousel",
+      "contents": [
+        {
+          "type": "bubble",
+          "size": "mega",
+          "header": {
+            "type": "box",
+            "layout": "vertical",
+            "backgroundColor": "#064E3B",
+            "paddingAll": "18px",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "justifyContent": "space-between",
+                "alignItems": "center",
+                "contents": [
+                  {
+                    "type": "box",
+                    "layout": "vertical",
+                    "backgroundColor": "#D1FAE5",
+                    "cornerRadius": "20px",
+                    "paddingStart": "10px",
+                    "paddingEnd": "10px",
+                    "paddingTop": "4px",
+                    "paddingBottom": "4px",
+                    "contents": [
+                      {
+                        "type": "text",
+                        "text": "💰 การเงิน เศรษฐกิจ & การลงทุน",
+                        "color": "#065F46",
+                        "size": "xs",
+                        "weight": "bold"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "🌅 สรุปข่าวรอบเช้า",
+                    "color": "#E2E8F0",
+                    "size": "xxs",
+                    "align": "end"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "ตลท. ดันกองทุน THISA ฟื้นความเชื่อมั่นดึงเม็ดเงินลงทุนระยะยาวไหลกลับเข้าตลาดหุ้นไทย",
+                "color": "#FFFFFF",
+                "size": "md",
+                "weight": "bold",
+                "wrap": true,
+                "margin": "md"
               }
-            },
-            {
-              "type": "button",
-              "style": "secondary",
-              "height": "sm",
-              "action": {
-                "type": "uri",
-                "label": "🎓 อินโฟกราฟิกทฤษฎี",
-                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html"
+            ]
+          },
+          "body": {
+            "type": "box",
+            "layout": "vertical",
+            "paddingAll": "18px",
+            "spacing": "md",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "📌 สรุปครบ 3 มิติ (เกิดอะไรขึ้น • ที่มา • ผลกระทบ)",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#1E293B"
+                  },
+                  {
+                    "type": "text",
+                    "text": "• [เกิดอะไรขึ้น]: ตลาดหลักทรัพย์ฯ เร่งผลักดันกองทุน THISA (Thai Investment Savings Account) เพื่อสร้างฐานนักลงทุนสถาบันในประเทศให้แข็งแกร่งขึ้น • [ต้นสายปลายเหตุ]: ตลาดหุ้นไทยเผชิญภาวะเงินทุนไหลออกและขาดแรงหนุนจากนักลงทุนรายย่อยที่ลดความเชื่อมั่นลง • [ทำไมเรื่องนี้สำคัญ]: เป็นกลไกสำคัญในการพยุงดัชนี SET ที่ 1468.94 จุด และสร้างวินัยการออมผ่านสิทธิประโยชน์ทางภาษีที่จูงใจกว่าเดิม",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "separator",
+                "color": "#E2E8F0"
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "🔍 มองผ่านแว่นทฤษฎีสังคม",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#059669"
+                  },
+                  {
+                    "type": "text",
+                    "text": "ทฤษฎี: Efficient Market Hypothesis (EMH)",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#0F172A",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "การผลักดัน THISA คือการพยายามปรับปรุงประสิทธิภาพของตลาดโดยเพิ่ม 'สภาพคล่องเชิงโครงสร้าง' (Structural Liquidity) เพื่อลดความผันผวนจากปัจจัยภายนอกและสร้างความสมดุลของข้อมูลผ่านนักลงทุนสถาบัน",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "separator",
+                "color": "#E2E8F0"
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "💡 เชื่อมโยงทฤษฎีการเรียนรู้",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#047857"
+                  },
+                  {
+                    "type": "text",
+                    "text": "แนวคิด: Four-Phase Model of Interest Development",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#0F172A",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "THISA ทำหน้าที่เป็น 'Triggered situational interest' ด้วยสิทธิภาษี เพื่อจูงใจให้นักลงทุนเริ่มสนใจ และพัฒนาไปสู่ 'Well-developed individual interest' ผ่านการถือครองระยะยาวที่สร้างผลตอบแทนสม่ำเสมอ",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#F0FDF4",
+                "cornerRadius": "10px",
+                "paddingAll": "11px",
+                "spacing": "xs",
+                "margin": "sm",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "🎓 สรุปทฤษฎีเข้าใจไว (Direct Instruction)",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#166534"
+                  },
+                  {
+                    "type": "text",
+                    "text": "1) การสร้างความสนใจต้องเริ่มจากสิ่งเร้า | 2) THISA ใช้ภาษีเป็นตัวจุดประกายให้นักลงทุนเริ่มออม | 3) นักลงทุนควรใช้สิทธิประโยชน์นี้เป็นจุดเริ่มต้นในการศึกษาพื้นฐานหุ้นไทยเพื่อการลงทุนที่ยั่งยืน",
+                    "size": "xxs",
+                    "color": "#14532D",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#FFFBEB",
+                "cornerRadius": "10px",
+                "paddingAll": "12px",
+                "spacing": "xs",
+                "margin": "sm",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "💬 คำถามชวนคิดวันนี้",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#B45309"
+                  },
+                  {
+                    "type": "text",
+                    "text": "หากสิทธิประโยชน์ทางภาษีหายไป คุณยังจะเลือกลงทุนในตลาดหุ้นไทยเพื่อเป้าหมายระยะยาวหรือไม่?",
+                    "size": "xs",
+                    "color": "#78350F",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
               }
-            }
-          ]
+            ]
+          },
+          "footer": {
+            "type": "box",
+            "layout": "vertical",
+            "paddingAll": "14px",
+            "spacing": "sm",
+            "backgroundColor": "#F8FAFC",
+            "contents": [
+              {
+                "type": "text",
+                "text": "📰 แหล่งอ้างอิง: ข่าวหุ้นธุรกิจออนไลน์ (ข่าวการเงิน หุ้น & เศรษฐกิจไทย)",
+                "size": "xxs",
+                "color": "#64748B",
+                "wrap": true
+              },
+              {
+                "type": "button",
+                "style": "primary",
+                "color": "#059669",
+                "height": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🔗 อ่านข่าวต้นฉบับ",
+                  "uri": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6WWUyV0Z4cEZZZzd1dWFvakdNek90WE1NRDNFNHRKQXQyNkdRbVRuS0lCMzJpYmQzRk9fWkM0Y0x1em1jQ3pnSmFQOXhYUQ?oc=5"
+                }
+              },
+              {
+                "type": "button",
+                "style": "secondary",
+                "height": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🎓 อินโฟกราฟิกทฤษฎี",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "bubble",
+          "size": "mega",
+          "header": {
+            "type": "box",
+            "layout": "vertical",
+            "backgroundColor": "#0E7490",
+            "paddingAll": "18px",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "justifyContent": "space-between",
+                "alignItems": "center",
+                "contents": [
+                  {
+                    "type": "box",
+                    "layout": "vertical",
+                    "backgroundColor": "#CFFAFE",
+                    "cornerRadius": "20px",
+                    "paddingStart": "10px",
+                    "paddingEnd": "10px",
+                    "paddingTop": "4px",
+                    "paddingBottom": "4px",
+                    "contents": [
+                      {
+                        "type": "text",
+                        "text": "🤖 เทคโนโลยี & AI",
+                        "color": "#155E75",
+                        "size": "xs",
+                        "weight": "bold"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "🌅 สรุปข่าวรอบเช้า",
+                    "color": "#E2E8F0",
+                    "size": "xxs",
+                    "align": "end"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "ซีอีโอ Microsoft เสนอ 5 หลักการใช้ AI ยกระดับคุณภาพชีวิตมนุษย์ให้ดีขึ้นอย่างยั่งยืน",
+                "color": "#FFFFFF",
+                "size": "md",
+                "weight": "bold",
+                "wrap": true,
+                "margin": "md"
+              }
+            ]
+          },
+          "body": {
+            "type": "box",
+            "layout": "vertical",
+            "paddingAll": "18px",
+            "spacing": "md",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "📌 สรุปครบ 3 มิติ (เกิดอะไรขึ้น • ที่มา • ผลกระทบ)",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#1E293B"
+                  },
+                  {
+                    "type": "text",
+                    "text": "• [เกิดอะไรขึ้น]: Satya Nadella เสนอ 5 แนวทางปฏิบัติเพื่อให้ AI ทำหน้าที่เป็นผู้ช่วยมนุษย์ (Co-pilot) มากกว่าการเข้ามาแทนที่ • [ต้นสายปลายเหตุ]: ความกังวลเรื่อง AI แย่งงานใน 20 สาขาอาชีพหลักสร้างแรงกดดันต่อตลาดแรงงานทั่วโลก • [ทำไมเรื่องนี้สำคัญ]: การกำหนดจริยธรรมและทิศทางจากผู้นำเทคโนโลยีช่วยให้การเปลี่ยนผ่านสู่ยุค AI ไม่ทิ้งใครไว้ข้างหลังและเพิ่มผลิตภาพที่แท้จริง",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "separator",
+                "color": "#E2E8F0"
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "🔍 มองผ่านแว่นทฤษฎีสังคม",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#0891B2"
+                  },
+                  {
+                    "type": "text",
+                    "text": "ทฤษฎี: Technological Determinism",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#0F172A",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "แนวคิดของ Microsoft พยายามเปลี่ยนทิศทางจาก 'เทคโนโลยีกำหนดสังคม' ไปสู่การที่มนุษย์เลือกใช้เทคโนโลยีเพื่อกำหนดอนาคตตนเอง (Social Shaping of Technology) เพื่อลดผลกระทบเชิงลบต่อโครงสร้างอาชีพ",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "separator",
+                "color": "#E2E8F0"
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "💡 เชื่อมโยงทฤษฎีการเรียนรู้",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#047857"
+                  },
+                  {
+                    "type": "text",
+                    "text": "แนวคิด: Cognitive Constructivism & Schema (Jean Piaget)",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#0F172A",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "การใช้ AI เปรียบเสมือนการรับข้อมูลใหม่เพื่อปรับขยาย 'Schema' ของมนุษย์ หากเราเรียนรู้ที่จะใช้ AI เป็นเครื่องมือ เราจะเกิดการ 'Assimilation' และ 'Accommodation' ทางปัญญาที่ทำให้เราทำงานซับซ้อนได้มากขึ้น",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#F0FDF4",
+                "cornerRadius": "10px",
+                "paddingAll": "11px",
+                "spacing": "xs",
+                "margin": "sm",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "🎓 สรุปทฤษฎีเข้าใจไว (Direct Instruction)",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#166534"
+                  },
+                  {
+                    "type": "text",
+                    "text": "1) มนุษย์สร้างความรู้จากประสบการณ์เดิม | 2) AI คือเครื่องมือใหม่ที่ต้องนำมาเชื่อมโยงกับทักษะเดิมที่มี | 3) อย่ากลัว AI แต่จงใช้ AI ขยายขอบเขตความสามารถเดิมของคุณให้ซับซ้อนและมีมูลค่าสูงขึ้น",
+                    "size": "xxs",
+                    "color": "#14532D",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#FFFBEB",
+                "cornerRadius": "10px",
+                "paddingAll": "12px",
+                "spacing": "xs",
+                "margin": "sm",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "💬 คำถามชวนคิดวันนี้",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#B45309"
+                  },
+                  {
+                    "type": "text",
+                    "text": "ในสายงานของคุณ มีทักษะใดบ้างที่ AI ไม่สามารถเลียนแบบได้ และคุณจะใช้ AI เสริมทักษะนั้นได้อย่างไร?",
+                    "size": "xs",
+                    "color": "#78350F",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              }
+            ]
+          },
+          "footer": {
+            "type": "box",
+            "layout": "vertical",
+            "paddingAll": "14px",
+            "spacing": "sm",
+            "backgroundColor": "#F8FAFC",
+            "contents": [
+              {
+                "type": "text",
+                "text": "📰 แหล่งอ้างอิง: Techsauce (ข่าวเทคโนโลยี & AI)",
+                "size": "xxs",
+                "color": "#64748B",
+                "wrap": true
+              },
+              {
+                "type": "button",
+                "style": "primary",
+                "color": "#0891B2",
+                "height": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🔗 อ่านข่าวต้นฉบับ",
+                  "uri": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DbkRGRGdZRnJpZUtGXzlRcHdyYTZGSnROVWotbmw0dFhqM0R5WHRlTF9sMFphZ3htbEVOSzdhVV9mdVJGOWRmaWpOeFZSNzlIZHhOSnFUMEwxT0tZbkZYWjhHZ2x2UjlWYkIxOVY0aEpsT3NnWHc?oc=5"
+                }
+              },
+              {
+                "type": "button",
+                "style": "secondary",
+                "height": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🎓 อินโฟกราฟิกทฤษฎี",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "bubble",
+          "size": "mega",
+          "header": {
+            "type": "box",
+            "layout": "vertical",
+            "backgroundColor": "#4C1D95",
+            "paddingAll": "18px",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "justifyContent": "space-between",
+                "alignItems": "center",
+                "contents": [
+                  {
+                    "type": "box",
+                    "layout": "vertical",
+                    "backgroundColor": "#EDE9FE",
+                    "cornerRadius": "20px",
+                    "paddingStart": "10px",
+                    "paddingEnd": "10px",
+                    "paddingTop": "4px",
+                    "paddingBottom": "4px",
+                    "contents": [
+                      {
+                        "type": "text",
+                        "text": "📚 การศึกษาและการเรียนรู้",
+                        "color": "#5B21B6",
+                        "size": "xs",
+                        "weight": "bold"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "🌅 สรุปข่าวรอบเช้า",
+                    "color": "#E2E8F0",
+                    "size": "xxs",
+                    "align": "end"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "ม.แอริโซนาถูกแฮกปิดระบบสื่อสารทั่วองค์กร สะท้อนวิกฤตความปลอดภัยไซเบอร์ในสถานศึกษา",
+                "color": "#FFFFFF",
+                "size": "md",
+                "weight": "bold",
+                "wrap": true,
+                "margin": "md"
+              }
+            ]
+          },
+          "body": {
+            "type": "box",
+            "layout": "vertical",
+            "paddingAll": "18px",
+            "spacing": "md",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "📌 สรุปครบ 3 มิติ (เกิดอะไรขึ้น • ที่มา • ผลกระทบ)",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#1E293B"
+                  },
+                  {
+                    "type": "text",
+                    "text": "• [เกิดอะไรขึ้น]: มหาวิทยาลัยแอริโซนาเผชิญการโจมตีทางไซเบอร์จนต้องปิดระบบอีเมลและเครือข่ายภายใน ทำให้ต้องเลื่อนการเปิดภาคเรียนออกไป • [ต้นสายปลายเหตุ]: สถาบันการศึกษาเป็นเป้าหมายใหม่ของแฮกเกอร์เนื่องจากมีข้อมูลวิจัยและข้อมูลส่วนบุคคลที่มีมูลค่าสูง • [ทำไมเรื่องนี้สำคัญ]: ความล้มเหลวของระบบดิจิทัลส่งผลกระทบโดยตรงต่อสิทธิการเรียนรู้และการจัดการเรียนการสอนในยุคใหม่",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "separator",
+                "color": "#E2E8F0"
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "🔍 มองผ่านแว่นทฤษฎีสังคม",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#7C3AED"
+                  },
+                  {
+                    "type": "text",
+                    "text": "ทฤษฎี: Risk Society (Ulrich Beck)",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#0F172A",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "เหตุการณ์นี้สะท้อนภาวะ 'สังคมเสี่ยงภัย' ที่เทคโนโลยีสร้างความสะดวกแต่ก็นำมาซึ่งความเสี่ยงใหม่ที่สถาบันทางสังคมแบบเดิม (มหาวิทยาลัย) ยังไม่พร้อมรับมืออย่างเต็มที่",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "separator",
+                "color": "#E2E8F0"
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "💡 เชื่อมโยงทฤษฎีการเรียนรู้",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#047857"
+                  },
+                  {
+                    "type": "text",
+                    "text": "แนวคิด: Social Constructivism, ZPD & Scaffolding (Lev Vygotsky)",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#0F172A",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "ระบบไอทีในมหาวิทยาลัยทำหน้าที่เป็น 'Scaffolding' สำคัญในการเรียนรู้ เมื่อนั่งร้านนี้พังลง ผู้เรียนจะไม่สามารถก้าวข้าม 'ZPD' หรือขีดจำกัดการเรียนรู้ด้วยตนเองผ่านระบบออนไลน์ได้",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#F0FDF4",
+                "cornerRadius": "10px",
+                "paddingAll": "11px",
+                "spacing": "xs",
+                "margin": "sm",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "🎓 สรุปทฤษฎีเข้าใจไว (Direct Instruction)",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#166534"
+                  },
+                  {
+                    "type": "text",
+                    "text": "1) การเรียนรู้ต้องการเครื่องมือสนับสนุน | 2) ระบบไอทีที่ปลอดภัยคือนั่งร้านที่ทำให้การเรียนรู้ไม่สะดุด | 3) ผู้เรียนและสถาบันต้องสร้างทักษะความปลอดภัยไซเบอร์เพื่อปกป้องพื้นที่การเรียนรู้ของตนเอง",
+                    "size": "xxs",
+                    "color": "#14532D",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#FFFBEB",
+                "cornerRadius": "10px",
+                "paddingAll": "12px",
+                "spacing": "xs",
+                "margin": "sm",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "💬 คำถามชวนคิดวันนี้",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#B45309"
+                  },
+                  {
+                    "type": "text",
+                    "text": "หากพรุ่งนี้โลกไม่มีอินเทอร์เน็ต คุณจะมีวิธีการเรียนรู้หรือเข้าถึงข้อมูลสำคัญได้อย่างไร?",
+                    "size": "xs",
+                    "color": "#78350F",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              }
+            ]
+          },
+          "footer": {
+            "type": "box",
+            "layout": "vertical",
+            "paddingAll": "14px",
+            "spacing": "sm",
+            "backgroundColor": "#F8FAFC",
+            "contents": [
+              {
+                "type": "text",
+                "text": "📰 แหล่งอ้างอิง: Blognone (ข่าวการศึกษาและการเรียนรู้)",
+                "size": "xxs",
+                "color": "#64748B",
+                "wrap": true
+              },
+              {
+                "type": "button",
+                "style": "primary",
+                "color": "#7C3AED",
+                "height": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🔗 อ่านข่าวต้นฉบับ",
+                  "uri": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNTWhVSUdCd0FiaEFUZDdlem1mSEVLV3Boa2tBRWJVU1VWbXp1d2tEeDcxYmExakc2X2U3aFFsQ3V2Y3ZWeU5UYjhEcWc?oc=5"
+                }
+              },
+              {
+                "type": "button",
+                "style": "secondary",
+                "height": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🎓 อินโฟกราฟิกทฤษฎี",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "bubble",
+          "size": "mega",
+          "header": {
+            "type": "box",
+            "layout": "vertical",
+            "backgroundColor": "#1E3A8A",
+            "paddingAll": "18px",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "justifyContent": "space-between",
+                "alignItems": "center",
+                "contents": [
+                  {
+                    "type": "box",
+                    "layout": "vertical",
+                    "backgroundColor": "#DBEAFE",
+                    "cornerRadius": "20px",
+                    "paddingStart": "10px",
+                    "paddingEnd": "10px",
+                    "paddingTop": "4px",
+                    "paddingBottom": "4px",
+                    "contents": [
+                      {
+                        "type": "text",
+                        "text": "🏛️ การเมืองไทย",
+                        "color": "#1E40AF",
+                        "size": "xs",
+                        "weight": "bold"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "🌅 สรุปข่าวรอบเช้า",
+                    "color": "#E2E8F0",
+                    "size": "xxs",
+                    "align": "end"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "ศาลฎีการับฟ้องคดีทุจริตเลือก สว. สั่ง 25 สมาชิกวุฒิสภาหยุดปฏิบัติหน้าที่ทันที",
+                "color": "#FFFFFF",
+                "size": "md",
+                "weight": "bold",
+                "wrap": true,
+                "margin": "md"
+              }
+            ]
+          },
+          "body": {
+            "type": "box",
+            "layout": "vertical",
+            "paddingAll": "18px",
+            "spacing": "md",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "📌 สรุปครบ 3 มิติ (เกิดอะไรขึ้น • ที่มา • ผลกระทบ)",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#1E293B"
+                  },
+                  {
+                    "type": "text",
+                    "text": "• [เกิดอะไรขึ้น]: ศาลฎีกาแผนกคดีเลือกตั้งรับคำร้อง กกต. กรณีโกงเลือก สว. พร้อมสั่ง 25 สว. หยุดปฏิบัติหน้าที่จนกว่าจะมีคำพิพากษา • [ต้นสายปลายเหตุ]: มีการร้องเรียนเรื่องการฮั้วคะแนนและการกระทำผิดกฎหมายเลือกตั้งในหลายระดับ • [ทำไมเรื่องนี้สำคัญ]: กระทบต่อองค์ประกอบของสภาสูงในการพิจารณากฎหมายสำคัญและการแต่งตั้งองค์กรอิสระที่กำลังดำเนินอยู่",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "separator",
+                "color": "#E2E8F0"
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "🔍 มองผ่านแว่นทฤษฎีสังคม",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#2563EB"
+                  },
+                  {
+                    "type": "text",
+                    "text": "ทฤษฎี: Legal-Rational Authority (Max Weber)",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#0F172A",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "การใช้อำนาจตุลาการเข้ามาตรวจสอบฝ่ายนิติบัญญัติเป็นการยืนยันอำนาจหน้าที่ตามกฎหมาย เพื่อรักษาความชอบธรรมของสถาบันการเมืองในระบอบประชาธิปไตย",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "separator",
+                "color": "#E2E8F0"
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "💡 เชื่อมโยงทฤษฎีการเรียนรู้",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#047857"
+                  },
+                  {
+                    "type": "text",
+                    "text": "แนวคิด: Building from Concrete to Abstract Knowledge",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#0F172A",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "ข่าวนี้เริ่มจากเหตุการณ์ 'รูปธรรม' (การหยุดปฏิบัติหน้าที่ของ 25 คน) นำไปสู่ความเข้าใจเชิง 'นามธรรม' เรื่องหลักนิติธรรม (Rule of Law) และความโปร่งใสในกระบวนการได้มาซึ่งอำนาจ",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#F0FDF4",
+                "cornerRadius": "10px",
+                "paddingAll": "11px",
+                "spacing": "xs",
+                "margin": "sm",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "🎓 สรุปทฤษฎีเข้าใจไว (Direct Instruction)",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#166534"
+                  },
+                  {
+                    "type": "text",
+                    "text": "1) เริ่มจากเหตุการณ์จริงที่จับต้องได้ | 2) เชื่อมโยงสู่หลักการปกครองที่มองไม่เห็น | 3) ใช้กรณีศึกษาการทุจริตนี้เพื่อสร้างบรรทัดฐานจริยธรรมทางการเมืองในอนาคต",
+                    "size": "xxs",
+                    "color": "#14532D",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#FFFBEB",
+                "cornerRadius": "10px",
+                "paddingAll": "12px",
+                "spacing": "xs",
+                "margin": "sm",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "💬 คำถามชวนคิดวันนี้",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#B45309"
+                  },
+                  {
+                    "type": "text",
+                    "text": "กระบวนการเลือก สว. แบบปัจจุบัน ตอบโจทย์การเป็นตัวแทนของกลุ่มอาชีพจริงหรือไม่ หรือควรมีการปรับปรุงอย่างไร?",
+                    "size": "xs",
+                    "color": "#78350F",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              }
+            ]
+          },
+          "footer": {
+            "type": "box",
+            "layout": "vertical",
+            "paddingAll": "14px",
+            "spacing": "sm",
+            "backgroundColor": "#F8FAFC",
+            "contents": [
+              {
+                "type": "text",
+                "text": "📰 แหล่งอ้างอิง: BBC News ไทย",
+                "size": "xxs",
+                "color": "#64748B",
+                "wrap": true
+              },
+              {
+                "type": "button",
+                "style": "primary",
+                "color": "#2563EB",
+                "height": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🔗 อ่านข่าวต้นฉบับ",
+                  "uri": "https://www.bbc.com/thai/articles/cr0jjn5l10qeo?at_medium=RSS&at_campaign=rss"
+                }
+              },
+              {
+                "type": "button",
+                "style": "secondary",
+                "height": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🎓 อินโฟกราฟิกทฤษฎี",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "bubble",
+          "size": "mega",
+          "header": {
+            "type": "box",
+            "layout": "vertical",
+            "backgroundColor": "#0F766E",
+            "paddingAll": "18px",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "justifyContent": "space-between",
+                "alignItems": "center",
+                "contents": [
+                  {
+                    "type": "box",
+                    "layout": "vertical",
+                    "backgroundColor": "#CCFBF1",
+                    "cornerRadius": "20px",
+                    "paddingStart": "10px",
+                    "paddingEnd": "10px",
+                    "paddingTop": "4px",
+                    "paddingBottom": "4px",
+                    "contents": [
+                      {
+                        "type": "text",
+                        "text": "✊ การเคลื่อนไหวทางสังคม",
+                        "color": "#115E59",
+                        "size": "xs",
+                        "weight": "bold"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "🌅 สรุปข่าวรอบเช้า",
+                    "color": "#E2E8F0",
+                    "size": "xxs",
+                    "align": "end"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "ผู้ใหญ่ซิ้ม วัย 75 ปี ปักหลักสู้ 28 ปี ปกป้องสระบุรีจากสมรภูมิกากขยะอุตสาหกรรม",
+                "color": "#FFFFFF",
+                "size": "md",
+                "weight": "bold",
+                "wrap": true,
+                "margin": "md"
+              }
+            ]
+          },
+          "body": {
+            "type": "box",
+            "layout": "vertical",
+            "paddingAll": "18px",
+            "spacing": "md",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "📌 สรุปครบ 3 มิติ (เกิดอะไรขึ้น • ที่มา • ผลกระทบ)",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#1E293B"
+                  },
+                  {
+                    "type": "text",
+                    "text": "• [เกิดอะไรขึ้น]: เปิดเรื่องราวการต่อสู้ยาวนานเกือบ 3 ทศวรรษของ 'ผู้ใหญ่ซิ้ม' ต่อต้านการทิ้งกากขยะพิษที่ทำลายสิ่งแวดล้อมในชุมชนหนองปลาไหล • [ต้นสายปลายเหตุ]: การขยายตัวของอุตสาหกรรมที่ขาดการกำกับดูแลเรื่องมลพิษอย่างเข้มงวดส่งผลกระทบต่อพื้นที่เกษตรกรรม • [ทำไมเรื่องนี้สำคัญ]: เป็นสัญลักษณ์ของพลังภาคประชาชนที่ลุกขึ้นมาปกป้องสิทธิในสิ่งแวดล้อมและสุขภาวะของชุมชน",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "separator",
+                "color": "#E2E8F0"
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "🔍 มองผ่านแว่นทฤษฎีสังคม",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#0D9488"
+                  },
+                  {
+                    "type": "text",
+                    "text": "ทฤษฎี: Environmental Justice",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#0F172A",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "กรณีนี้สะท้อน 'ความอยุติธรรมทางสิ่งแวดล้อม' ที่ชุมชนท้องถิ่นต้องแบกรับภาระมลพิษจากผลผลิตของอุตสาหกรรมที่ตนเองไม่ได้เป็นผู้ก่อหรือได้รับประโยชน์โดยตรง",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "separator",
+                "color": "#E2E8F0"
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "💡 เชื่อมโยงทฤษฎีการเรียนรู้",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#047857"
+                  },
+                  {
+                    "type": "text",
+                    "text": "แนวคิด: Visible Learning & Direct Instruction (John Hattie & Gregory Yates)",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#0F172A",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "การต่อสู้ของผู้ใหญ่ซิ้มเป็นการเรียนรู้ที่ 'Visible' ผ่านผลลัพธ์ที่เป็นรูปธรรม (ภูเขาขยะ) การสอนสังคมให้ตระหนักถึงปัญหานี้ต้องใช้ 'Explicit Teaching' เกี่ยวกับสิทธิชุมชนเพื่อลดภาระสมองในการลองผิดลองถูกของชาวบ้าน",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#F0FDF4",
+                "cornerRadius": "10px",
+                "paddingAll": "11px",
+                "spacing": "xs",
+                "margin": "sm",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "🎓 สรุปทฤษฎีเข้าใจไว (Direct Instruction)",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#166534"
+                  },
+                  {
+                    "type": "text",
+                    "text": "1) ระบุปัญหาให้ชัดเจน (ขยะพิษ) | 2) สอนวิธีการตรวจสอบและเรียกร้องสิทธิตามกฎหมาย | 3) นำบทเรียนความสำเร็จและล้มเหลวมาเป็นโครงสร้างในการปกป้องชุมชนอื่น",
+                    "size": "xxs",
+                    "color": "#14532D",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#FFFBEB",
+                "cornerRadius": "10px",
+                "paddingAll": "12px",
+                "spacing": "xs",
+                "margin": "sm",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "💬 คำถามชวนคิดวันนี้",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#B45309"
+                  },
+                  {
+                    "type": "text",
+                    "text": "หากมีโรงงานกำจัดขยะมาตั้งข้างบ้านคุณ คุณจะเลือกใช้วิธีการใดในการตรวจสอบความปลอดภัยอย่างเป็นระบบ?",
+                    "size": "xs",
+                    "color": "#78350F",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              }
+            ]
+          },
+          "footer": {
+            "type": "box",
+            "layout": "vertical",
+            "paddingAll": "14px",
+            "spacing": "sm",
+            "backgroundColor": "#F8FAFC",
+            "contents": [
+              {
+                "type": "text",
+                "text": "📰 แหล่งอ้างอิง: ประชาไท (สิทธิมนุษยชน/สังคม)",
+                "size": "xxs",
+                "color": "#64748B",
+                "wrap": true
+              },
+              {
+                "type": "button",
+                "style": "primary",
+                "color": "#0D9488",
+                "height": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🔗 อ่านข่าวต้นฉบับ",
+                  "uri": "https://prachatai.com/journal/2026/12/119882"
+                }
+              },
+              {
+                "type": "button",
+                "style": "secondary",
+                "height": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🎓 อินโฟกราฟิกทฤษฎี",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "bubble",
+          "size": "mega",
+          "header": {
+            "type": "box",
+            "layout": "vertical",
+            "backgroundColor": "#7C2D12",
+            "paddingAll": "18px",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "horizontal",
+                "justifyContent": "space-between",
+                "alignItems": "center",
+                "contents": [
+                  {
+                    "type": "box",
+                    "layout": "vertical",
+                    "backgroundColor": "#FFEDD5",
+                    "cornerRadius": "20px",
+                    "paddingStart": "10px",
+                    "paddingEnd": "10px",
+                    "paddingTop": "4px",
+                    "paddingBottom": "4px",
+                    "contents": [
+                      {
+                        "type": "text",
+                        "text": "🌍 ข่าวสำคัญของโลก",
+                        "color": "#9A3412",
+                        "size": "xs",
+                        "weight": "bold"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "🌅 สรุปข่าวรอบเช้า",
+                    "color": "#E2E8F0",
+                    "size": "xxs",
+                    "align": "end"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "สหรัฐฯ เปิดฉากโจมตีคิวบาด้วยขีปนาวุธแม่นยำ ทำลายฐานโดรนและโครงการอาวุธ",
+                "color": "#FFFFFF",
+                "size": "md",
+                "weight": "bold",
+                "wrap": true,
+                "margin": "md"
+              }
+            ]
+          },
+          "body": {
+            "type": "box",
+            "layout": "vertical",
+            "paddingAll": "18px",
+            "spacing": "md",
+            "contents": [
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "📌 สรุปครบ 3 มิติ (เกิดอะไรขึ้น • ที่มา • ผลกระทบ)",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#1E293B"
+                  },
+                  {
+                    "type": "text",
+                    "text": "• [เกิดอะไรขึ้น]: โดนัลด์ ทรัมป์ สั่งการให้กองทัพสหรัฐฯ ใช้ 'Precision Strike' โจมตีเป้าหมายทางทหารในคิวบาเพื่อทำลายขีดความสามารถด้านโดรน • [ต้นสายปลายเหตุ]: ความตึงเครียดพุ่งสูงหลังมีรายงานว่าคิวบาพัฒนาอาวุธที่อาจคุกคามความมั่นคงของสหรัฐฯ • [ทำไมเรื่องนี้สำคัญ]: เสี่ยงต่อการเกิดความขัดแย้งระดับภูมิภาคและส่งผลกระทบต่อราคาน้ำมันโลก (Brent Oil 88.7) และความผันผวนของตลาดทุน",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "separator",
+                "color": "#E2E8F0"
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "🔍 มองผ่านแว่นทฤษฎีสังคม",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#EA580C"
+                  },
+                  {
+                    "type": "text",
+                    "text": "ทฤษฎี: Realism (International Relations)",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#0F172A",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "การโจมตีนี้สะท้อนแนวคิดสัจนิยมที่รัฐมองความมั่นคงของตนเองเป็นอันดับหนึ่ง และพร้อมใช้อำนาจทางทหารเพื่อรักษาสมดุลแห่งอำนาจ (Balance of Power) ในภูมิภาค",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "separator",
+                "color": "#E2E8F0"
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "xs",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "💡 เชื่อมโยงทฤษฎีการเรียนรู้",
+                    "weight": "bold",
+                    "size": "sm",
+                    "color": "#047857"
+                  },
+                  {
+                    "type": "text",
+                    "text": "แนวคิด: Four-Phase Model of Interest Development",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#0F172A",
+                    "wrap": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "ข่าวสงครามมักสร้าง 'Triggered situational interest' อย่างรุนแรง แต่การจะเข้าใจความซับซ้อนของภูมิรัฐศาสตร์ต้องอาศัยการรักษาความสนใจ (Maintained interest) เพื่อวิเคราะห์ผลกระทบต่อเนื่อง",
+                    "size": "xs",
+                    "color": "#334155",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#F0FDF4",
+                "cornerRadius": "10px",
+                "paddingAll": "11px",
+                "spacing": "xs",
+                "margin": "sm",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "🎓 สรุปทฤษฎีเข้าใจไว (Direct Instruction)",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#166534"
+                  },
+                  {
+                    "type": "text",
+                    "text": "1) ข่าวใหญ่คือจุดเริ่มต้นความสนใจ | 2) การวิเคราะห์เบื้องหลังช่วยรักษาความสนใจระยะสั้น | 3) การติดตามผลกระทบต่อเศรษฐกิจจะช่วยพัฒนาเป็นความรู้ความเชี่ยวชาญส่วนบุคคล",
+                    "size": "xxs",
+                    "color": "#14532D",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              },
+              {
+                "type": "box",
+                "layout": "vertical",
+                "backgroundColor": "#FFFBEB",
+                "cornerRadius": "10px",
+                "paddingAll": "12px",
+                "spacing": "xs",
+                "margin": "sm",
+                "contents": [
+                  {
+                    "type": "text",
+                    "text": "💬 คำถามชวนคิดวันนี้",
+                    "weight": "bold",
+                    "size": "xs",
+                    "color": "#B45309"
+                  },
+                  {
+                    "type": "text",
+                    "text": "ในโลกที่เชื่อมโยงกัน การสู้รบในจุดหนึ่งของโลกส่งผลกระทบต่อ 'กระเป๋าเงิน' ของคุณในฐานะคนไทยอย่างไร?",
+                    "size": "xs",
+                    "color": "#78350F",
+                    "wrap": true,
+                    "lineSpacing": "4px"
+                  }
+                ]
+              }
+            ]
+          },
+          "footer": {
+            "type": "box",
+            "layout": "vertical",
+            "paddingAll": "14px",
+            "spacing": "sm",
+            "backgroundColor": "#F8FAFC",
+            "contents": [
+              {
+                "type": "text",
+                "text": "📰 แหล่งอ้างอิง: BBC News ไทย",
+                "size": "xxs",
+                "color": "#64748B",
+                "wrap": true
+              },
+              {
+                "type": "button",
+                "style": "primary",
+                "color": "#EA580C",
+                "height": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🔗 อ่านข่าวต้นฉบับ",
+                  "uri": "https://www.bbc.com/thai/articles/cv1jjg2lyx49o?at_medium=RSS&at_campaign=rss"
+                }
+              },
+              {
+                "type": "button",
+                "style": "secondary",
+                "height": "sm",
+                "action": {
+                  "type": "uri",
+                  "label": "🎓 อินโฟกราฟิกทฤษฎี",
+                  "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html"
+                }
+              }
+            ]
+          }
         }
-      },
-      {
-        "type": "bubble",
-        "size": "mega",
-        "header": {
-          "type": "box",
-          "layout": "vertical",
-          "backgroundColor": "#4C1D95",
-          "paddingAll": "18px",
-          "spacing": "sm",
-          "contents": [
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "justifyContent": "space-between",
-              "alignItems": "center",
-              "contents": [
-                {
-                  "type": "box",
-                  "layout": "vertical",
-                  "backgroundColor": "#EDE9FE",
-                  "cornerRadius": "20px",
-                  "paddingStart": "10px",
-                  "paddingEnd": "10px",
-                  "paddingTop": "4px",
-                  "paddingBottom": "4px",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "📚 การศึกษาและการเรียนรู้",
-                      "color": "#5B21B6",
-                      "size": "xs",
-                      "weight": "bold"
-                    }
-                  ]
-                },
-                {
-                  "type": "text",
-                  "text": "🌇 สรุปข่าวรอบเย็น",
-                  "color": "#E2E8F0",
-                  "size": "xxs",
-                  "align": "end"
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": "วิกฤตสารหนูปนเปื้อนน้ำดื่ม 7 โรงเรียนเชียงราย พบลามถึงน้ำบาดาลชุมชน",
-              "color": "#FFFFFF",
-              "size": "md",
-              "weight": "bold",
-              "wrap": true,
-              "margin": "md"
-            }
-          ]
-        },
-        "body": {
-          "type": "box",
-          "layout": "vertical",
-          "paddingAll": "18px",
-          "spacing": "md",
-          "contents": [
-            {
-              "type": "box",
-              "layout": "vertical",
-              "spacing": "xs",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "📌 สรุปครบ 3 มิติ (เกิดอะไรขึ้น • ที่มา • ผลกระทบ)",
-                  "weight": "bold",
-                  "size": "sm",
-                  "color": "#1E293B"
-                },
-                {
-                  "type": "text",
-                  "text": "• [เกิดอะไรขึ้น]: ตรวจพบสารหนูเกินมาตรฐานในน้ำดื่มของโรงเรียน 7 แห่งในเชียงราย รวมถึงน้ำบาดาลลึก 100 เมตรในชุมชนรอบข้าง • [ต้นสายปลายเหตุ]: คาดเกิดจากสภาพทางธรณีวิทยาที่มีแร่ธาตุปนเปื้อนหรือผลกระทบจากกิจกรรมอุตสาหกรรมในพื้นที่ ซึ่งสารพิษเหล่านี้สะสมในแหล่งน้ำธรรมชาติที่โรงเรียนใช้สม่ำเสมอ • [ทำไมเรื่องนี้สำคัญ]: สารหนูส่งผลเสียร้ายแรงต่อพัฒนาการสมองและระบบประสาทของเด็กนักเรียน หากไม่ได้รับการแก้ไขจะกลายเป็นอุปสรรคต่อการเรียนรู้และการเติบโตอย่างมีคุณภาพของเยาวชนในพื้นที่ห่างไกล",
-                  "size": "xs",
-                  "color": "#334155",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "separator",
-              "color": "#E2E8F0"
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "spacing": "xs",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "🔍 มองผ่านแว่นทฤษฎีสังคม",
-                  "weight": "bold",
-                  "size": "sm",
-                  "color": "#7C3AED"
-                },
-                {
-                  "type": "text",
-                  "text": "ทฤษฎี: Environmental Justice & Public Health Equity",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#0F172A",
-                  "wrap": true
-                },
-                {
-                  "type": "text",
-                  "text": "สะท้อนความเหลื่อมล้ำในการเข้าถึงทรัพยากรพื้นฐานที่ปลอดภัย เด็กในพื้นที่ห่างไกลต้องเผชิญความเสี่ยงทางสุขภาพที่บั่นทอนโอกาสทางการศึกษา ซึ่งเป็นหน้าที่ของรัฐในการจัดสรรสวัสดิการด้านสิ่งแวดล้อมให้เท่าเทียม",
-                  "size": "xs",
-                  "color": "#334155",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "separator",
-              "color": "#E2E8F0"
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "spacing": "xs",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "💡 เชื่อมโยงทฤษฎีการเรียนรู้",
-                  "weight": "bold",
-                  "size": "sm",
-                  "color": "#047857"
-                },
-                {
-                  "type": "text",
-                  "text": "แนวคิด: Novice to Expert Performance & Using Prior Knowledge",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#0F172A",
-                  "wrap": true
-                },
-                {
-                  "type": "text",
-                  "text": "ผู้เริ่มต้น (Novice) อาจมองเห็นแค่ 'น้ำสกปรก' แต่ผู้เชี่ยวชาญ (Expert) จะเชื่อมโยงความรู้เดิมเรื่องธรณีวิทยาและพิษวิทยา เพื่อวิเคราะห์ผลกระทบระยะยาวต่อโครงสร้างสมองและการเรียนรู้ของมนุษย์จากข้อมูลความลึกของน้ำบาดาล",
-                  "size": "xs",
-                  "color": "#334155",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "backgroundColor": "#F0FDF4",
-              "cornerRadius": "10px",
-              "paddingAll": "11px",
-              "spacing": "xs",
-              "margin": "sm",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "🎓 สรุปทฤษฎีเข้าใจไว (Direct Instruction)",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#166534"
-                },
-                {
-                  "type": "text",
-                  "text": "1) ใช้ข้อมูลพื้นฐานเชื่อมโยงความรู้ใหม่ | 2) เห็นค่าสารหนูในข่าวแล้วนึกถึงผลต่อสมอง | 3) ฝึกมองปัญหาเชิงระบบเพื่อหาทางป้องกันก่อนเกิดเหตุ",
-                  "size": "xxs",
-                  "color": "#14532D",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "backgroundColor": "#FFFBEB",
-              "cornerRadius": "10px",
-              "paddingAll": "12px",
-              "spacing": "xs",
-              "margin": "sm",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "💬 คำถามชวนคิดวันนี้",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#B45309"
-                },
-                {
-                  "type": "text",
-                  "text": "หากสภาพแวดล้อมทางกายภาพไม่ปลอดภัย เราจะคาดหวังผลสัมฤทธิ์ทางการเรียนรู้ที่เท่าเทียมกันได้อย่างไร?",
-                  "size": "xs",
-                  "color": "#78350F",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "type": "box",
-          "layout": "vertical",
-          "paddingAll": "14px",
-          "spacing": "sm",
-          "backgroundColor": "#F8FAFC",
-          "contents": [
-            {
-              "type": "text",
-              "text": "📰 แหล่งอ้างอิง: ผู้จัดการออนไลน์ (ข่าวการศึกษาและการเรียนรู้)",
-              "size": "xxs",
-              "color": "#64748B",
-              "wrap": true
-            },
-            {
-              "type": "button",
-              "style": "primary",
-              "color": "#7C3AED",
-              "height": "sm",
-              "action": {
-                "type": "uri",
-                "label": "🔗 อ่านข่าวต้นฉบับ",
-                "uri": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzNlVCQkRiQlgybVA4OERjYUdwYUhZRXEzVmR1V0sySlo4dzRaamlQQVZkYWIzeGdHRGp6OFVndE15VlpWU0FndklBNE5BTnk0WmI5aHowRm5LaElM?oc=5"
-              }
-            },
-            {
-              "type": "button",
-              "style": "secondary",
-              "height": "sm",
-              "action": {
-                "type": "uri",
-                "label": "🎓 อินโฟกราฟิกทฤษฎี",
-                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html"
-              }
-            }
-          ]
-        }
-      },
-      {
-        "type": "bubble",
-        "size": "mega",
-        "header": {
-          "type": "box",
-          "layout": "vertical",
-          "backgroundColor": "#1E3A8A",
-          "paddingAll": "18px",
-          "spacing": "sm",
-          "contents": [
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "justifyContent": "space-between",
-              "alignItems": "center",
-              "contents": [
-                {
-                  "type": "box",
-                  "layout": "vertical",
-                  "backgroundColor": "#DBEAFE",
-                  "cornerRadius": "20px",
-                  "paddingStart": "10px",
-                  "paddingEnd": "10px",
-                  "paddingTop": "4px",
-                  "paddingBottom": "4px",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "🏛️ การเมืองไทย",
-                      "color": "#1E40AF",
-                      "size": "xs",
-                      "weight": "bold"
-                    }
-                  ]
-                },
-                {
-                  "type": "text",
-                  "text": "🌇 สรุปข่าวรอบเย็น",
-                  "color": "#E2E8F0",
-                  "size": "xxs",
-                  "align": "end"
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": "เปิด 4 ปมร้อนร่างแก้กฎหมายบัตรทอง เพิ่มอำนาจรัฐมนตรี-รื้อระบบร่วมจ่าย",
-              "color": "#FFFFFF",
-              "size": "md",
-              "weight": "bold",
-              "wrap": true,
-              "margin": "md"
-            }
-          ]
-        },
-        "body": {
-          "type": "box",
-          "layout": "vertical",
-          "paddingAll": "18px",
-          "spacing": "md",
-          "contents": [
-            {
-              "type": "box",
-              "layout": "vertical",
-              "spacing": "xs",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "📌 สรุปครบ 3 มิติ (เกิดอะไรขึ้น • ที่มา • ผลกระทบ)",
-                  "weight": "bold",
-                  "size": "sm",
-                  "color": "#1E293B"
-                },
-                {
-                  "type": "text",
-                  "text": "• [เกิดอะไรขึ้น]: ร่างแก้ไข พ.ร.บ.หลักประกันสุขภาพแห่งชาติ เสนอประเด็น 'ร่วมจ่าย-ตัดสิทธิไล่เบี้ย-ปรับบอร์ด-เพิ่มอำนาจ รมต.' กำลังเปิดรับฟังความเห็นถึง 7 ม.ค. นี้ • [ต้นสายปลายเหตุ]: ความพยายามปรับปรุงระบบเพื่อความยั่งยืนทางการเงิน แต่ถูกวิจารณ์ว่าเป็นการรวบอำนาจเข้าสู่ฝ่ายการเมืองและลดทอนสิทธิประโยชน์ของประชาชน • [ทำไมเรื่องนี้สำคัญ]: กระทบต่อประชาชนกว่า 47 ล้านคน หากมีการ 'ร่วมจ่าย' อาจเป็นภาระแก่ผู้มีรายได้น้อย และการเพิ่มอำนาจนักการเมืองอาจทำให้การบริหารงบประมาณขาดความเป็นอิสระ",
-                  "size": "xs",
-                  "color": "#334155",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "separator",
-              "color": "#E2E8F0"
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "spacing": "xs",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "🔍 มองผ่านแว่นทฤษฎีสังคม",
-                  "weight": "bold",
-                  "size": "sm",
-                  "color": "#2563EB"
-                },
-                {
-                  "type": "text",
-                  "text": "ทฤษฎี: Welfare State vs. Neoliberalism",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#0F172A",
-                  "wrap": true
-                },
-                {
-                  "type": "text",
-                  "text": "ข้อขัดแย้งนี้คือการปะทะกันระหว่างแนวคิด 'รัฐสวัสดิการ' ที่มองว่าสุขภาพคือสิทธิ กับแนวคิด 'เสรีนิยมใหม่' ที่เน้นการลดภาระงบประมาณรัฐและให้ประชาชนร่วมรับผิดชอบค่าใช้จ่าย ซึ่งส่งผลต่อความมั่นคงทางสังคม",
-                  "size": "xs",
-                  "color": "#334155",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "separator",
-              "color": "#E2E8F0"
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "spacing": "xs",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "💡 เชื่อมโยงทฤษฎีการเรียนรู้",
-                  "weight": "bold",
-                  "size": "sm",
-                  "color": "#047857"
-                },
-                {
-                  "type": "text",
-                  "text": "แนวคิด: Experiential Learning, Reflection & Externalization/Articulation",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#0F172A",
-                  "wrap": true
-                },
-                {
-                  "type": "text",
-                  "text": "ประชาชนเรียนรู้ผ่าน 'ประสบการณ์ตรง' (Experiential) ในการใช้สิทธิบัตรทอง แล้วนำมา 'คิดใคร่ครวญ' (Reflection) ถึงผลกระทบจากร่างกฎหมายใหม่ ก่อนจะ 'ถ่ายทอด' (Articulation) ออกมาเป็นความเห็นคัดค้านหรือสนับสนุนในเวทีประชาพิจารณ์",
-                  "size": "xs",
-                  "color": "#334155",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "backgroundColor": "#F0FDF4",
-              "cornerRadius": "10px",
-              "paddingAll": "11px",
-              "spacing": "xs",
-              "margin": "sm",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "🎓 สรุปทฤษฎีเข้าใจไว (Direct Instruction)",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#166534"
-                },
-                {
-                  "type": "text",
-                  "text": "1) เรียนรู้จากประสบการณ์จริง | 2) วิเคราะห์การเปลี่ยนแปลงในข่าว | 3) สื่อสารความต้องการเพื่อรักษาสิทธิของตนเอง",
-                  "size": "xxs",
-                  "color": "#14532D",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "backgroundColor": "#FFFBEB",
-              "cornerRadius": "10px",
-              "paddingAll": "12px",
-              "spacing": "xs",
-              "margin": "sm",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "💬 คำถามชวนคิดวันนี้",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#B45309"
-                },
-                {
-                  "type": "text",
-                  "text": "การเพิ่มอำนาจให้ฝ่ายการเมืองควบคุมงบประมาณสุขภาพ จะช่วยให้ระบบมีประสิทธิภาพมากขึ้นหรือเสี่ยงต่อการถูกแทรกแซงมากกว่ากัน?",
-                  "size": "xs",
-                  "color": "#78350F",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "type": "box",
-          "layout": "vertical",
-          "paddingAll": "14px",
-          "spacing": "sm",
-          "backgroundColor": "#F8FAFC",
-          "contents": [
-            {
-              "type": "text",
-              "text": "📰 แหล่งอ้างอิง: BBC News ไทย",
-              "size": "xxs",
-              "color": "#64748B",
-              "wrap": true
-            },
-            {
-              "type": "button",
-              "style": "primary",
-              "color": "#2563EB",
-              "height": "sm",
-              "action": {
-                "type": "uri",
-                "label": "🔗 อ่านข่าวต้นฉบับ",
-                "uri": "https://www.bbc.com/thai/articles/c64ggz3eyv30o?at_medium=RSS&at_campaign=rss"
-              }
-            },
-            {
-              "type": "button",
-              "style": "secondary",
-              "height": "sm",
-              "action": {
-                "type": "uri",
-                "label": "🎓 อินโฟกราฟิกทฤษฎี",
-                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html"
-              }
-            }
-          ]
-        }
-      },
-      {
-        "type": "bubble",
-        "size": "mega",
-        "header": {
-          "type": "box",
-          "layout": "vertical",
-          "backgroundColor": "#0F766E",
-          "paddingAll": "18px",
-          "spacing": "sm",
-          "contents": [
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "justifyContent": "space-between",
-              "alignItems": "center",
-              "contents": [
-                {
-                  "type": "box",
-                  "layout": "vertical",
-                  "backgroundColor": "#CCFBF1",
-                  "cornerRadius": "20px",
-                  "paddingStart": "10px",
-                  "paddingEnd": "10px",
-                  "paddingTop": "4px",
-                  "paddingBottom": "4px",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "✊ การเคลื่อนไหวทางสังคม",
-                      "color": "#115E59",
-                      "size": "xs",
-                      "weight": "bold"
-                    }
-                  ]
-                },
-                {
-                  "type": "text",
-                  "text": "🌇 สรุปข่าวรอบเย็น",
-                  "color": "#E2E8F0",
-                  "size": "xxs",
-                  "align": "end"
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": "พม่า 6 ปีหลังรัฐประหาร สู่สภาวะ 'ว่างขนบ' เมื่อกองทัพคุมได้เพียงไข่แดง",
-              "color": "#FFFFFF",
-              "size": "md",
-              "weight": "bold",
-              "wrap": true,
-              "margin": "md"
-            }
-          ]
-        },
-        "body": {
-          "type": "box",
-          "layout": "vertical",
-          "paddingAll": "18px",
-          "spacing": "md",
-          "contents": [
-            {
-              "type": "box",
-              "layout": "vertical",
-              "spacing": "xs",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "📌 สรุปครบ 3 มิติ (เกิดอะไรขึ้น • ที่มา • ผลกระทบ)",
-                  "weight": "bold",
-                  "size": "sm",
-                  "color": "#1E293B"
-                },
-                {
-                  "type": "text",
-                  "text": "• [เกิดอะไรขึ้น]: สถานการณ์เมียนมาเข้าสู่ปีที่ 6 หลังรัฐประหาร กองทัพสูญเสียการควบคุมพื้นที่ชายแดนให้กลุ่มชาติพันธุ์ คุมได้เพียงพื้นที่ตอนกลาง (ไข่แดง) • [ต้นสายปลายเหตุ]: การต่อต้านที่ยืดเยื้อและการบริหารงานที่ล้มเหลวทำให้เกิดภาวะ 'ว่างขนบ' หรือรัฐที่ไม่สามารถใช้อำนาจปกครองได้เบ็ดเสร็จ • [ทำไมเรื่องนี้สำคัญ]: ส่งผลต่อความมั่นคงชายแดนไทยและการไหลทะลักของผู้อพยพ รวมถึงการค้ายาเสพติดและคอลเซ็นเตอร์ที่ใช้ช่องว่างของรัฐที่ล่มสลายเป็นฐานปฏิบัติการ",
-                  "size": "xs",
-                  "color": "#334155",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "separator",
-              "color": "#E2E8F0"
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "spacing": "xs",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "🔍 มองผ่านแว่นทฤษฎีสังคม",
-                  "weight": "bold",
-                  "size": "sm",
-                  "color": "#0D9488"
-                },
-                {
-                  "type": "text",
-                  "text": "ทฤษฎี: Failed State & Fragmented Sovereignty",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#0F172A",
-                  "wrap": true
-                },
-                {
-                  "type": "text",
-                  "text": "เมียนมากำลังกลายเป็นรัฐล้มเหลวที่อำนาจอธิปไตยแตกกระจาย (Fragmentation) การไม่มีศูนย์กลางอำนาจที่ชัดเจนทำให้การเจรจาสันติภาพทำได้ยาก และส่งผลกระทบเชิงลบต่อเศรษฐกิจและสังคมในระดับภูมิภาคอาเซียน",
-                  "size": "xs",
-                  "color": "#334155",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "separator",
-              "color": "#E2E8F0"
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "spacing": "xs",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "💡 เชื่อมโยงทฤษฎีการเรียนรู้",
-                  "weight": "bold",
-                  "size": "sm",
-                  "color": "#047857"
-                },
-                {
-                  "type": "text",
-                  "text": "แนวคิด: Connectivism & Ecological Systems Theory (Bronfenbrenner)",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#0F172A",
-                  "wrap": true
-                },
-                {
-                  "type": "text",
-                  "text": "การเรียนรู้ผ่านเครือข่ายดิจิทัล (Connectivism) ของกลุ่มต่อต้าน เชื่อมโยงกับระบบนิเวศ (Ecological) ตั้งแต่ระดับครอบครัวที่ถูกผลกระทบ ไปจนถึงระดับมหภาคอย่างการแทรกแซงจากมหาอำนาจที่หล่อหลอมการเคลื่อนไหวทางสังคมในพม่า",
-                  "size": "xs",
-                  "color": "#334155",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "backgroundColor": "#F0FDF4",
-              "cornerRadius": "10px",
-              "paddingAll": "11px",
-              "spacing": "xs",
-              "margin": "sm",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "🎓 สรุปทฤษฎีเข้าใจไว (Direct Instruction)",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#166534"
-                },
-                {
-                  "type": "text",
-                  "text": "1) มองความเชื่อมโยงของข้อมูลในเครือข่าย | 2) เห็นความสัมพันธ์จากระดับท้องถิ่นสู่ระดับโลกในข่าว | 3) ปรับตัวรับมือผลกระทบข้ามพรมแดน",
-                  "size": "xxs",
-                  "color": "#14532D",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "backgroundColor": "#FFFBEB",
-              "cornerRadius": "10px",
-              "paddingAll": "12px",
-              "spacing": "xs",
-              "margin": "sm",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "💬 คำถามชวนคิดวันนี้",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#B45309"
-                },
-                {
-                  "type": "text",
-                  "text": "ในโลกที่ข้อมูลเชื่อมถึงกัน การล่มสลายของสถาบันการเมืองในประเทศเพื่อนบ้านส่งผลกระทบต่อ 'ระบบนิเวศ' การใช้ชีวิตของคุณอย่างไร?",
-                  "size": "xs",
-                  "color": "#78350F",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "type": "box",
-          "layout": "vertical",
-          "paddingAll": "14px",
-          "spacing": "sm",
-          "backgroundColor": "#F8FAFC",
-          "contents": [
-            {
-              "type": "text",
-              "text": "📰 แหล่งอ้างอิง: ประชาไท (สิทธิมนุษยชน/สังคม)",
-              "size": "xxs",
-              "color": "#64748B",
-              "wrap": true
-            },
-            {
-              "type": "button",
-              "style": "primary",
-              "color": "#0D9488",
-              "height": "sm",
-              "action": {
-                "type": "uri",
-                "label": "🔗 อ่านข่าวต้นฉบับ",
-                "uri": "https://prachatai.com/journal/2026/12/119909"
-              }
-            },
-            {
-              "type": "button",
-              "style": "secondary",
-              "height": "sm",
-              "action": {
-                "type": "uri",
-                "label": "🎓 อินโฟกราฟิกทฤษฎี",
-                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html"
-              }
-            }
-          ]
-        }
-      },
-      {
-        "type": "bubble",
-        "size": "mega",
-        "header": {
-          "type": "box",
-          "layout": "vertical",
-          "backgroundColor": "#7C2D12",
-          "paddingAll": "18px",
-          "spacing": "sm",
-          "contents": [
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "justifyContent": "space-between",
-              "alignItems": "center",
-              "contents": [
-                {
-                  "type": "box",
-                  "layout": "vertical",
-                  "backgroundColor": "#FFEDD5",
-                  "cornerRadius": "20px",
-                  "paddingStart": "10px",
-                  "paddingEnd": "10px",
-                  "paddingTop": "4px",
-                  "paddingBottom": "4px",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "🌍 ข่าวสำคัญของโลก",
-                      "color": "#9A3412",
-                      "size": "xs",
-                      "weight": "bold"
-                    }
-                  ]
-                },
-                {
-                  "type": "text",
-                  "text": "🌇 สรุปข่าวรอบเย็น",
-                  "color": "#E2E8F0",
-                  "size": "xxs",
-                  "align": "end"
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": "สหรัฐฯ จับตาคิวบาไร้เสถียรภาพ หลังทูตชี้ระบอบสั่นคลอนเสี่ยงถูกโจมตี",
-              "color": "#FFFFFF",
-              "size": "md",
-              "weight": "bold",
-              "wrap": true,
-              "margin": "md"
-            }
-          ]
-        },
-        "body": {
-          "type": "box",
-          "layout": "vertical",
-          "paddingAll": "18px",
-          "spacing": "md",
-          "contents": [
-            {
-              "type": "box",
-              "layout": "vertical",
-              "spacing": "xs",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "📌 สรุปครบ 3 มิติ (เกิดอะไรขึ้น • ที่มา • ผลกระทบ)",
-                  "weight": "bold",
-                  "size": "sm",
-                  "color": "#1E293B"
-                },
-                {
-                  "type": "text",
-                  "text": "• [เกิดอะไรขึ้น]: ไมค์ วอลทซ์ ทูตสหรัฐฯ ประจำ UN ระบุระบอบการปกครองคิวบากำลังสั่นคลอนอย่างหนัก ท่ามกลางกระแสคาดการณ์ว่าสหรัฐฯ อาจใช้กำลังทหารหรือมาตรการขั้นเด็ดขาด • [ต้นสายปลายเหตุ]: คิวบาเผชิญวิกฤตพลังงานและเศรษฐกิจที่เลวร้ายที่สุดในรอบหลายทศวรรษ ประกอบกับการเปลี่ยนผ่านนโยบายต่างประเทศของสหรัฐฯ ที่เน้นความแข็งกร้าวมากขึ้น • [ทำไมเรื่องนี้สำคัญ]: หากคิวบาเกิดการเปลี่ยนแปลงระบอบปกครองหรือเกิดสงคราม จะส่งผลต่อความมั่นคงในภูมิภาคอเมริกาเหนือและอาจนำไปสู่วิกฤตผู้อพยพครั้งใหญ่",
-                  "size": "xs",
-                  "color": "#334155",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "separator",
-              "color": "#E2E8F0"
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "spacing": "xs",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "🔍 มองผ่านแว่นทฤษฎีสังคม",
-                  "weight": "bold",
-                  "size": "sm",
-                  "color": "#EA580C"
-                },
-                {
-                  "type": "text",
-                  "text": "ทฤษฎี: Hegemonic Stability & Realpolitik",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#0F172A",
-                  "wrap": true
-                },
-                {
-                  "type": "text",
-                  "text": "การส่งสัญญาณของสหรัฐฯ เป็นการใช้ 'อำนาจนำ' เพื่อกดดันรัฐที่เห็นต่างในช่วงที่อ่อนแอที่สุด สะท้อนการเมืองเชิงอำนาจ (Realpolitik) ที่คำนึงถึงผลประโยชน์และความมั่นคงของตนเองเป็นที่ตั้ง",
-                  "size": "xs",
-                  "color": "#334155",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "separator",
-              "color": "#E2E8F0"
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "spacing": "xs",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "💡 เชื่อมโยงทฤษฎีการเรียนรู้",
-                  "weight": "bold",
-                  "size": "sm",
-                  "color": "#047857"
-                },
-                {
-                  "type": "text",
-                  "text": "แนวคิด: Behaviorism, Perception & Memory (Stimulus/Reinforcement & Encoding/Retrieval)",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#0F172A",
-                  "wrap": true
-                },
-                {
-                  "type": "text",
-                  "text": "คำกล่าวของทูตสหรัฐฯ ทำหน้าที่เป็น 'สิ่งเร้า' (Stimulus) ที่กระตุ้นการ 'รับรู้' (Perception) ของชาวโลกผ่าน 'ความทรงจำ' (Memory) เกี่ยวกับสงครามเย็น ทำให้เกิดการตีความว่าความขัดแย้งกำลังจะปะทุขึ้นอีกครั้ง",
-                  "size": "xs",
-                  "color": "#334155",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "backgroundColor": "#F0FDF4",
-              "cornerRadius": "10px",
-              "paddingAll": "11px",
-              "spacing": "xs",
-              "margin": "sm",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "🎓 สรุปทฤษฎีเข้าใจไว (Direct Instruction)",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#166534"
-                },
-                {
-                  "type": "text",
-                  "text": "1) รับรู้สิ่งเร้าจากข่าว | 2) ดึงข้อมูลจากความจำในอดีตมาเทียบเคียง | 3) วิเคราะห์พฤติกรรมของรัฐเพื่อคาดการณ์สถานการณ์ในอนาคต",
-                  "size": "xxs",
-                  "color": "#14532D",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            },
-            {
-              "type": "box",
-              "layout": "vertical",
-              "backgroundColor": "#FFFBEB",
-              "cornerRadius": "10px",
-              "paddingAll": "12px",
-              "spacing": "xs",
-              "margin": "sm",
-              "contents": [
-                {
-                  "type": "text",
-                  "text": "💬 คำถามชวนคิดวันนี้",
-                  "weight": "bold",
-                  "size": "xs",
-                  "color": "#B45309"
-                },
-                {
-                  "type": "text",
-                  "text": "ประวัติศาสตร์ซ้ำรอยเสมอหรือไม่? เราจะใช้บทเรียนจากอดีตมาป้องกันความขัดแย้งในปัจจุบันได้อย่างไร?",
-                  "size": "xs",
-                  "color": "#78350F",
-                  "wrap": true,
-                  "lineSpacing": "4px"
-                }
-              ]
-            }
-          ]
-        },
-        "footer": {
-          "type": "box",
-          "layout": "vertical",
-          "paddingAll": "14px",
-          "spacing": "sm",
-          "backgroundColor": "#F8FAFC",
-          "contents": [
-            {
-              "type": "text",
-              "text": "📰 แหล่งอ้างอิง: TNN Thailand (ข่าวต่างประเทศ (สำนักข่าวไทย))",
-              "size": "xxs",
-              "color": "#64748B",
-              "wrap": true
-            },
-            {
-              "type": "button",
-              "style": "primary",
-              "color": "#EA580C",
-              "height": "sm",
-              "action": {
-                "type": "uri",
-                "label": "🔗 อ่านข่าวต้นฉบับ",
-                "uri": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GTWxsRERuLVBKYzJhdFkxOXI4ZXhHM2tWdkJqVjZ1ZHpyMGM3QlJOcWhOMUJvRlZ5aFhBaHVtTGNmT1A0YzZLOWxtaHM3TS0xOUVz?oc=5"
-              }
-            },
-            {
-              "type": "button",
-              "style": "secondary",
-              "height": "sm",
-              "action": {
-                "type": "uri",
-                "label": "🎓 อินโฟกราฟิกทฤษฎี",
-                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html"
-              }
-            }
-          ]
-        }
-      },
-      {
-        "type": "bubble",
-        "size": "mega",
-        "header": {
-          "type": "box",
-          "layout": "vertical",
-          "backgroundColor": "#311068",
-          "paddingAll": "18px",
-          "spacing": "sm",
-          "contents": [
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "justifyContent": "space-between",
-              "alignItems": "center",
-              "contents": [
-                {
-                  "type": "box",
-                  "layout": "vertical",
-                  "backgroundColor": "#FEF3C7",
-                  "cornerRadius": "20px",
-                  "paddingStart": "10px",
-                  "paddingEnd": "10px",
-                  "paddingTop": "4px",
-                  "paddingBottom": "4px",
-                  "contents": [
-                    {
-                      "type": "text",
-                      "text": "🎓 KNOWLEDGE HUB",
-                      "color": "#B45309",
-                      "size": "xs",
-                      "weight": "bold"
-                    }
-                  ]
-                },
-                {
-                  "type": "text",
-                  "text": "📊 อินโฟกราฟิกเจาะลึก",
-                  "color": "#E2E8F0",
-                  "size": "xxs",
-                  "align": "end"
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": "คลังสรุปทฤษฎีการเรียนรู้ & แว่นสังคมวิทยาเชิงวิพากษ์",
-              "color": "#FFFFFF",
-              "size": "md",
-              "weight": "bold",
-              "wrap": true,
-              "margin": "md"
-            }
-          ]
-        },
-        "body": {
-          "type": "box",
-          "layout": "vertical",
-          "paddingAll": "18px",
-          "spacing": "sm",
-          "contents": [
-            {
-              "type": "text",
-              "text": "เลือกกดหัวข้อทฤษฎีด้านล่างเพื่อเปิดอ่านสรุปแบบเจาะลึกพร้อมภาพอินโฟกราฟิกเปรียบเทียบได้เลยครับ:",
-              "size": "xs",
-              "color": "#334155",
-              "wrap": true,
-              "margin": "none"
-            },
-            {
-              "type": "button",
-              "style": "primary",
-              "color": "#059669",
-              "height": "sm",
-              "margin": "md",
-              "action": {
-                "type": "uri",
-                "label": "📈 หุ้น ทองคำ น้ำมัน & กราฟ",
-                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/markets.html"
-              }
-            },
-            {
-              "type": "button",
-              "style": "primary",
-              "color": "#4C1D95",
-              "height": "sm",
-              "margin": "sm",
-              "action": {
-                "type": "uri",
-                "label": "🎓 เปิดคลังอินโฟกราฟิก",
-                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html"
-              }
-            },
-            {
-              "type": "button",
-              "style": "primary",
-              "color": "#1E3A8A",
-              "height": "sm",
-              "margin": "sm",
-              "action": {
-                "type": "uri",
-                "label": "📰 ค้นหาข่าวย้อนหลัง",
-                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/index.html"
-              }
-            },
-            {
-              "type": "separator",
-              "margin": "md",
-              "color": "#E2E8F0"
-            },
-            {
-              "type": "button",
-              "style": "secondary",
-              "height": "sm",
-              "margin": "md",
-              "action": {
-                "type": "uri",
-                "label": "🎯 Direct Instruction",
-                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html#direct_instruction"
-              }
-            },
-            {
-              "type": "button",
-              "style": "secondary",
-              "height": "sm",
-              "margin": "sm",
-              "action": {
-                "type": "uri",
-                "label": "🪜 ความสนใจ 4 ระยะ",
-                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html#interest_4_phases"
-              }
-            },
-            {
-              "type": "button",
-              "style": "secondary",
-              "height": "sm",
-              "margin": "sm",
-              "action": {
-                "type": "uri",
-                "label": "🧠 Piaget & Vygotsky",
-                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html#constructivism"
-              }
-            },
-            {
-              "type": "button",
-              "style": "secondary",
-              "height": "sm",
-              "margin": "sm",
-              "action": {
-                "type": "uri",
-                "label": "🎨 ตาราง 8 มิติเรียนรู้",
-                "uri": "https://napatsakorndel-afk.github.io/line-oa-news/theories.html#concrete_to_abstract"
-              }
-            }
-          ]
-        }
-      }
-    ]
+      ]
+    }
   }
-}
+]

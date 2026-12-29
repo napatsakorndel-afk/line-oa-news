@@ -1,5 +1,47 @@
 [
   {
+    "id": "voc-1798509917705-1",
+    "word": "precision strike",
+    "phonetic": "/prɪˈsɪʒ.ən straɪk/",
+    "pos": "n.",
+    "thai": "การโจมตีอย่างแม่นยำ",
+    "meaning_th": "การใช้อาวุธนำวิถีโจมตีเป้าหมายเฉพาะเจาะจงเพื่อลดความเสียหายข้างเคียง",
+    "example_en": "The U.S. launched a precision strike on military targets in Cuba.",
+    "example_th": "สหรัฐฯ เปิดฉากโจมตีอย่างแม่นยำไปยังเป้าหมายทางทหารในคิวบา",
+    "news_topic": "world_news",
+    "date_label": "2026-12-29",
+    "edition": "morning",
+    "created_at": "2026-12-29T02:05:17.705Z"
+  },
+  {
+    "id": "voc-1798509917705-2",
+    "word": "scaffolding",
+    "phonetic": "/ˈskæf.əl.dɪŋ/",
+    "pos": "n.",
+    "thai": "นั่งร้านทางปัญญา",
+    "meaning_th": "การให้ความช่วยเหลือชั่วคราวเพื่อให้ผู้เรียนก้าวข้ามขีดความสามารถเดิม",
+    "example_en": "Cybersecurity measures act as scaffolding for digital education systems.",
+    "example_th": "มาตรการความปลอดภัยทางไซเบอร์ทำหน้าที่เป็นนั่งร้านสนับสนุนระบบการศึกษาดิจิทัล",
+    "news_topic": "education_learning",
+    "date_label": "2026-12-29",
+    "edition": "morning",
+    "created_at": "2026-12-29T02:05:17.705Z"
+  },
+  {
+    "id": "voc-1798509917705-3",
+    "word": "volatility",
+    "phonetic": "/ˌvɒl.əˈtɪl.ə.ti/",
+    "pos": "n.",
+    "thai": "ความผันผวน",
+    "meaning_th": "ภาวะที่ราคาสินทรัพย์หรือสถานการณ์เปลี่ยนแปลงอย่างรวดเร็วและรุนแรง",
+    "example_en": "The gold market experienced high volatility after the news of the strike.",
+    "example_th": "ตลาดทองคำเผชิญความผันผวนสูงหลังจากข่าวการโจมตี",
+    "news_topic": "finance_economy",
+    "date_label": "2026-12-29",
+    "edition": "morning",
+    "created_at": "2026-12-29T02:05:17.705Z"
+  },
+  {
     "id": "voc-1798375808552-1",
     "word": "volatile",
     "phonetic": "/ˈvɒl.ə.taɪl/",
@@ -96,20 +138,6 @@
     "date_label": "2026-12-26",
     "edition": "evening",
     "created_at": "2026-12-27T12:49:29.419Z"
-  },
-  {
-    "word": "volatility",
-    "phonetic": "/ˌvɒl.əˈtɪl.ə.ti/",
-    "pos": "n.",
-    "thai": "ความผันผวนของราคา",
-    "meaning_th": "ระดับการเหวี่ยงขึ้น–ลงอย่างรวดเร็วของหุ้น ทองคำ น้ำมัน หรือค่าเงิน",
-    "example_en": "Risk management matters most during high market volatility.",
-    "example_th": "การบริหารความเสี่ยงสำคัญที่สุดในช่วงตลาดผันผวนสูง",
-    "news_topic": "finance_economy",
-    "id": "seed-volatility",
-    "date_label": "2026-12-26",
-    "edition": "evening",
-    "created_at": "2026-12-27T12:49:29.420Z"
   },
   {
     "word": "liquidity",
