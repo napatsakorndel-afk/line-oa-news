@@ -1,5 +1,47 @@
 [
   {
+    "id": "voc-1798588545386-1",
+    "word": "incentive",
+    "phonetic": "/ɪnˈsentɪv/",
+    "pos": "n.",
+    "thai": "สิ่งจูงใจ",
+    "meaning_th": "ปัจจัยหรือรางวัลที่กระตุ้นให้เกิดการกระทำหรือการตัดสินใจในทิศทางที่ต้องการ",
+    "example_en": "The government is considering tax incentives to encourage individual stock investment.",
+    "example_th": "รัฐบาลกำลังพิจารณาสิ่งจูงใจทางภาษีเพื่อกระตุ้นการลงทุนในหุ้นรายตัวของบุคคลธรรมดา",
+    "news_topic": "finance_economy",
+    "date_label": "2026-12-30",
+    "edition": "morning",
+    "created_at": "2026-12-29T23:55:45.386Z"
+  },
+  {
+    "id": "voc-1798588545386-2",
+    "word": "sovereignty",
+    "phonetic": "/ˈsɒvrənti/",
+    "pos": "n.",
+    "thai": "อธิปไตย",
+    "meaning_th": "อำนาจสูงสุดในการปกครองตนเองของรัฐหรือประเทศ",
+    "example_en": "North Korea condemned the US for violating Cuba's sovereignty.",
+    "example_th": "เกาหลีเหนือประณามสหรัฐฯ ฐานละเมิดอธิปไตยของคิวบา",
+    "news_topic": "world_news",
+    "date_label": "2026-12-30",
+    "edition": "morning",
+    "created_at": "2026-12-29T23:55:45.386Z"
+  },
+  {
+    "id": "voc-1798588545386-3",
+    "word": "transparency",
+    "phonetic": "/trænsˈpærənsi/",
+    "pos": "n.",
+    "thai": "ความโปร่งใส",
+    "meaning_th": "ลักษณะที่สามารถตรวจสอบได้และไม่มีความลับซ่อนเร้น",
+    "example_en": "Senators filed a petition to the Supreme Court to ensure transparency in the election process.",
+    "example_th": "สมาชิกวุฒิสภายื่นคำร้องต่อศาลฎีกาเพื่อให้แน่ใจว่ามีความโปร่งใสในกระบวนการเลือกตั้ง",
+    "news_topic": "thai_politics",
+    "date_label": "2026-12-30",
+    "edition": "morning",
+    "created_at": "2026-12-29T23:55:45.386Z"
+  },
+  {
     "id": "voc-1798509917705-1",
     "word": "precision strike",
     "phonetic": "/prɪˈsɪʒ.ən straɪk/",

@@ -33,7 +33,13 @@
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNTWhVSUdCd0FiaEFUZDdlem1mSEVLV3Boa2tBRWJVU1VWbXp1d2tEeDcxYmExakc2X2U3aFFsQ3V2Y3ZWeU5UYjhEcWc?oc=5",
     "https://www.bbc.com/thai/articles/cr0jjn5l10qeo?at_medium=RSS&at_campaign=rss",
     "https://prachatai.com/journal/2026/12/119882",
-    "https://www.bbc.com/thai/articles/cv1jjg2lyx49o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.com/thai/articles/cv1jjg2lyx49o?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMi0gVBVV95cUxNTnlvelZSTkxqZWxPRkp3cTJEYkxSVWNmU2RQb3pyZDc2Nnh0cWJ1NllSUkJHZk9ucmJoejB5bmZ6UzBhZFVnb2kweFhRRHJQd2xDRDM1Z01XOWd2SXJsQnZBYlBESHYwbERMYmNNUzl1dXNVTHBVbThNSW9Kc1NTMXk4NXFVdDlOaFhSbXE4c2N3S3JaREJfS3V5VW5Hei12TU1QdTNuMHVWNjM4Y09WUEtyRFZLcmJqVHZVSTdCZlh6d2NqNEZkNUJzMU5HQThQam5yZnMtSkxEcEpiLVZibENJZTgzNFlRS3gwTjBMQk1WSEsyZ0dpbTU2aV92ei1rNWdlX3NIZ3ZZWjJ0aFNTRC1QU3RKUFpZMHpFeXBKWFFVR2h1WFBnZGJCOU5WbXhaY2g2UUNCdXhrejhZM1hLdjlZLUZhalNIZk1LZ1pPUzRIMFJlTXc",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaGdnOVdPSGdzMllPUGF0ZmloWTBGMXJZSU1VRjN6MGxPWWdGNlZCYlRlaVduYmlqaEN6bTg1WC1lMW42dnlRa2UteUZtSHJ3OFZENGRRMHhUa1EzTVJBWl9UWnZBREdneTB5WlhtRFNHWTM2X3ZoSDZ4cHYtQ3BKS0pJaWRmTTQ5Ny1j?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mb1Q0T3NBUGVNZFp5OGtFeXhvbzhFQU1HWHhIU3U0dHNSYUoyYWdRN2ZIUXpRcTlwVGZwSVdSTTNaMmpJZlpyRGxKTGxQLWlMNXVlQ0JtWXNGbUp5NFc2RUpWVS1yX2YwaWVPT1FIWTByZXktQ1E?oc=5",
+    "https://www.bbc.com/thai/articles/cvx22908ppdno?at_medium=RSS&at_campaign=rss",
+    "https://prachatai.com/journal/2026/12/119933",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oUlFYZWtwbUp2bFd3dkZNTnR1UFg0TU5WSTNNYk4xNDZ3V3BuWURHY2JjNEYtQ2VUR2Rkekh0a0l5YnlaZGJMb0xsSnBvSl94SGstbUszM2NzelRiajVVV09FOVA?oc=5"
   ],
   "used_titles": [
     "📖“อ่านในสิ่งที่คุณรัก แล้วคุณจะรักการอ่าน” รองผู้ว่าฯ ศานนท์ ย้ำ กทม. ส่งเสริมการเรียนรู้นอกหน้าจอ เปิดโอกาสให้เด็กเลือกหนังสือที่ตรงใจ “ทุกวันนี้ต้องยอมรับว่าการใช้หน้าจอของเด็ก ๆ เป็นความท้าทายสำคัญ เพราะแย่งเวลาจากการอ่านหนังสือ ปัญหานี้ไม่ได้เกิดขึ้นเฉพาะในประเทศไทย แต่หล",
@@ -69,19 +75,26 @@
     "ม.แอริโซนาถูกแฮกปิดระบบสื่อสารทั่วองค์กร สะท้อนวิกฤตความปลอดภัยไซเบอร์ในสถานศึกษา",
     "ศาลฎีการับฟ้องคดีทุจริตเลือก สว. สั่ง 25 สมาชิกวุฒิสภาหยุดปฏิบัติหน้าที่ทันที",
     "ผู้ใหญ่ซิ้ม วัย 75 ปี ปักหลักสู้ 28 ปี ปกป้องสระบุรีจากสมรภูมิกากขยะอุตสาหกรรม",
-    "สหรัฐฯ เปิดฉากโจมตีคิวบาด้วยขีปนาวุธแม่นยำ ทำลายฐานโดรนและโครงการอาวุธ"
+    "สหรัฐฯ เปิดฉากโจมตีคิวบาด้วยขีปนาวุธแม่นยำ ทำลายฐานโดรนและโครงการอาวุธ",
+    "คลังเล็งขยายวงเงิน THISA เป็น 1 ล้านบาท หนุนรายย่อยลงทุนหุ้นรายตัวสร้างแรงจูงใจออม",
+    "Stanford แจกคอร์สสร้าง AI Agents ฟรี 19 บทเรียน มุ่งปั้นนักพัฒนาสู้ศึกเทคโนโลยีปี 2027",
+    "ศอ.บต. ผนึกจีนเปิดประตูการศึกษานานาชาติ เตรียมเยาวชนชายแดนใต้ชิงทุนเรียนต่อต่างประเทศ",
+    "เปิดตัว 2 สว. ผู้กล้ายื่นศาลฎีกาตรวจสอบคดีโกงเลือกตั้ง มุ่งทวงคืนความโปร่งใสให้สภาสูง",
+    "แลนด์บริดจ์คืนชีพในชื่อใหม่! รัฐเดินหน้าโครงการย่อยท่ามกลางเสียงต้านจากคนพื้นที่ระนอง",
+    "รัสเซียรีดภาษีคริปโต 22% พร้อมยกเว้น VAT หวังดัน USDT เป็นตัวกลางหลักสู้ศึกคว่ำบาตร"
   ],
   "last_theory_ids": [
-    "piaget_constructivism",
-    "vygotsky_scaffolding",
-    "concrete_to_abstract",
+    "externalization_reflection",
+    "connectivism_ecological",
+    "behaviorism_perception_memory",
     "direct_instruction",
     "interest_4_phases"
   ],
   "sent_slots": [
     "2026-11-01_morning",
-    "2026-12-29_morning"
+    "2026-12-29_morning",
+    "2026-12-30_morning"
   ],
-  "run_count": 7,
-  "updated_at": "2026-12-29T02:05:18.795Z"
+  "run_count": 8,
+  "updated_at": "2026-12-29T23:55:46.055Z"
 }
