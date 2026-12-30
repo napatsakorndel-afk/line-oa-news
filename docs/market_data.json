@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T23:55:14.576Z",
-  "updated_label_th": "2026-12-30 06:55 น.",
+  "updated_at": "2026-12-30T13:11:38.613Z",
+  "updated_label_th": "2026-12-30 20:11 น.",
   "source": "Yahoo Finance (Delayed Public Feed)",
   "quotes": [
     {
@@ -9,13 +9,13 @@
       "label": "หุ้นไทย (SET)",
       "group": "index",
       "unit": "จุด",
-      "price": 1485.83,
-      "prevClose": 1468.94,
-      "change": 16.89,
-      "changePct": 1.15,
+      "price": 1487.13,
+      "prevClose": 1485.83,
+      "change": 1.3,
+      "changePct": 0.09,
       "currency": "THB",
       "sparkline": [
-        1485.83
+        1487.13
       ]
     },
     {
@@ -62,16 +62,16 @@
       "label": "ทองคำโลก (Gold)",
       "group": "commodity",
       "unit": "USD/oz",
-      "price": 3551,
-      "prevClose": 3603.1,
-      "change": -52.1,
-      "changePct": -1.45,
+      "price": 3535.5,
+      "prevClose": 3564.2,
+      "change": -28.7,
+      "changePct": -0.81,
       "currency": "USD",
       "sparkline": [
-        3618.6,
         3646.7,
         3603.1,
-        3551
+        3564.2,
+        3535.5
       ]
     },
     {
@@ -80,16 +80,16 @@
       "label": "น้ำมันดิบ Brent",
       "group": "commodity",
       "unit": "USD/bbl",
-      "price": 86.8,
-      "prevClose": 90.15,
-      "change": -3.35,
-      "changePct": -3.72,
+      "price": 85.22,
+      "prevClose": 89.37,
+      "change": -4.15,
+      "changePct": -4.64,
       "currency": "USD",
       "sparkline": [
-        90.65,
         90.8,
         90.15,
-        86.8
+        89.37,
+        85.22
       ]
     },
     {
@@ -98,16 +98,16 @@
       "label": "ดอลลาร์/บาท",
       "group": "fx_crypto",
       "unit": "บาท",
-      "price": 33.97,
-      "prevClose": 33.9,
-      "change": 0.07,
-      "changePct": 0.21,
+      "price": 33.98,
+      "prevClose": 34.02,
+      "change": -0.04,
+      "changePct": -0.12,
       "currency": "THB",
       "sparkline": [
         34.04,
-        34.04,
         33.9,
-        33.97
+        34.02,
+        33.98
       ]
     },
     {
@@ -116,17 +116,17 @@
       "label": "บิตคอยน์ (BTC)",
       "group": "fx_crypto",
       "unit": "USD",
-      "price": 48025.02,
-      "prevClose": 48965.03,
-      "change": -940.01,
-      "changePct": -1.92,
+      "price": 48537.58,
+      "prevClose": 48033.08,
+      "change": 504.5,
+      "changePct": 1.05,
       "currency": "USD",
       "sparkline": [
-        49856.13,
         49297.64,
         49236.99,
         48965.03,
-        48025.02
+        48033.08,
+        48537.58
       ]
     },
     {
@@ -173,17 +173,17 @@
       "label": "ปตท. (SET)",
       "group": "stock",
       "unit": "บาท",
-      "price": 38.8,
-      "prevClose": 38.2,
-      "change": 0.6,
-      "changePct": 1.57,
+      "price": 38.7,
+      "prevClose": 38.8,
+      "change": -0.1,
+      "changePct": -0.26,
       "currency": "THB",
       "sparkline": [
-        38.2,
         38,
         38.1,
         38.2,
-        38.8
+        38.8,
+        38.7
       ]
     },
     {
@@ -192,17 +192,17 @@
       "label": "เดลต้าฯ (SET)",
       "group": "stock",
       "unit": "บาท",
-      "price": 192,
-      "prevClose": 191,
-      "change": 1,
-      "changePct": 0.52,
+      "price": 195.5,
+      "prevClose": 192,
+      "change": 3.5,
+      "changePct": 1.82,
       "currency": "THB",
       "sparkline": [
-        178.5,
         183.5,
         190,
         191,
-        192
+        192,
+        195.5
       ]
     },
     {
@@ -211,17 +211,17 @@
       "label": "ซีพีออลล์ (SET)",
       "group": "stock",
       "unit": "บาท",
-      "price": 51.75,
-      "prevClose": 50.75,
-      "change": 1,
-      "changePct": 1.97,
+      "price": 51,
+      "prevClose": 51.75,
+      "change": -0.75,
+      "changePct": -1.45,
       "currency": "THB",
       "sparkline": [
-        50.75,
         51,
         50.75,
         50.75,
-        51.75
+        51.75,
+        51
       ]
     }
   ]
