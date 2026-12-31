@@ -1,5 +1,47 @@
 [
   {
+    "id": "voc-1798761236927-1",
+    "word": "volatile",
+    "phonetic": "/ˈvɒlətaɪl/",
+    "pos": "adj.",
+    "thai": "ผันผวน",
+    "meaning_th": "สภาวะที่เปลี่ยนแปลงอย่างรวดเร็วและคาดเดาได้ยาก มักใช้กับราคาสินทรัพย์หรือสถานการณ์การเมือง",
+    "example_en": "The gold market remained volatile with prices fluctuating 35 times in a single day.",
+    "example_th": "ตลาดทองคำยังคงผันผวนโดยมีการเปลี่ยนแปลงราคาถึง 35 ครั้งในวันเดียว",
+    "news_topic": "finance_economy",
+    "date_label": "2027-01-01",
+    "edition": "morning",
+    "created_at": "2026-12-31T23:53:56.927Z"
+  },
+  {
+    "id": "voc-1798761236927-2",
+    "word": "vulnerability",
+    "phonetic": "/ˌvʌlnərəˈbɪləti/",
+    "pos": "n.",
+    "thai": "ความเปราะบาง",
+    "meaning_th": "จุดอ่อนหรือช่องโหว่ที่อาจถูกโจมตีหรือทำให้เกิดความเสียหายได้ง่าย",
+    "example_en": "Gen Z's reliance on AI raises concerns about cognitive vulnerability.",
+    "example_th": "การพึ่งพา AI ของ Gen Z ทำให้เกิดความกังวลเกี่ยวกับความเปราะบางทางปัญญา",
+    "news_topic": "tech_ai",
+    "date_label": "2027-01-01",
+    "edition": "morning",
+    "created_at": "2026-12-31T23:53:56.927Z"
+  },
+  {
+    "id": "voc-1798761236927-3",
+    "word": "consensus",
+    "phonetic": "/kənˈsensəs/",
+    "pos": "n.",
+    "thai": "ฉันทามติ",
+    "meaning_th": "ความเห็นพ้องต้องกันของคนส่วนใหญ่ในกลุ่มหรือสังคม",
+    "example_en": "Political analysts are seeking a consensus on the key trends for 2026.",
+    "example_th": "นักวิเคราะห์การเมืองกำลังแสวงหาฉันทามติเกี่ยวกับแนวโน้มสำคัญในปี 2569",
+    "news_topic": "thai_politics",
+    "date_label": "2027-01-01",
+    "edition": "morning",
+    "created_at": "2026-12-31T23:53:56.927Z"
+  },
+  {
     "id": "voc-1798723805805-1",
     "word": "dividend",
     "phonetic": "/ˈdɪvɪdend/",
@@ -166,20 +208,6 @@
     "date_label": "2026-12-29",
     "edition": "morning",
     "created_at": "2026-12-29T02:05:17.705Z"
-  },
-  {
-    "id": "voc-1798375808552-1",
-    "word": "volatile",
-    "phonetic": "/ˈvɒl.ə.taɪl/",
-    "pos": "adj.",
-    "thai": "ผันผวน",
-    "meaning_th": "สถานการณ์ที่เปลี่ยนแปลงอย่างรวดเร็วและคาดเดาได้ยาก มักใช้กับราคาสินทรัพย์หรือสถานการณ์การเมือง",
-    "example_en": "The gold market remains volatile as investors react to global economic shifts.",
-    "example_th": "ตลาดทองคำยังคงผันผวนขณะที่นักลงทุนตอบสนองต่อการเปลี่ยนแปลงทางเศรษฐกิจโลก",
-    "news_topic": "finance_economy",
-    "date_label": "2026-12-27",
-    "edition": "evening",
-    "created_at": "2026-12-27T12:50:08.552Z"
   },
   {
     "id": "voc-1798375808552-2",
@@ -373,20 +401,6 @@
     "example_th": "เงินอุดหนุนพลังงานช่วยลดภาระค่าไฟค่าน้ำมันของครัวเรือน",
     "news_topic": "thai_politics",
     "id": "seed-subsidy",
-    "date_label": "2026-12-26",
-    "edition": "evening",
-    "created_at": "2026-12-27T12:49:29.420Z"
-  },
-  {
-    "word": "consensus",
-    "phonetic": "/kənˈsen.səs/",
-    "pos": "n.",
-    "thai": "ฉันทามติ / ความเห็นพ้อง",
-    "meaning_th": "ข้อตกลงที่หลายฝ่ายยอมรับร่วมกันหลังการหารือ",
-    "example_en": "The committee struggled to reach a consensus on the policy.",
-    "example_th": "คณะกรรมการพยายามอย่างหนักเพื่อหาฉันทามติในนโยบายนี้",
-    "news_topic": "social_movement",
-    "id": "seed-consensus",
     "date_label": "2026-12-26",
     "edition": "evening",
     "created_at": "2026-12-27T12:49:29.420Z"

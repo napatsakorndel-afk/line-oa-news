@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T13:29:33.628Z",
-  "updated_label_th": "2026-12-31 20:29 น.",
+  "updated_at": "2026-12-31T23:53:27.660Z",
+  "updated_label_th": "2027-01-01 06:53 น.",
   "source": "Yahoo Finance (Delayed Public Feed)",
   "quotes": [
     {
@@ -24,17 +24,17 @@
       "label": "หุ้นสหรัฐ (S&P 500)",
       "group": "index",
       "unit": "จุด",
-      "price": 7331.44,
-      "prevClose": 7393.4,
-      "change": -61.96,
-      "changePct": -0.84,
+      "price": 7265.61,
+      "prevClose": 7331.44,
+      "change": -65.83,
+      "changePct": -0.9,
       "currency": "USD",
       "sparkline": [
-        7378.44,
         7430.93,
         7418.97,
         7393.4,
-        7331.44
+        7331.44,
+        7265.61
       ]
     },
     {
@@ -43,17 +43,17 @@
       "label": "หุ้นเทค (NASDAQ)",
       "group": "index",
       "unit": "จุด",
-      "price": 24729.82,
-      "prevClose": 24936.33,
-      "change": -206.51,
-      "changePct": -0.83,
+      "price": 24493.17,
+      "prevClose": 24729.82,
+      "change": -236.65,
+      "changePct": -0.96,
       "currency": "USD",
       "sparkline": [
-        25028.96,
         25187.15,
         25090.63,
         24936.33,
-        24729.82
+        24729.82,
+        24493.17
       ]
     },
     {
@@ -62,10 +62,10 @@
       "label": "ทองคำโลก (Gold)",
       "group": "commodity",
       "unit": "USD/oz",
-      "price": 3564,
+      "price": 3588.9,
       "prevClose": 3603.1,
-      "change": -39.1,
-      "changePct": -1.09,
+      "change": -14.2,
+      "changePct": -0.39,
       "currency": "USD",
       "sparkline": []
     },
@@ -75,10 +75,10 @@
       "label": "น้ำมันดิบ Brent",
       "group": "commodity",
       "unit": "USD/bbl",
-      "price": 89.03,
+      "price": 90.26,
       "prevClose": 90.15,
-      "change": -1.12,
-      "changePct": -1.24,
+      "change": 0.11,
+      "changePct": 0.12,
       "currency": "USD",
       "sparkline": []
     },
@@ -88,16 +88,16 @@
       "label": "ดอลลาร์/บาท",
       "group": "fx_crypto",
       "unit": "บาท",
-      "price": 34.03,
+      "price": 34.09,
       "prevClose": 33.99,
-      "change": 0.04,
-      "changePct": 0.12,
+      "change": 0.1,
+      "changePct": 0.29,
       "currency": "THB",
       "sparkline": [
         33.9,
         34.02,
         33.99,
-        34.03
+        34.09
       ]
     },
     {
@@ -106,17 +106,17 @@
       "label": "บิตคอยน์ (BTC)",
       "group": "fx_crypto",
       "unit": "USD",
-      "price": 50834.48,
+      "price": 49315,
       "prevClose": 49938.2,
-      "change": 896.28,
-      "changePct": 1.79,
+      "change": -623.2,
+      "changePct": -1.25,
       "currency": "USD",
       "sparkline": [
         49236.99,
         48965.03,
         48033.08,
         49938.2,
-        50834.48
+        49315
       ]
     },
     {
@@ -125,17 +125,17 @@
       "label": "NVIDIA (US)",
       "group": "stock",
       "unit": "USD",
-      "price": 136.67,
-      "prevClose": 140.11,
-      "change": -3.44,
-      "changePct": -2.46,
+      "price": 134.85,
+      "prevClose": 136.67,
+      "change": -1.82,
+      "changePct": -1.33,
       "currency": "USD",
       "sparkline": [
-        140.81,
         141.83,
         141.85,
         140.11,
-        136.67
+        136.67,
+        134.85
       ]
     },
     {
@@ -144,17 +144,17 @@
       "label": "Apple (US)",
       "group": "stock",
       "unit": "USD",
-      "price": 339.98,
-      "prevClose": 343.4,
-      "change": -3.42,
-      "changePct": -1,
+      "price": 337.33,
+      "prevClose": 339.98,
+      "change": -2.65,
+      "changePct": -0.78,
       "currency": "USD",
       "sparkline": [
-        342.43,
         345.67,
         343.76,
         343.4,
-        339.98
+        339.98,
+        337.33
       ]
     },
     {
