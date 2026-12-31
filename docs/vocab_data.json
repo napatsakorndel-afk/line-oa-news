@@ -1,17 +1,45 @@
 [
   {
-    "id": "voc-1798636331732-1",
+    "id": "voc-1798675239524-1",
     "word": "volatility",
-    "phonetic": "/ˌvɒləˈtɪlɪti/",
+    "phonetic": "/ˌvɒləˈtɪləti/",
     "pos": "n.",
     "thai": "ความผันผวน",
-    "meaning_th": "สภาวะที่ราคาหรือสถานการณ์เปลี่ยนแปลงอย่างรวดเร็วและคาดเดาได้ยาก",
-    "example_en": "The gold market experienced high volatility with over 23 price adjustments in a single day.",
-    "example_th": "ตลาดทองคำเผชิญกับความผันผวนสูงโดยมีการปรับราคากว่า 23 ครั้งในวันเดียว",
+    "meaning_th": "ภาวะที่ราคาหรือสถานการณ์เปลี่ยนแปลงอย่างรวดเร็วและคาดเดาได้ยาก",
+    "example_en": "The gold market experienced high volatility with 23 price adjustments in a single day.",
+    "example_th": "ตลาดทองคำเผชิญความผันผวนสูงจากการปรับราคาถึง 23 ครั้งในวันเดียว",
     "news_topic": "finance_economy",
-    "date_label": "2026-12-30",
-    "edition": "evening",
-    "created_at": "2026-12-30T13:12:11.732Z"
+    "date_label": "2026-12-31",
+    "edition": "morning",
+    "created_at": "2026-12-31T00:00:39.524Z"
+  },
+  {
+    "id": "voc-1798675239524-2",
+    "word": "governance",
+    "phonetic": "/ˈɡʌvərnəns/",
+    "pos": "n.",
+    "thai": "การกำกับดูแล",
+    "meaning_th": "ระบบหรือกระบวนการในการควบคุมและบริหารจัดการองค์กรหรือเทคโนโลยี",
+    "example_en": "AI experts call for strict governance to prevent uncontrollable technological risks.",
+    "example_th": "ผู้เชี่ยวชาญ AI เรียกร้องให้มีการกำกับดูแลที่เข้มงวดเพื่อป้องกันความเสี่ยงทางเทคโนโลยีที่ควบคุมไม่ได้",
+    "news_topic": "tech_ai",
+    "date_label": "2026-12-31",
+    "edition": "morning",
+    "created_at": "2026-12-31T00:00:39.524Z"
+  },
+  {
+    "id": "voc-1798675239524-3",
+    "word": "hegemony",
+    "phonetic": "/hɪˈɡɛməni/",
+    "pos": "n.",
+    "thai": "อำนาจนำ / ความเป็นเจ้าโลก",
+    "meaning_th": "การมีอิทธิพลหรืออำนาจเหนือกลุ่มอื่นอย่างเบ็ดเสร็จ ทั้งทางการเมืองหรือวัฒนธรรม",
+    "example_en": "The geopolitical tension reflects a struggle against global hegemony.",
+    "example_th": "ความตึงเครียดทางภูมิรัฐศาสตร์สะท้อนถึงการต่อสู้กับอำนาจนำของโลก",
+    "news_topic": "world_news",
+    "date_label": "2026-12-31",
+    "edition": "morning",
+    "created_at": "2026-12-31T00:00:39.524Z"
   },
   {
     "id": "voc-1798636331732-2",
