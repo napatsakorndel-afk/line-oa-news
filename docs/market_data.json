@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T00:00:02.065Z",
-  "updated_label_th": "2026-12-31 07:00 น.",
+  "updated_at": "2026-12-31T13:29:33.628Z",
+  "updated_label_th": "2026-12-31 20:29 น.",
   "source": "Yahoo Finance (Delayed Public Feed)",
   "quotes": [
     {
@@ -62,10 +62,10 @@
       "label": "ทองคำโลก (Gold)",
       "group": "commodity",
       "unit": "USD/oz",
-      "price": 3534.5,
-      "prevClose": 3618.6,
-      "change": -84.1,
-      "changePct": -2.32,
+      "price": 3564,
+      "prevClose": 3603.1,
+      "change": -39.1,
+      "changePct": -1.09,
       "currency": "USD",
       "sparkline": []
     },
@@ -75,10 +75,10 @@
       "label": "น้ำมันดิบ Brent",
       "group": "commodity",
       "unit": "USD/bbl",
-      "price": 85.46,
-      "prevClose": 90.65,
-      "change": -5.19,
-      "changePct": -5.73,
+      "price": 89.03,
+      "prevClose": 90.15,
+      "change": -1.12,
+      "changePct": -1.24,
       "currency": "USD",
       "sparkline": []
     },
@@ -88,15 +88,16 @@
       "label": "ดอลลาร์/บาท",
       "group": "fx_crypto",
       "unit": "บาท",
-      "price": 33.99,
-      "prevClose": 34.02,
-      "change": -0.03,
-      "changePct": -0.09,
+      "price": 34.03,
+      "prevClose": 33.99,
+      "change": 0.04,
+      "changePct": 0.12,
       "currency": "THB",
       "sparkline": [
         33.9,
         34.02,
-        33.99
+        33.99,
+        34.03
       ]
     },
     {
@@ -105,15 +106,17 @@
       "label": "บิตคอยน์ (BTC)",
       "group": "fx_crypto",
       "unit": "USD",
-      "price": 49947.93,
-      "prevClose": 48965.03,
-      "change": 982.9,
-      "changePct": 2.01,
+      "price": 50834.48,
+      "prevClose": 49938.2,
+      "change": 896.28,
+      "changePct": 1.79,
       "currency": "USD",
       "sparkline": [
         49236.99,
         48965.03,
-        48033.08
+        48033.08,
+        49938.2,
+        50834.48
       ]
     },
     {
