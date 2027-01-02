@@ -1,5 +1,47 @@
 [
   {
+    "id": "voc-1798848528294-1",
+    "word": "volatility",
+    "phonetic": "/ˌvɒləˈtɪlɪti/",
+    "pos": "n.",
+    "thai": "ความผันผวน",
+    "meaning_th": "สภาวะที่ราคาหรือสถานการณ์เปลี่ยนแปลงอย่างรวดเร็วและคาดเดาได้ยาก",
+    "example_en": "The gold market ended the year with high volatility, adjusting prices 23 times in a single day.",
+    "example_th": "ตลาดทองคำปิดฉากปีด้วยความผันผวนสูง โดยมีการปรับราคาถึง 23 ครั้งในวันเดียว",
+    "news_topic": "finance_economy",
+    "date_label": "2027-01-02",
+    "edition": "morning",
+    "created_at": "2027-01-02T00:08:48.294Z"
+  },
+  {
+    "id": "voc-1798848528294-2",
+    "word": "regulation",
+    "phonetic": "/ˌreɡjuˈleɪʃn/",
+    "pos": "n.",
+    "thai": "การกำกับดูแล/กฎข้อบังคับ",
+    "meaning_th": "กฎเกณฑ์ที่ออกโดยรัฐบาลหรือหน่วยงานเพื่อควบคุมการทำงานของอุตสาหกรรม",
+    "example_en": "China has unveiled its first AI regulation draft to ensure human control over technology.",
+    "example_th": "จีนได้เปิดเผยร่างกฎข้อบังคับ AI ฉบับแรกเพื่อให้มั่นใจว่ามนุษย์ยังคงควบคุมเทคโนโลยีได้",
+    "news_topic": "tech_ai",
+    "date_label": "2027-01-02",
+    "edition": "morning",
+    "created_at": "2027-01-02T00:08:48.294Z"
+  },
+  {
+    "id": "voc-1798848528294-3",
+    "word": "escalation",
+    "phonetic": "/ˌeskəˈleɪʃn/",
+    "pos": "n.",
+    "thai": "การยกระดับความรุนแรง",
+    "meaning_th": "การเพิ่มขึ้นอย่างรวดเร็วของความตึงเครียดหรือความรุนแรงในสถานการณ์ความขัดแย้ง",
+    "example_en": "The military strikes in Iran mark a significant escalation in Middle East tensions.",
+    "example_th": "การโจมตีทางทหารในอิหร่านถือเป็นการยกระดับความรุนแรงครั้งสำคัญในตะวันออกกลาง",
+    "news_topic": "world_news",
+    "date_label": "2027-01-02",
+    "edition": "morning",
+    "created_at": "2027-01-02T00:08:48.294Z"
+  },
+  {
     "id": "voc-1798761236927-1",
     "word": "volatile",
     "phonetic": "/ˈvɒlətaɪl/",
@@ -82,20 +124,6 @@
     "date_label": "2026-12-31",
     "edition": "evening",
     "created_at": "2026-12-31T13:30:05.805Z"
-  },
-  {
-    "id": "voc-1798675239524-1",
-    "word": "volatility",
-    "phonetic": "/ˌvɒləˈtɪləti/",
-    "pos": "n.",
-    "thai": "ความผันผวน",
-    "meaning_th": "ภาวะที่ราคาหรือสถานการณ์เปลี่ยนแปลงอย่างรวดเร็วและคาดเดาได้ยาก",
-    "example_en": "The gold market experienced high volatility with 23 price adjustments in a single day.",
-    "example_th": "ตลาดทองคำเผชิญความผันผวนสูงจากการปรับราคาถึง 23 ครั้งในวันเดียว",
-    "news_topic": "finance_economy",
-    "date_label": "2026-12-31",
-    "edition": "morning",
-    "created_at": "2026-12-31T00:00:39.524Z"
   },
   {
     "id": "voc-1798675239524-2",

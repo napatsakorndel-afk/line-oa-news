@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T23:53:27.660Z",
-  "updated_label_th": "2027-01-01 06:53 น.",
+  "updated_at": "2027-01-02T00:08:17.712Z",
+  "updated_label_th": "2027-01-02 07:08 น.",
   "source": "Yahoo Finance (Delayed Public Feed)",
   "quotes": [
     {
@@ -97,7 +97,7 @@
         33.9,
         34.02,
         33.99,
-        34.09
+        34
       ]
     },
     {
@@ -106,17 +106,16 @@
       "label": "บิตคอยน์ (BTC)",
       "group": "fx_crypto",
       "unit": "USD",
-      "price": 49315,
-      "prevClose": 49938.2,
-      "change": -623.2,
-      "changePct": -1.25,
+      "price": 47164.33,
+      "prevClose": 49323.19,
+      "change": -2158.86,
+      "changePct": -4.38,
       "currency": "USD",
       "sparkline": [
-        49236.99,
-        48965.03,
         48033.08,
         49938.2,
-        49315
+        49323.19,
+        47164.33
       ]
     },
     {
