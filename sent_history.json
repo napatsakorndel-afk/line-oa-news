@@ -69,7 +69,13 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XdGNSRlVtellKSUJTd2pvb2ZMQ2oyRkdsWlp3aVhBbnpJNkt5UlYtUzdUNDNSa0tHdUo3Vzk1cUpZTGZFeGFJenFHdEJ1ZGNIWUtMSnFmUDY5OHQ3cmFHZWpWc29sTUtzZ3B4OU9taHlOaFdxWGc?oc=5",
     "https://www.bbc.com/thai/articles/cq3667j9zezzo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.com/thai/articles/ck4gg2n1l37jo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KQV8wWUhuZEFTSEd3TVBGcHNQREpHRkJqRFZfLWxRQ3FPSVVMTXBOdDhRQkN3RktnWUtJMW9XdW52UXRrcVBRcGMzNGVyY0ZUVlpF?oc=5"
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KQV8wWUhuZEFTSEd3TVBGcHNQREpHRkJqRFZfLWxRQ3FPSVVMTXBOdDhRQkN3RktnWUtJMW9XdW52UXRrcVBRcGMzNGVyY0ZUVlpF?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CVjZlelo4cjJVWmg0RW5GLVN3cExsNlZpQnB2cGU2WWx5OVltOU91bFdZU1Jlb3ctSng3LU9FZjh4a3lZckVSMHJlOEl4Njhvc1VWRHhNNkZmcXFKTUtsQWhfWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pS2NBSXU4WWlNWTlpTlFoRTlOdWpHVjhBdmVKODJielFhR1FKcVdxN2ZuVDZoLXBqdGJrQ3ZfckE2NmZCSmdUYUJIZDRDdWxEUkxxcll6ejA2dVJMT09DZ09n?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Gd2RXUVl6X19ERk5zVFRHZGFQRmxtbUxDckVTUi14Q2pUdFVHdFlDQ2RMaUFQMkwzY0hQNEcySW9kWDdwWVNSR0E3LU9xTE1VRXV3?oc=5",
+    "https://www.bbc.com/thai/articles/c9zrr8kzl521o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.com/thai/articles/cwddd0emy905o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.com/thai/articles/cv1jj5z133r1o?at_medium=RSS&at_campaign=rss"
   ],
   "used_titles": [
     "📖“อ่านในสิ่งที่คุณรัก แล้วคุณจะรักการอ่าน” รองผู้ว่าฯ ศานนท์ ย้ำ กทม. ส่งเสริมการเรียนรู้นอกหน้าจอ เปิดโอกาสให้เด็กเลือกหนังสือที่ตรงใจ “ทุกวันนี้ต้องยอมรับว่าการใช้หน้าจอของเด็ก ๆ เป็นความท้าทายสำคัญ เพราะแย่งเวลาจากการอ่านหนังสือ ปัญหานี้ไม่ได้เกิดขึ้นเฉพาะในประเทศไทย แต่หล",
@@ -141,12 +147,18 @@
     "ม.สวนดุสิต ตรัง รุกหลักสูตร OBE มุ่งสร้างบัณฑิตที่เน้นผลลัพธ์การทำงานจริง",
     "ผู้เชี่ยวชาญแนะกลยุทธ์บรรลุเป้าหมายปี 2027 เน้นปรับพฤติกรรมยั่งยืนไม่ฝืนตนเอง",
     "ทอร์นาโดถล่มลอสแอนเจลิสรับปีใหม่ สะท้อนวิกฤตสภาพภูมิอากาศที่ทวีความรุนแรง",
-    "สหรัฐฯ-อิสราเอลเปิดฉากโจมตีอิหร่าน ทรัมป์อ้างเตหะรานเตรียมใช้อาวุธเคมี"
+    "สหรัฐฯ-อิสราเอลเปิดฉากโจมตีอิหร่าน ทรัมป์อ้างเตหะรานเตรียมใช้อาวุธเคมี",
+    "เอเซีย พลัส คัด 8 หุ้นเด่นปี 70 ลุ้นดัชนีแตะ 1,700 จุดรับเศรษฐกิจฟื้นตัว",
+    "นิวยอร์กบังคับใช้กฎหมายคุม AI สั่งบริษัทรายงานเหตุร้ายแรงภายใน 72 ชั่วโมง",
+    "อนาคตการศึกษาไทยปี 70 ถึงเวลา AI เขย่าห้องเรียนและรื้อระบบวิธีคิดใหม่",
+    "บทวิเคราะห์ทรัมป์เปิดศึก 2 ด้าน กระทบสมดุลอำนาจและการเมืองระหว่างประเทศของไทย",
+    "เจนซี (Gen Z) แห่ใช้ AI อ่านไพ่ทาโรต์ สะท้อนการเปลี่ยนผ่านความเชื่อสู่ยุคดิจิทัล",
+    "อิสราเอล-สหรัฐฯ โจมตีอิหร่านรอบใหม่ มุ่งเป้าเด็ดชีพผู้นำระดับสูงลดขีดความสามารถทหาร"
   ],
   "last_theory_ids": [
-    "vygotsky_scaffolding",
-    "concrete_to_abstract",
-    "novice_to_expert",
+    "externalization_reflection",
+    "connectivism_ecological",
+    "behaviorism_perception_memory",
     "direct_instruction",
     "interest_4_phases"
   ],
@@ -158,8 +170,9 @@
     "2026-12-31_morning",
     "2026-12-31_evening",
     "2027-01-01_morning",
-    "2027-01-02_morning"
+    "2027-01-02_morning",
+    "2027-01-02_evening"
   ],
-  "run_count": 13,
-  "updated_at": "2027-01-02T00:08:49.047Z"
+  "run_count": 14,
+  "updated_at": "2027-01-02T12:40:02.694Z"
 }
